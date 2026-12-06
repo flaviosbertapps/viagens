@@ -1,0 +1,25 @@
+name: probe
+on:
+  workflow_dispatch:
+  push:
+    branches: [ccr-db256665-p6g1mn]
+    paths: [probe/probe.py, probe/hoteis.json, .github/workflows/probe.yml]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install playwright==1.49.0 && python -m playwright install --with-deps chromium
+      - run: python probe/probe.py
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add probe/results
+          git commit -m "probe: resultados $(date -u +%F-%H%M)" || exit 0
+          git pull --rebase origin ${GITHUB_REF_NAME} && git push origin HEAD:${GITHUB_REF_NAME}

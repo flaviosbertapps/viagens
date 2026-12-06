@@ -1,0 +1,9 @@
+[
+  {"id": "jequitimar", "nome": "Sofitel Guarujá Jequitimar", "sites": ["https://www.sofitelguarujajequitimar.com.br/", "https://all.accor.com/hotel/7297/index.pt-br.shtml"]},
+  {"id": "novotel_itu", "nome": "Novotel Itu Golf & Resort", "sites": ["https://all.accor.com/hotel/A5O8/index.pt-br.shtml"]},
+  {"id": "mavsa", "nome": "Mavsa Resort Cesário Lange", "sites": ["https://www.mavsa.com.br/"]},
+  {"id": "santa_monica", "nome": "Santa Mônica Resort Louveira", "sites": ["https://www.hotelsantamonica.com.br/", "https://www.santamonicaresort.com.br/"]},
+  {"id": "royal_palm", "nome": "Royal Palm Plaza Resort Campinas", "sites": ["https://www.royalpalmplaza.com.br/"]},
+  {"id": "taua_atibaia", "nome": "Tauá Resort Atibaia", "sites": ["https://www.taua.com.br/"]},
+  {"id": "bourbon_atibaia", "nome": "Bourbon Atibaia Resort", "sites": ["https://www.bourbon.com.br/"]}
+]
