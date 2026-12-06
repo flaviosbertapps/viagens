@@ -14,13 +14,13 @@ def construir():
     celulas = {}
     for k, lst in hist.items():
         lst.sort(key=lambda o: o["coletado_em"])
-        oks = [o for o in lst if o["status"] == "ok"]
+        oks = [o for o in lst if o["status"] in ("ok", "ok_so_adultos")]
         ult = lst[-1]
         c = {"status": ult["status"], "coletado_em": ult["coletado_em"],
              "historico": [[o["coletado_em"][:10], int(o["preco_noite"])] for o in oks]}
         if oks:
             u = oks[-1]
-            c.update(preco_noite=int(u["preco_noite"]), preco_total=int(u["preco_total"]), fonte=u["fonte"],
+            c.update(so_adultos=u["status"] == "ok_so_adultos", preco_noite=int(u["preco_noite"]), preco_total=int(u["preco_total"]), fonte=u["fonte"],
                      regime=u["regime"], hospedes_ok=u["hospedes_ok"] == "1",
                      ofertas=json.loads(u["ofertas"] or "[]"), minimo_visto=min(int(o["preco_noite"]) for o in oks))
             if len(oks) >= 2:

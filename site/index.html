@@ -87,10 +87,10 @@ function render() {
     for (const ho of D.hoteis) {
       const k = `${ho.id}|${d.checkin}|${d.noites}`, c = D.celulas[k];
       if (!c) { h += `<td class="na">·</td>`; continue; }
-      if (c.preco_noite == null) { h += `<td class="c na" data-k="${k}" title="${c.status}">${c.status === "sem_preco" ? "indisp." : "—"}</td>`; continue; }
+      if (c.preco_noite == null) { h += `<td class="c na" data-k="${k}" title="${c.status}">${{indisponivel:"esgotado",sem_oferta:"sem oferta",sem_preco:"sem preço"}[c.status] || "—"}</td>`; continue; }
       const v = modo === "noite" ? c.preco_noite : c.preco_total;
       const ch = c.variacao_pct ? `<span class="chg ${c.variacao_pct < 0 ? "dn" : "up"}">${c.variacao_pct < 0 ? "▼" : "▲"}</span>` : "";
-      h += `<td class="c${sel === k ? " sel" : ""}" data-k="${k}" style="background:${bg(c.vs_mediana_pct)}">${fmt(v)}${ch}</td>`;
+      h += `<td class="c${sel === k ? " sel" : ""}" data-k="${k}" style="background:${bg(c.vs_mediana_pct)}">${fmt(v)}${c.so_adultos ? '<sup title="só 2 adultos: sem oferta para 2+2">*</sup>' : ""}${ch}</td>`;
     }
     h += "</tr>";
   }
@@ -126,7 +126,8 @@ function detail(k) {
   if (c.preco_noite == null) { document.getElementById("det").innerHTML = s + `<p>Status: ${c.status}</p>`; return; }
   s += `<p style="font-size:18px;margin:8px 0">${fmt(c.preco_noite)}<span class="muted"> /noite · total ${fmt(c.preco_total)}</span></p>`;
   s += `<div class="muted">${c.fonte || "fonte ?"} · ${c.regime || "regime não informado"}</div>`;
-  if (!c.hospedes_ok) s += `<div class="warn">⚠ ocupação (2+2) não confirmada na página</div>`;
+  if (c.so_adultos) s += `<div class="warn">* preço para 2 adultos — nenhuma oferta online para 2 adultos + 2 crianças</div>`;
+  else if (!c.hospedes_ok) s += `<div class="warn">⚠ ocupação (2+2) não confirmada na página</div>`;
   s += `<h2 style="margin-top:12px">Histórico</h2>` + spark(c.historico);
   if (c.ofertas?.length) s += `<h2 style="margin-top:12px">Ofertas</h2><table>` +
     c.ofertas.map(o => `<tr><td>${o.fonte || "—"}<br><span class="muted">${o.regime || ""}</span></td><td style="text-align:right">${fmt(o.preco)}</td></tr>`).join("") + "</table>";

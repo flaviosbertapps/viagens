@@ -85,9 +85,11 @@ def ofertas(seg):
     return out
 
 
-def coletar_um(page, h, ci, n, qs_cache):
+def coletar_um(page, h, ci, n, qs_cache, adultos=None, idades=None):
     co = ci + timedelta(days=n)
-    ts = google_ts(ci, co, OCC["adultos"], OCC["idades_criancas"])
+    adultos = OCC["adultos"] if adultos is None else adultos
+    idades = OCC["idades_criancas"] if idades is None else idades
+    ts = google_ts(ci, co, adultos, idades)
     base = f"https://www.google.com/travel/search?q={quote(h['busca'])}&hl=pt-BR&gl=br&curr=BRL&ts={ts}"
     row = {"coletado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"), "hotel": h["id"],
            "checkin": ci.isoformat(), "noites": n, "status": "erro", "preco_noite": "", "preco_total": "",
@@ -130,6 +132,14 @@ def coletar_um(page, h, ci, n, qs_cache):
         ofs = ofertas(seg)
         row["hospedes_ok"] = "1" if re.search(rf"\b{N_HOSP} hóspedes", seg) else "0"
         if not ofs:
+            m = re.search(r"Disponível para ([^\n]+?) por R\$\s?([\d\.]+)", seg)
+            if m:
+                row["status"] = "indisponivel"
+                row["ofertas"] = json.dumps({"sugestao": m.group(1), "preco": brl(m.group(2))}, ensure_ascii=False)
+                return row
+            if "Entrar em contato com esse hotel" in seg:
+                row["status"] = "sem_oferta"
+                return row
             page.screenshot(path=str(dbg.with_suffix(".png")), full_page=True)
             row["status"] = "sem_preco"
             row["ofertas"] = json.dumps({"trecho": seg[:300]}, ensure_ascii=False)
@@ -159,6 +169,10 @@ def main():
         bloqueios = 0
         for _, h, ci, n in tarefas:
             r = coletar_um(page, h, ci, n, qs_cache)
+            if r["status"] == "sem_oferta" and (OCC["idades_criancas"]):
+                r2 = coletar_um(page, h, ci, n, qs_cache, adultos=OCC["adultos"], idades=[])
+                if r2["status"] == "ok":
+                    r2["status"] = "ok_so_adultos"; r = r2
             print(r["hotel"], r["checkin"], r["noites"], r["status"], r["preco_noite"], r["fonte"], r["regime"])
             rows.append(r)
             bloqueios = bloqueios + 1 if r["status"] == "bloqueado" else 0
