@@ -1,0 +1,227 @@
+[
+  {
+    "hotel": "jequitimar",
+    "fonte": "google_hotels",
+    "status": 200,
+    "url_final": "https://www.google.com/travel/search?q=Sofitel%20Guaruj%C3%A1%20Jequitimar&hl=pt-BR&gl=br&curr=BRL&ved=0CAAQ5JsGahcKEwigy5-G172YAxUAAAAAHQAAAAAQBQ",
+    "captcha_ou_bloqueio": false,
+    "consentimento": false,
+    "precos_encontrados": []
+  },
+  {
+    "hotel": "jequitimar",
+    "fonte": "site_oficial",
+    "site": "https://www.sofitelguarujajequitimar.com.br/",
+    "erro": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.sofitelguarujajequitimar.com.br/\nCall log:\n  - navigating to \"https://www.sofitelguarujajequitimar.com.br/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "hotel": "jequitimar",
+    "fonte": "site_oficial",
+    "site": "https://all.accor.com/hotel/7297/index.pt-br.shtml",
+    "status": 200,
+    "url_final": "https://all.accor.com/hotel/7297/index.pt-br.shtml",
+    "links_reserva": [
+      "https://all.accor.com/",
+      "https://all.accor.com/a/en/affiliate-program.html",
+      "https://all.accor.com/a/pt-br/deals-corner.html",
+      "https://all.accor.com/a/pt-br/destination/city/hotels-belo-horizonte-v5868.html",
+      "https://all.accor.com/a/pt-br/destination/city/hotels-curitiba-v6092.html",
+      "https://all.accor.com/a/pt-br/destination/city/hotels-pangkal-pinang-v182042.html",
+      "https://all.accor.com/a/pt-br/destination/city/hotels-rio-de-janeiro-v6871.html",
+      "https://all.accor.com/a/pt-br/destination/city/hotels-salvador-v7019.html",
+      "https://all.accor.com/a/pt-br/destination/city/hotels-sao-paulo-cidade-v7066.html",
+      "https://all.accor.com/a/pt-br/destination/continent/hotels-asia-c04.html",
+      "https://all.accor.com/a/pt-br/destination/country/hotels-indonesia-pid.html",
+      "https://all.accor.com/a/pt-br/destination/department/hotels-iles-bangka-belitung-dp80.html",
+      "https://all.accor.com/a/pt-br/destination/region/hotels-sumatra-re59.html",
+      "https://all.accor.com/a/pt-br/destination/world/hotels.html",
+      "https://all.accor.com/a/pt-br/limitless.html",
+      "https://all.accor.com/a/pt-br/limitless/thematics.html",
+      "https://all.accor.com/a/pt-br/limitless/thematics/food-drink.html",
+      "https://all.accor.com/a/pt-br/limitless/thematics/luxury-travel.html",
+      "https://all.accor.com/a/pt-br/limitless/thematics/travel-tips-guides.html",
+      "https://all.accor.com/a/pt-br/loyalty-program/activities-and-events.html"
+    ],
+    "requests_motor": [
+      "https://aem-api.accor.com/accorApi/header?brand=all&lang=pt-br&pos=",
+      "https://all.accor.com/ajax/currency/currencyMap.action?httpSessionId=174FD79E3689CD530F9BAEF9DB4516440869930A4D499ADC733E&t=1796522302904&lang=pt-br",
+      "https://all.accor.com/bean/getViewBeans.action?beans=OriginViewBean&referer=",
+      "https://all.accor.com/components/footer-light/locales/index.pt-br.json",
+      "https://all.accor.com/fact-sheet/assets/icons/first/icons.htm",
+      "https://all.accor.com/fact-sheet/components/booking-engine/locales/index.pt-br.json",
+      "https://all.accor.com/fact-sheet/components/booking-engine/special-rates/index.pt-br.htm",
+      "https://all.accor.com/fact-sheet/components/lcah/locales/index.pt-br.json",
+      "https://all.accor.com/fact-sheet/locales/index.pt-br.json",
+      "https://all.accor.com/hotel/7297/index.pt-br.shtml",
+      "https://all.accor.com/hotel/7297/side.pt-br.fr.htm",
+      "https://api.accor.com/authentication/v2.0/authorization?appId=all.accor&prompt=none&redirect_uri=https%3A%2F%2Fall.accor.com%2Floyalty-funnel%2Fcheck-authent.html",
+      "https://api.accor.com/referential/v1/pos//currencies?groupByContinent=true",
+      "https://api.accor.com/referential/v1/pos/countries?siteCode=all",
+      "https://api.accor.com/referentials/v1?expand=currencies",
+      "https://login.accor.com/_Incapsula_Resource?CWUDNSAI=23&xinfo=11-26030661-0%20nNNY%20RT%281796522302639%201358%29%20q%280%20-1%20-1%20-1%29%20r%280%20-1%29%20B15%2814%2c0%2c0%29%20U5&incident_id=1568000950100716780-158034258061957067&edet=15&cinfo=0e00000016dd&rpinfo=222&cip=3.42.157.33&mth=GET",
+      "https://login.accor.com/as-pf/authorization.oauth2?client_id=all.accor&response_type=code&accorregister=false&request=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGllbnRfaWQiOiJhbGwuYWNjb3IiLCJyZXNwb25zZV90eXBlIjoiY29kZSIsInJlZGlyZWN0X3VyaSI6Imh0dHBzOi8vYWxsLmFjY29yLmNvbS9sb3lhbHR5LWZ1bm5lbC9jaGVjay1hdXRoZW50Lmh0bWw_YXBwSWQ9YWxsLmFjY29yIiwic2NvcGUiOiJvcGVuaWQgQVBJV0VCLlVTRVIuQUxMIEFQU1IuQUxMIiwicHJvbXB0Ijoibm9uZSIsInN0YXRlIjoiYzI5MDcwZjdjZjgiLCJub25jZSI6Ijk0NGIwMjI2YmI0IiwiZXhwIjoxNzk2NTI0MTAyLCJpYXQiOjE3OTY1MjIzMDJ9.bpbDRudu5J0pzFDKi8Ow9UxCxMTI3qGuBD9GHpW-ROBjY1AwWtMm3kG7L_iRP1865ZMjUud0-KTyRr4bHfvfr2bQ1i216lrykjM5QL1so5PJKR7WIQ2Z5ww96uca4DsaLtmIrToz6fNSykP5_u8BA1sOaXpWZslxKB39JLDbIfNG30DMn57831Fgx_p38vm6cyYOs3jvUUcqMQTUTX3llYNWEvbQIyC73km2emaIze8IuyXtLwhE1ToYNUMJo2B1bldKIxNTCX5pJfJ0S22P-KAynFr5xMj1HLDtaGsQItfadNi3as-YztjnuJUJs6UND76t6WzxoAkKj8nIldj1Sg&prompt=none&redirect_site_uri=https%3A%2F%2Fall.accor.com",
+      "https://login.accor.com/d-Exit-as-I-stature-This-bed-gatend-I-on-vnusual?d=login.accor.com",
+      "https://login.accor.com/man-Equite-Hather-Sonne-beene-of-the-swere-will-/ss2TM3b2oYM-2zFrkbWCJtKPYdw3Rj6hxEHGrr4hpx8?d=login.accor.com",
+      "https://login.accor.com/ui/auth-feature-flip.json"
+    ],
+    "mencoes_regime": [
+      "café da manhã"
+    ],
+    "bloqueio": false
+  },
+  {
+    "hotel": "novotel_itu",
+    "fonte": "google_hotels",
+    "status": 200,
+    "url_final": "https://www.google.com/travel/search?q=Novotel%20Itu%20Golf%20%26%20Resort&hl=pt-BR&gl=br&curr=BRL&ved=0CAAQ5JsGahcKEwjwkb2S172YAxUAAAAAHQAAAAAQBw&ts=CAAaGhIYEhIKBwjrDxACGA8SBwjrDxACGBAyAggAKgcKBToDVVNE&qs=MihDaG9JOU5YN3BZTHRqcXFvQVJvTkwyY3ZNVEZuWm10dE1EUnVOUkFC",
+    "captcha_ou_bloqueio": false,
+    "consentimento": false,
+    "precos_encontrados": []
+  },
+  {
+    "hotel": "novotel_itu",
+    "fonte": "site_oficial",
+    "site": "https://all.accor.com/hotel/A5O8/index.pt-br.shtml",
+    "status": 404,
+    "url_final": "https://all.accor.com/hotel/A5O8/index.pt-br.shtml",
+    "links_reserva": [
+      "https://all.accor.com/de/booking/advanced-search.shtml",
+      "https://all.accor.com/es/booking/advanced-search.shtml",
+      "https://all.accor.com/fr/booking/advanced-search.shtml",
+      "https://all.accor.com/gb/booking/advanced-search.shtml",
+      "https://all.accor.com/id/booking/advanced-search.shtml",
+      "https://all.accor.com/index.jsp",
+      "https://all.accor.com/it/booking/advanced-search.shtml",
+      "https://all.accor.com/ja/booking/advanced-search.shtml",
+      "https://all.accor.com/ko/booking/advanced-search.shtml",
+      "https://all.accor.com/nl/booking/advanced-search.shtml",
+      "https://all.accor.com/pl/booking/advanced-search.shtml",
+      "https://all.accor.com/pt-br/booking/advanced-search.shtml",
+      "https://all.accor.com/pt/booking/advanced-search.shtml",
+      "https://all.accor.com/ru/booking/advanced-search.shtml",
+      "https://all.accor.com/th/booking/advanced-search.shtml",
+      "https://all.accor.com/tr/booking/advanced-search.shtml",
+      "https://all.accor.com/zh/booking/advanced-search.shtml"
+    ],
+    "requests_motor": [
+      "https://all.accor.com/hotel/A5O8/index.pt-br.shtml"
+    ],
+    "mencoes_regime": [],
+    "bloqueio": false
+  },
+  {
+    "hotel": "mavsa",
+    "fonte": "google_hotels",
+    "status": 200,
+    "url_final": "https://www.google.com/travel/search?q=Mavsa%20Resort%20Ces%C3%A1rio%20Lange&hl=pt-BR&gl=br&curr=BRL&ved=0CAAQ5JsGahcKEwjgj9mc172YAxUAAAAAHQAAAAAQBw&ts=CAAaGhIYEhIKBwjrDxACGA8SBwjrDxACGBAyAggCKgIKAA&qs=MiRDaGNJOHRQM29LMnZzYVVVR2dzdlp5OHhkR1JvT1dzeGNoQUI",
+    "captcha_ou_bloqueio": false,
+    "consentimento": false,
+    "precos_encontrados": []
+  },
+  {
+    "hotel": "mavsa",
+    "fonte": "site_oficial",
+    "site": "https://www.mavsa.com.br/",
+    "erro": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.mavsa.com.br/\nCall log:\n  - navigating to \"https://www.mavsa.com.br/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "hotel": "santa_monica",
+    "fonte": "google_hotels",
+    "status": 200,
+    "url_final": "https://www.google.com/travel/search?q=Santa%20M%C3%B4nica%20Resort%20Louveira&hl=pt-BR&gl=br&curr=BRL&ved=0CAAQ5JsGahcKEwiYupGk172YAxUAAAAAHQAAAAAQBQ",
+    "captcha_ou_bloqueio": false,
+    "consentimento": false,
+    "precos_encontrados": []
+  },
+  {
+    "hotel": "santa_monica",
+    "fonte": "site_oficial",
+    "site": "https://www.hotelsantamonica.com.br/",
+    "status": 200,
+    "url_final": "https://hotelfazendasantamonica.com.br/",
+    "links_reserva": [
+      "https://book.omnibees.com/hotelresults"
+    ],
+    "requests_motor": [],
+    "mencoes_regime": [
+      "pensão completa"
+    ],
+    "bloqueio": false
+  },
+  {
+    "hotel": "santa_monica",
+    "fonte": "site_oficial",
+    "site": "https://www.santamonicaresort.com.br/",
+    "erro": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.santamonicaresort.com.br/\nCall log:\n  - navigating to \"https://www.santamonicaresort.com.br/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "hotel": "royal_palm",
+    "fonte": "google_hotels",
+    "status": 200,
+    "url_final": "https://www.google.com/travel/search?q=Royal%20Palm%20Plaza%20Resort%20Campinas&hl=pt-BR&gl=br&curr=BRL&ved=0CAAQ5JsGahcKEwighrKx172YAxUAAAAAHQAAAAAQAw&ts=CAAaGhIYEhIKBwjrDxACGA8SBwjrDxACGBAyAggCKgcKBToDVVNE&qs=MiRDaGNJemFfdXdlTGg5NndWR2dzdlp5OHhNakY2TWpFeU5SQUI",
+    "captcha_ou_bloqueio": false,
+    "consentimento": false,
+    "precos_encontrados": []
+  },
+  {
+    "hotel": "royal_palm",
+    "fonte": "site_oficial",
+    "site": "https://www.royalpalmplaza.com.br/",
+    "status": 403,
+    "url_final": "https://royalpalmplazaresort.com.br/",
+    "links_reserva": [],
+    "requests_motor": [],
+    "mencoes_regime": [],
+    "bloqueio": true
+  },
+  {
+    "hotel": "taua_atibaia",
+    "fonte": "google_hotels",
+    "status": 200,
+    "url_final": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ved=0CAAQ5JsGahcKEwiol8W7172YAxUAAAAAHQAAAAAQBg&ts=CAAaGhIYEhIKBwjrDxACGA8SBwjrDxACGBAyAggCKgcKBToDVVNE&qs=MiRDaGNJdHRudzBzQ3YwSTRyR2dzdlp5OHhkR1JpTUhZeWFoQUI",
+    "captcha_ou_bloqueio": false,
+    "consentimento": false,
+    "precos_encontrados": []
+  },
+  {
+    "hotel": "taua_atibaia",
+    "fonte": "site_oficial",
+    "site": "https://www.taua.com.br/",
+    "status": 200,
+    "url_final": "https://tauaresorts.com.br/",
+    "links_reserva": [],
+    "requests_motor": [],
+    "mencoes_regime": [
+      "pensão completa"
+    ],
+    "bloqueio": false
+  },
+  {
+    "hotel": "bourbon_atibaia",
+    "fonte": "google_hotels",
+    "status": 200,
+    "url_final": "https://www.google.com/travel/search?q=Bourbon%20Atibaia%20Resort&hl=pt-BR&gl=br&curr=BRL&ved=0CAAQ5JsGahcKEwiwtafG172YAxUAAAAAHQAAAAAQBw&ts=CAAaGhIYEhIKBwjrDxACGA8SBwjrDxACGBAyAggCKgcKBToDVVNE&qs=MiZDaGdJMy11MHZLT0t5c0QwQVJvTEwyY3ZNWFJuWWpob05UY1FBUQ",
+    "captcha_ou_bloqueio": false,
+    "consentimento": false,
+    "precos_encontrados": []
+  },
+  {
+    "hotel": "bourbon_atibaia",
+    "fonte": "site_oficial",
+    "site": "https://www.bourbon.com.br/",
+    "status": 200,
+    "url_final": "https://www.bourbon.com.br/",
+    "links_reserva": [
+      "https://reservation-widget.tagme.com.br/reservation/schedule/64c7fda2aa1d3000536b1de5/reservationWidget",
+      "https://reservation-widget.tagme.com.br/smartlink/61a784022e30a4002193323c",
+      "https://reservation-widget.tagme.com.br/smartlink/6581f156c8a687007109fd10",
+      "https://reservation-widget.tagme.com.br/smartlink/658ac73ce90b85007156c006",
+      "mailto:reservas@bourbon.com.br"
+    ],
+    "requests_motor": [],
+    "mencoes_regime": [
+      "café da manhã"
+    ],
+    "bloqueio": false
+  }
+]
