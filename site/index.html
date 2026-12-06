@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viagens · fins de semana 2027</title>
+<style>
+  :root { --bg:#f7f6f3; --fg:#1d1d1b; --mut:#6b6a66; --line:#e3e1db; --card:#fff;
+          --g:#1f8a4c; --g2:#cdebd8; --r:#b4442e; --r2:#f6d9d1; --hol:#7a4fd1; }
+  * { box-sizing:border-box }
+  body { margin:0; font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--fg) }
+  header { padding:20px 24px 8px }
+  h1 { font-size:20px; margin:0 0 4px }
+  .sub { color:var(--mut); font-size:13px }
+  .bar { display:flex; gap:16px; flex-wrap:wrap; align-items:center; padding:8px 24px 16px }
+  .seg { display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:var(--card) }
+  .seg button { border:0; background:none; padding:6px 12px; cursor:pointer; font:inherit; color:var(--mut) }
+  .seg button.on { background:var(--fg); color:#fff }
+  main { display:grid; grid-template-columns: minmax(0,1fr) 340px; gap:20px; padding:0 24px 32px }
+  @media (max-width: 1000px) { main { grid-template-columns: 1fr } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px }
+  .card h2 { font-size:14px; margin:0 0 10px }
+  .wrap { overflow:auto; max-height:78vh }
+  table { border-collapse:separate; border-spacing:0; width:100% }
+  th, td { padding:5px 8px; text-align:right; white-space:nowrap; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums }
+  th { position:sticky; top:0; background:var(--card); z-index:1; font-weight:600; font-size:12px; color:var(--mut) }
+  td:first-child, th:first-child { text-align:left; position:sticky; left:0; background:var(--card) }
+  tr.mes td { background:#efede8; font-weight:600; text-align:left; color:var(--mut); font-size:12px }
+  td.c { cursor:pointer; border-radius:4px }
+  td.c:hover { outline:2px solid var(--fg); outline-offset:-2px }
+  td.sel { outline:2px solid var(--fg); outline-offset:-2px }
+  .na { color:#bbb }
+  .hol { color:var(--hol); font-size:11px; margin-left:6px }
+  .chg { font-size:11px; margin-left:4px }
+  .dn { color:var(--g) } .up { color:var(--r) }
+  .warn { color:var(--r); font-size:11px }
+  .opp { display:flex; justify-content:space-between; gap:8px; padding:7px 0; border-bottom:1px solid var(--line); cursor:pointer }
+  .opp:last-child { border:0 }
+  .opp b { font-variant-numeric:tabular-nums }
+  .tag { display:inline-block; font-size:11px; padding:1px 6px; border-radius:10px; background:var(--g2); color:var(--g) }
+  .det table td { text-align:left }
+  .muted { color:var(--mut); font-size:12px }
+  svg { display:block }
+  .legend { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--mut) }
+  .legend i { width:60px; height:10px; border-radius:3px; background:linear-gradient(90deg,var(--g2),#fff,var(--r2)) }
+</style>
+</head>
+<body>
+<header>
+  <h1>Fins de semana 2027 · diárias</h1>
+  <div class="sub" id="sub">carregando…</div>
+</header>
+<div class="bar">
+  <div class="seg" id="dur"></div>
+  <div class="seg" id="modo"><button data-v="noite" class="on">por noite</button><button data-v="total">total</button></div>
+  <div class="legend">barato <i></i> caro (vs. mediana do hotel)</div>
+</div>
+<main>
+  <section class="card"><div class="wrap"><table id="grid"></table></div></section>
+  <aside>
+    <div class="card" style="margin-bottom:16px"><h2>Melhores oportunidades</h2><div id="opps"></div></div>
+    <div class="card det"><h2>Detalhe</h2><div id="det" class="muted">Clique numa célula.</div></div>
+  </aside>
+</main>
+<script>
+const MESES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const fmt = v => "R$ " + v.toLocaleString("pt-BR");
+let D, dur, modo = "noite", sel = null;
+
+function bg(p) {           // p = % vs mediana
+  if (p == null) return "";
+  const t = Math.max(-1, Math.min(1, p / 30));
+  return t < 0 ? `rgba(31,138,76,${0.12 + 0.45 * -t})` : `rgba(180,68,46,${0.08 + 0.35 * t})`;
+}
+const dlabel = (iso, n) => { const d = new Date(iso + "T12:00"); const o = new Date(d); o.setDate(d.getDate() + n);
+  return `${String(d.getDate()).padStart(2,"0")}–${String(o.getDate()).padStart(2,"0")} ${MESES[o.getMonth()]}`; };
+
+function render() {
+  const est = D.estadias.find(e => e.id === dur);
+  const datas = D.datas.filter(d => d.noites === est.noites);
+  let h = "<thead><tr><th>Fim de semana</th>" + D.hoteis.map(x => `<th>${x.nome}</th>`).join("") + "</tr></thead><tbody>";
+  let mes = -1;
+  for (const d of datas) {
+    const m = new Date(d.checkin + "T12:00").getMonth();
+    if (m !== mes) { mes = m; h += `<tr class="mes"><td colspan="${D.hoteis.length + 1}">${MESES[m]} 2027</td></tr>`; }
+    h += `<tr><td>${dlabel(d.checkin, d.noites)}${d.feriado ? `<span class="hol">${d.feriado}</span>` : ""}</td>`;
+    for (const ho of D.hoteis) {
+      const k = `${ho.id}|${d.checkin}|${d.noites}`, c = D.celulas[k];
+      if (!c) { h += `<td class="na">·</td>`; continue; }
+      if (c.preco_noite == null) { h += `<td class="c na" data-k="${k}" title="${c.status}">${c.status === "sem_preco" ? "indisp." : "—"}</td>`; continue; }
+      const v = modo === "noite" ? c.preco_noite : c.preco_total;
+      const ch = c.variacao_pct ? `<span class="chg ${c.variacao_pct < 0 ? "dn" : "up"}">${c.variacao_pct < 0 ? "▼" : "▲"}</span>` : "";
+      h += `<td class="c${sel === k ? " sel" : ""}" data-k="${k}" style="background:${bg(c.vs_mediana_pct)}">${fmt(v)}${ch}</td>`;
+    }
+    h += "</tr>";
+  }
+  document.getElementById("grid").innerHTML = h + "</tbody>";
+  document.querySelectorAll("td.c").forEach(td => td.onclick = () => { sel = td.dataset.k; render(); detail(sel); });
+  opps(est.noites);
+}
+
+function opps(n) {
+  const nome = Object.fromEntries(D.hoteis.map(h => [h.id, h.nome]));
+  const today = new Date().toISOString().slice(0, 10);
+  const xs = Object.entries(D.celulas)
+    .filter(([k, c]) => c.vs_mediana_pct != null && k.endsWith("|" + n) && k.split("|")[1] > today)
+    .sort((a, b) => a[1].vs_mediana_pct - b[1].vs_mediana_pct).slice(0, 10);
+  document.getElementById("opps").innerHTML = xs.length ? xs.map(([k, c]) => { const [h, ci] = k.split("|");
+    return `<div class="opp" data-k="${k}"><span>${nome[h]}<br><span class="muted">${dlabel(ci, +n)}</span></span>
+      <span style="text-align:right"><b>${fmt(c.preco_noite)}</b>/noite<br><span class="tag">${c.vs_mediana_pct}% vs mediana</span></span></div>`; }).join("")
+    : '<div class="muted">Sem dados ainda.</div>';
+  document.querySelectorAll(".opp").forEach(e => e.onclick = () => { sel = e.dataset.k; render(); detail(sel); });
+}
+
+function spark(hist) {
+  if (hist.length < 2) return '<div class="muted">Histórico com 1 ponto.</div>';
+  const W = 300, H = 60, ys = hist.map(x => x[1]), lo = Math.min(...ys), hi = Math.max(...ys) || 1;
+  const pts = hist.map((x, i) => `${(i / (hist.length - 1)) * (W - 8) + 4},${H - 6 - ((x[1] - lo) / ((hi - lo) || 1)) * (H - 12)}`).join(" ");
+  return `<svg width="${W}" height="${H}"><polyline fill="none" stroke="#1d1d1b" stroke-width="1.5" points="${pts}"/></svg>
+    <div class="muted">${hist[0][0]} → ${hist[hist.length-1][0]} · mín ${fmt(lo)} · máx ${fmt(hi)}</div>`;
+}
+
+function detail(k) {
+  const c = D.celulas[k], [h, ci, n] = k.split("|"), nome = D.hoteis.find(x => x.id === h).nome;
+  let s = `<b>${nome}</b><div class="muted">${dlabel(ci, +n)} · ${n} noite(s) · coletado ${c.coletado_em.slice(0,16).replace("T"," ")} UTC</div>`;
+  if (c.preco_noite == null) { document.getElementById("det").innerHTML = s + `<p>Status: ${c.status}</p>`; return; }
+  s += `<p style="font-size:18px;margin:8px 0">${fmt(c.preco_noite)}<span class="muted"> /noite · total ${fmt(c.preco_total)}</span></p>`;
+  s += `<div class="muted">${c.fonte || "fonte ?"} · ${c.regime || "regime não informado"}</div>`;
+  if (!c.hospedes_ok) s += `<div class="warn">⚠ ocupação (2+2) não confirmada na página</div>`;
+  s += `<h2 style="margin-top:12px">Histórico</h2>` + spark(c.historico);
+  if (c.ofertas?.length) s += `<h2 style="margin-top:12px">Ofertas</h2><table>` +
+    c.ofertas.map(o => `<tr><td>${o.fonte || "—"}<br><span class="muted">${o.regime || ""}</span></td><td style="text-align:right">${fmt(o.preco)}</td></tr>`).join("") + "</table>";
+  document.getElementById("det").innerHTML = s;
+}
+
+fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  D = d; dur = d.estadias[0].id;
+  const o = d.ocupacao;
+  document.getElementById("sub").textContent =
+    `${o.adultos} adultos + crianças de ${o.idades_criancas.join(" e ")} anos · fonte Google Hotels · ${d.total_observacoes} cotações · atualizado ${d.gerado_em.slice(0,16).replace("T"," ")} UTC`;
+  document.getElementById("dur").innerHTML = d.estadias.map(e =>
+    `<button data-v="${e.id}" class="${e.id === dur ? "on" : ""}">${e.id === "sex-dom" ? "sex → dom" : "sáb → dom"}</button>`).join("");
+  document.querySelectorAll("#dur button").forEach(b => b.onclick = () => { dur = b.dataset.v; sel = null;
+    document.querySelectorAll("#dur button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+  document.querySelectorAll("#modo button").forEach(b => b.onclick = () => { modo = b.dataset.v;
+    document.querySelectorAll("#modo button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+  render();
+}).catch(e => document.getElementById("sub").textContent = "Erro ao carregar data.json: " + e);
+</script>
+</body>
+</html>
