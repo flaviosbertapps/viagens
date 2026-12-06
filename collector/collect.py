@@ -10,6 +10,7 @@ from common import CONFIG, ROOT, estadias, feriado_proximo, google_ts, gravar_ob
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 OCC = CONFIG["ocupacao"]
+DEBUG = ROOT / "data" / "debug"
 N_HOSP = OCC["adultos"] + len(OCC["idades_criancas"])
 FONTES = r"(Booking\.com|Expedia[\w\.]*|Hot[ée]is\.com|Hotels\.com|Decolar[\w\.]*|Trip\.com|Agoda|Priceline|Zarpo|Vrbo|Accor[\w ]*|ALL\.com|Site oficial|[A-Z][\w&\.\- ]{2,40}(?:Resort|Hotel|Hotéis)[\w ]*)"
 REGIMES = [("pensão completa", r"pens[ãa]o completa|todas as refei"), ("all inclusive", r"all[- ]inclusive|tudo inclu"),
@@ -111,19 +112,30 @@ def coletar_um(page, h, ci, n, qs_cache):
             except Exception:
                 pass
             seg = painel(page.inner_text("body"), h["match"])
+            for _ in range(6):  # precos carregam depois do painel
+                if not seg or re.search(r"\nR\$\s?[\d\.]+\n", seg):
+                    break
+                page.wait_for_timeout(2000)
+                seg = painel(page.inner_text("body"), h["match"])
             if seg:
                 m = re.search(r"[?&]qs=([^&]+)", page.url)
                 if m:
                     qs_cache[h["id"]] = m.group(1)
                 break
+        dbg = DEBUG / f"{h['id']}_{ci}_{n}"
+        dbg.with_suffix(".txt").write_text(page.inner_text("body"))
         if not seg:
+            page.screenshot(path=str(dbg.with_suffix(".png")))
             row["status"] = "hotel_nao_encontrado"; return row
         ofs = ofertas(seg)
         row["hospedes_ok"] = "1" if re.search(rf"\b{N_HOSP} hóspedes", seg) else "0"
         if not ofs:
+            page.screenshot(path=str(dbg.with_suffix(".png")), full_page=True)
             row["status"] = "sem_preco"
             row["ofertas"] = json.dumps({"trecho": seg[:300]}, ensure_ascii=False)
             return row
+        if not re.search(r"\nR\$", seg) or len(ofs) < 2:
+            page.screenshot(path=str(dbg.with_suffix(".png")), full_page=True)
         melhor = min(ofs, key=lambda o: o["preco"])
         row.update(status="ok", preco_noite=melhor["preco"], preco_total=melhor["preco"] * n,
                    fonte=melhor["fonte"], regime=melhor["regime"] or regime(seg),
@@ -138,6 +150,7 @@ def main():
     tarefas = prioridade(ler_obs(), date.today())[:lote]
     print(f"{len(tarefas)} tarefas neste lote")
     rows, qs_cache = [], {}
+    import shutil; shutil.rmtree(DEBUG, ignore_errors=True); DEBUG.mkdir(parents=True)
     with sync_playwright() as p:
         b = p.chromium.launch()
         ctx = b.new_context(user_agent=UA, locale="pt-BR", timezone_id="America/Sao_Paulo",
