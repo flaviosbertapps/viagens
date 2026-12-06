@@ -1,0 +1,1266 @@
+{
+  "google": [
+    {
+      "hotel": "jequitimar",
+      "checkin": "2027-03-12",
+      "noites": 2,
+      "tag": "g_jequitimar_0312_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Sofitel%20Guaruj%C3%A1%20Jequitimar&hl=pt-BR&gl=br&curr=BRL&ts=CAAaFhIUEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwj4xoiq2b2YAxUAAAAAHQAAAAAQBQ",
+      "cards": 0,
+      "url_hotel": "https://www.google.com/travel/search?q=Sofitel%20Guaruj%C3%A1%20Jequitimar&hl=pt-BR&gl=br&curr=BRL&ts=CAAaFhIUEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwj4xoiq2b2YAxUAAAAAHQAAAAAQBQ",
+      "guests_erro": "Locator.click: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator(\"button[aria-label*='riança']\").last\n  -     - locator resolved to <button jsname=\"TdyTDe\" jscontroller=\"soHxf\" data-tooltip-i",
+      "url_pos_guests": "https://www.google.com/travel/search?q=Sofitel%20Guaruj%C3%A1%20Jequitimar&hl=pt-BR&gl=br&curr=BRL&ts=CAAaFhIUEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwj4xoiq2b2YAxUAAAAAHQAAAAAQBQ",
+      "titulo": "Sofitel Guarujá Jequitimar - Pesquisa de hotéis do Google",
+      "precos": [],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": []
+    },
+    {
+      "hotel": "jequitimar",
+      "checkin": "2027-03-13",
+      "noites": 1,
+      "tag": "g_jequitimar_0313_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Sofitel%20Guaruj%C3%A1%20Jequitimar&hl=pt-BR&gl=br&curr=BRL&ts=CAAaFhIUEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwjg2MCy2b2YAxUAAAAAHQAAAAAQBQ",
+      "cards": 0,
+      "url_hotel": "https://www.google.com/travel/search?q=Sofitel%20Guaruj%C3%A1%20Jequitimar&hl=pt-BR&gl=br&curr=BRL&ts=CAAaFhIUEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwjg2MCy2b2YAxUAAAAAHQAAAAAQBQ",
+      "titulo": "Sofitel Guarujá Jequitimar - Pesquisa de hotéis do Google",
+      "precos": [],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": []
+    },
+    {
+      "hotel": "jequitimar",
+      "checkin": "2027-05-14",
+      "noites": 2,
+      "tag": "g_jequitimar_0514_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Sofitel%20Guaruj%C3%A1%20Jequitimar&hl=pt-BR&gl=br&curr=BRL&ts=CAAaFhIUEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwiI7ui42b2YAxUAAAAAHQAAAAAQBA",
+      "cards": 0,
+      "url_hotel": "https://www.google.com/travel/search?q=Sofitel%20Guaruj%C3%A1%20Jequitimar&hl=pt-BR&gl=br&curr=BRL&ts=CAAaFhIUEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwiI7ui42b2YAxUAAAAAHQAAAAAQBA",
+      "titulo": "Sofitel Guarujá Jequitimar - Pesquisa de hotéis do Google",
+      "precos": [],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": []
+    },
+    {
+      "hotel": "jequitimar",
+      "checkin": "2027-05-15",
+      "noites": 1,
+      "tag": "g_jequitimar_0515_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Sofitel%20Guaruj%C3%A1%20Jequitimar&hl=pt-BR&gl=br&curr=BRL&ts=CAAaFhIUEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwiYoIq_2b2YAxUAAAAAHQAAAAAQBA",
+      "cards": 0,
+      "url_hotel": "https://www.google.com/travel/search?q=Sofitel%20Guaruj%C3%A1%20Jequitimar&hl=pt-BR&gl=br&curr=BRL&ts=CAAaFhIUEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwiYoIq_2b2YAxUAAAAAHQAAAAAQBA",
+      "titulo": "Sofitel Guarujá Jequitimar - Pesquisa de hotéis do Google",
+      "precos": [],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": []
+    },
+    {
+      "hotel": "novotel_itu",
+      "checkin": "2027-03-12",
+      "noites": 2,
+      "tag": "g_novotel_itu_0312_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Novotel%20Itu%20Golf%20%26%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MihDaG9JOU5YN3BZTHRqcXFvQVJvTkwyY3ZNVEZuWm10dE1EUnVOUkFC&ved=0CAAQ5JsGahcKEwjQuvTF2b2YAxUAAAAAHQAAAAAQBg",
+      "cards": 12,
+      "url_hotel": "https://www.google.com/travel/search?q=Novotel%20Itu%20Golf%20%26%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MihDaG9JOU5YN3BZTHRqcXFvQVJvTkwyY3ZNVEZuWm10dE1EUnVOUkFC&ved=0CAAQ5JsGahcKEwjQuvTF2b2YAxUAAAAAHQAAAAAQBg",
+      "guests_erro": "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"[aria-label*='óspede'], [aria-label*='viajante'], [aria-label*='Número de']\").first\n",
+      "url_pos_guests": "https://www.google.com/travel/search?q=Novotel%20Itu%20Golf%20%26%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MihDaG9JOU5YN3BZTHRqcXFvQVJvTkwyY3ZNVEZuWm10dE1EUnVOUkFC&ved=0CAAQ5JsGahcKEwjQuvTF2b2YAxUAAAAAHQAAAAAQBg",
+      "titulo": "Hotel Novotel Itu Golf & Resort: hotéis no Google",
+      "precos": [
+        "R$ 411",
+        "R$ 2.205",
+        "R$ 1.542",
+        "R$ 355",
+        "R$ 353",
+        "R$ 262",
+        "R$ 232",
+        "R$ 320",
+        "R$ 120",
+        "R$ 618",
+        "R$ 1.525",
+        "R$ 1.478",
+        "R$ 215",
+        "R$ 1.267",
+        "R$ 1.107",
+        "R$ 160",
+        "R$ 1.489",
+        "R$ 727",
+        "R$ 1.433",
+        "R$ 1.219"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com",
+        "Site oficial"
+      ]
+    },
+    {
+      "hotel": "novotel_itu",
+      "checkin": "2027-03-13",
+      "noites": 1,
+      "tag": "g_novotel_itu_0313_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Novotel%20Itu%20Golf%20%26%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwig4fLR2b2YAxUAAAAAHQAAAAAQBg&qs=MihDaG9JOU5YN3BZTHRqcXFvQVJvTkwyY3ZNVEZuWm10dE1EUnVOUkFC",
+      "cards": 7,
+      "url_hotel": "https://www.google.com/travel/search?q=Novotel%20Itu%20Golf%20%26%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CCsQh-kJahcKEwig4fLR2b2YAxUAAAAAHQAAAAAQFQ&qs=MihDaG9JOU5YN3BZTHRqcXFvQVJvTkwyY3ZNVEZuWm10dE1EUnVOUkFC",
+      "titulo": "Hotel Novotel Itu Golf & Resort: hotéis no Google",
+      "precos": [
+        "R$ 423",
+        "R$ 1.219",
+        "R$ 365",
+        "R$ 413",
+        "R$ 234",
+        "R$ 291",
+        "R$ 243",
+        "R$ 110",
+        "R$ 320",
+        "R$ 216",
+        "R$ 1.785",
+        "R$ 291",
+        "R$ 350",
+        "R$ 1.242",
+        "R$ 3.550",
+        "R$ 147",
+        "R$ 120",
+        "R$ 320",
+        "R$ 215",
+        "R$ 140"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Agoda",
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com"
+      ]
+    },
+    {
+      "hotel": "novotel_itu",
+      "checkin": "2027-05-14",
+      "noites": 2,
+      "tag": "g_novotel_itu_0514_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Novotel%20Itu%20Golf%20%26%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MihDaG9JOU5YN3BZTHRqcXFvQVJvTkwyY3ZNVEZuWm10dE1EUnVOUkFC&ved=0CAAQ5JsGahcKEwi4w4jb2b2YAxUAAAAAHQAAAAAQBg",
+      "cards": 12,
+      "url_hotel": "https://www.google.com/travel/search?q=Novotel%20Itu%20Golf%20%26%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MihDaG9JOU5YN3BZTHRqcXFvQVJvTkwyY3ZNVEZuWm10dE1EUnVOUkFC&ved=0CAAQ5JsGahcKEwi4w4jb2b2YAxUAAAAAHQAAAAAQBg",
+      "titulo": "Hotel Novotel Itu Golf & Resort: hotéis no Google",
+      "precos": [
+        "R$ 382",
+        "R$ 2.430",
+        "R$ 1.045",
+        "R$ 353",
+        "R$ 1.700",
+        "R$ 375",
+        "R$ 2.900",
+        "R$ 234",
+        "R$ 735",
+        "R$ 207",
+        "R$ 1.525",
+        "R$ 2.900",
+        "R$ 242",
+        "R$ 320",
+        "R$ 120",
+        "R$ 618",
+        "R$ 1.189",
+        "R$ 1.478",
+        "R$ 180",
+        "R$ 1.433"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Agoda",
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com",
+        "Site oficial"
+      ]
+    },
+    {
+      "hotel": "novotel_itu",
+      "checkin": "2027-05-15",
+      "noites": 1,
+      "tag": "g_novotel_itu_0515_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Novotel%20Itu%20Golf%20%26%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MihDaG9JOU5YN3BZTHRqcXFvQVJvTkwyY3ZNVEZuWm10dE1EUnVOUkFC&ved=0CAAQ5JsGahcKEwiwz9nk2b2YAxUAAAAAHQAAAAAQBg",
+      "cards": 5,
+      "url_hotel": "https://www.google.com/travel/search?q=Novotel%20Itu%20Golf%20%26%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MihDaG9JOU5YN3BZTHRqcXFvQVJvTkwyY3ZNVEZuWm10dE1EUnVOUkFC&ved=0CBMQh-kJahcKEwiwz9nk2b2YAxUAAAAAHQAAAAAQFw",
+      "titulo": "Hotel Novotel Itu Golf & Resort: hotéis no Google",
+      "precos": [
+        "R$ 384",
+        "R$ 1.785",
+        "R$ 384",
+        "R$ 413",
+        "R$ 234",
+        "R$ 238",
+        "R$ 120",
+        "R$ 320",
+        "R$ 216",
+        "R$ 1.219",
+        "R$ 1.165",
+        "R$ 350",
+        "R$ 140",
+        "R$ 291",
+        "R$ 125",
+        "R$ 413",
+        "R$ 160",
+        "R$ 180",
+        "R$ 2.240.",
+        "R$ 384"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Hotels.com"
+      ]
+    },
+    {
+      "hotel": "mavsa",
+      "checkin": "2027-03-12",
+      "noites": 2,
+      "tag": "g_mavsa_0312_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Mavsa%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MiRDaGNJOHRQM29LMnZzYVVVR2dzdlp5OHhkR1JvT1dzeGNoQUI&ved=0CAAQ5JsGahcKEwigiI_u2b2YAxUAAAAAHQAAAAAQBg",
+      "cards": 17,
+      "url_hotel": "https://www.google.com/travel/search?q=Mavsa%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MiRDaGNJOHRQM29LMnZzYVVVR2dzdlp5OHhkR1JvT1dzeGNoQUI&ved=0CBgQh-kJahcKEwigiI_u2b2YAxUAAAAAHQAAAAAQFw",
+      "guests_erro": "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"[aria-label*='óspede'], [aria-label*='viajante'], [aria-label*='Número de']\").first\n",
+      "url_pos_guests": "https://www.google.com/travel/search?q=Mavsa%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MiRDaGNJOHRQM29LMnZzYVVVR2dzdlp5OHhkR1JvT1dzeGNoQUI&ved=0CBgQh-kJahcKEwigiI_u2b2YAxUAAAAAHQAAAAAQFw",
+      "titulo": "Mavsa Resort: hotéis no Google",
+      "precos": [
+        "R$ 350",
+        "R$ 224",
+        "R$ 233",
+        "R$ 308",
+        "R$ 1.520",
+        "R$ 244",
+        "R$ 669",
+        "R$ 3.953",
+        "R$ 598",
+        "R$ 393",
+        "R$ 1.360",
+        "R$ 389",
+        "R$ 224",
+        "R$ 3.953",
+        "R$ 3.953",
+        "R$ 5.216",
+        "R$ 3.953",
+        "R$ 4.175",
+        "R$ 3.438",
+        "R$ 112"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Site oficial"
+      ]
+    },
+    {
+      "hotel": "mavsa",
+      "checkin": "2027-03-13",
+      "noites": 1,
+      "tag": "g_mavsa_0313_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Mavsa%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwjY-c352b2YAxUAAAAAHQAAAAAQBw&qs=MiRDaGNJOHRQM29LMnZzYVVVR2dzdlp5OHhkR1JvT1dzeGNoQUI",
+      "cards": 15,
+      "url_hotel": "https://www.google.com/travel/search?q=Mavsa%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CBMQh-kJahcKEwjY-c352b2YAxUAAAAAHQAAAAAQFw&qs=MiRDaGNJOHRQM29LMnZzYVVVR2dzdlp5OHhkR1JvT1dzeGNoQUI",
+      "titulo": "Mavsa Resort: hotéis no Google",
+      "precos": [
+        "R$ 350",
+        "R$ 418",
+        "R$ 233",
+        "R$ 287",
+        "R$ 244",
+        "R$ 669",
+        "R$ 393",
+        "R$ 224",
+        "R$ 632",
+        "R$ 593",
+        "R$ 389",
+        "R$ 224",
+        "R$ 3.101.",
+        "R$ 112",
+        "R$ 244",
+        "R$ 233",
+        "R$ 276",
+        "R$ 1.098",
+        "R$ 1.101",
+        "R$ 233"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Hotels.com"
+      ]
+    },
+    {
+      "hotel": "mavsa",
+      "checkin": "2027-05-14",
+      "noites": 2,
+      "tag": "g_mavsa_0514_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Mavsa%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwjY9d2C2r2YAxUAAAAAHQAAAAAQBw&qs=MiRDaGNJOHRQM29LMnZzYVVVR2dzdlp5OHhkR1JvT1dzeGNoQUI",
+      "cards": 17,
+      "url_hotel": "https://www.google.com/travel/search?q=Mavsa%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&ved=0CAoQh-kJahcKEwjY9d2C2r2YAxUAAAAAHQAAAAAQGQ&qs=MiRDaGNJOHRQM29LMnZzYVVVR2dzdlp5OHhkR1JvT1dzeGNoQUI",
+      "titulo": "Mavsa Resort: hotéis no Google",
+      "precos": [
+        "R$ 224",
+        "R$ 2.482",
+        "R$ 1.120",
+        "R$ 604",
+        "R$ 810",
+        "R$ 1.076",
+        "R$ 393",
+        "R$ 790",
+        "R$ 2.392",
+        "R$ 224",
+        "R$ 3.725",
+        "R$ 3.725",
+        "R$ 3.248",
+        "R$ 2.509",
+        "R$ 2.594",
+        "R$ 2.600",
+        "R$ 4.331",
+        "R$ 3.725",
+        "R$ 4.331",
+        "R$ 3.725"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Agoda",
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com",
+        "Site oficial",
+        "Trip.com"
+      ]
+    },
+    {
+      "hotel": "mavsa",
+      "checkin": "2027-05-15",
+      "noites": 1,
+      "tag": "g_mavsa_0515_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Mavsa%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiRDaGNJOHRQM29LMnZzYVVVR2dzdlp5OHhkR1JvT1dzeGNoQUI&ved=0CAAQ5JsGahcKEwig8uWL2r2YAxUAAAAAHQAAAAAQBg",
+      "cards": 15,
+      "url_hotel": "https://www.google.com/travel/search?q=Mavsa%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiRDaGNJOHRQM29LMnZzYVVVR2dzdlp5OHhkR1JvT1dzeGNoQUI&ved=0CA0Qh-kJahcKEwig8uWL2r2YAxUAAAAAHQAAAAAQFw",
+      "titulo": "Mavsa Resort: hotéis no Google",
+      "precos": [
+        "R$ 224",
+        "R$ 418",
+        "R$ 2.634",
+        "R$ 393",
+        "R$ 1.260",
+        "R$ 3.291",
+        "R$ 362",
+        "R$ 1.350",
+        "R$ 111",
+        "R$ 224",
+        "R$ 2.634",
+        "R$ 2.634",
+        "R$ 2.694",
+        "R$ 2.782",
+        "R$ 112",
+        "R$ 244",
+        "R$ 233",
+        "R$ 276",
+        "R$ 1.098",
+        "R$ 1.101"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Hotels.com"
+      ]
+    },
+    {
+      "hotel": "santa_monica",
+      "checkin": "2027-03-12",
+      "noites": 2,
+      "tag": "g_santa_monica_0312_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Hotel%20Fazenda%20Santa%20M%C3%B4nica%20Louveira&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwj4x5SV2r2YAxUAAAAAHQAAAAAQBg&qs=MiZDaGdJck9IS3RfbVJwUGFuQVJvTEwyY3ZNWFJrYURSZmVYa1FBUQ",
+      "cards": 43,
+      "url_hotel": "https://www.google.com/travel/search?q=Hotel%20Fazenda%20Santa%20M%C3%B4nica%20Louveira&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAcQh-kJahcKEwj4x5SV2r2YAxUAAAAAHQAAAAAQFQ&qs=MiZDaGdJck9IS3RfbVJwUGFuQVJvTEwyY3ZNWFJrYURSZmVYa1FBUQ",
+      "guests_erro": "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"[aria-label*='óspede'], [aria-label*='viajante'], [aria-label*='Número de']\").first\n  -     - locator resolved to <a role=\"li",
+      "url_pos_guests": "https://www.google.com/travel/search?q=Hotel%20Fazenda%20Santa%20M%C3%B4nica%20Louveira&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAcQh-kJahcKEwj4x5SV2r2YAxUAAAAAHQAAAAAQFQ&qs=MiZDaGdJck9IS3RfbVJwUGFuQVJvTEwyY3ZNWFJrYURSZmVYa1FBUQ",
+      "titulo": "Hotel Fazenda Santa Mônica: hotéis no Google",
+      "precos": [
+        "R$ 1.401",
+        "R$ 283",
+        "R$ 372",
+        "R$ 380",
+        "R$ 275",
+        "R$ 342",
+        "R$ 1.152",
+        "R$ 1.824",
+        "R$ 142",
+        "R$ 623",
+        "R$ 414",
+        "R$ 245",
+        "R$ 350",
+        "R$ 324",
+        "R$ 364",
+        "R$ 593",
+        "R$ 353",
+        "R$ 352",
+        "R$ 517",
+        "R$ 160"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Agoda",
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com",
+        "Site oficial"
+      ]
+    },
+    {
+      "hotel": "santa_monica",
+      "checkin": "2027-03-13",
+      "noites": 1,
+      "tag": "g_santa_monica_0313_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Hotel%20Fazenda%20Santa%20M%C3%B4nica%20Louveira&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwi4786g2r2YAxUAAAAAHQAAAAAQBw&qs=MiZDaGdJck9IS3RfbVJwUGFuQVJvTEwyY3ZNWFJrYURSZmVYa1FBUQ",
+      "cards": 46,
+      "url_hotel": "https://www.google.com/travel/search?q=Hotel%20Fazenda%20Santa%20M%C3%B4nica%20Louveira&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwi4786g2r2YAxUAAAAAHQAAAAAQBw&qs=MiZDaGdJck9IS3RfbVJwUGFuQVJvTEwyY3ZNWFJrYURSZmVYa1FBUQ",
+      "titulo": "Hotel Fazenda Santa Mônica: hotéis no Google",
+      "precos": [
+        "R$ 377",
+        "R$ 380",
+        "R$ 1.401",
+        "R$ 283",
+        "R$ 275",
+        "R$ 347",
+        "R$ 142",
+        "R$ 303",
+        "R$ 257",
+        "R$ 414",
+        "R$ 1.286",
+        "R$ 357",
+        "R$ 441",
+        "R$ 352",
+        "R$ 350",
+        "R$ 593",
+        "R$ 160",
+        "R$ 293",
+        "R$ 1.401",
+        "R$ 1.401"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br"
+      ]
+    },
+    {
+      "hotel": "santa_monica",
+      "checkin": "2027-05-14",
+      "noites": 2,
+      "tag": "g_santa_monica_0514_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Hotel%20Fazenda%20Santa%20M%C3%B4nica%20Louveira&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiZDaGdJck9IS3RfbVJwUGFuQVJvTEwyY3ZNWFJrYURSZmVYa1FBUQ&ved=0CAAQ5JsGahcKEwiYt-Wp2r2YAxUAAAAAHQAAAAAQBg",
+      "cards": 43,
+      "url_hotel": "https://www.google.com/travel/search?q=Hotel%20Fazenda%20Santa%20M%C3%B4nica%20Louveira&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiZDaGdJck9IS3RfbVJwUGFuQVJvTEwyY3ZNWFJrYURSZmVYa1FBUQ&ved=0CAcQh-kJahcKEwiYt-Wp2r2YAxUAAAAAHQAAAAAQFg",
+      "titulo": "Hotel Fazenda Santa Mônica: hotéis no Google",
+      "precos": [
+        "R$ 1.364",
+        "R$ 382",
+        "R$ 1.448",
+        "R$ 374",
+        "R$ 142",
+        "R$ 275",
+        "R$ 1.043",
+        "R$ 623",
+        "R$ 209",
+        "R$ 415",
+        "R$ 444",
+        "R$ 1.855",
+        "R$ 324",
+        "R$ 2.867",
+        "R$ 399",
+        "R$ 369",
+        "R$ 460",
+        "R$ 353",
+        "R$ 671",
+        "R$ 160"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Agoda",
+        "Booking.com",
+        "Expedia.com.br",
+        "Site oficial"
+      ]
+    },
+    {
+      "hotel": "santa_monica",
+      "checkin": "2027-05-15",
+      "noites": 1,
+      "tag": "g_santa_monica_0515_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Hotel%20Fazenda%20Santa%20M%C3%B4nica%20Louveira&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiZDaGdJck9IS3RfbVJwUGFuQVJvTEwyY3ZNWFJrYURSZmVYa1FBUQ&ved=0CAAQ5JsGahcKEwjI3ouz2r2YAxUAAAAAHQAAAAAQBg",
+      "cards": 43,
+      "url_hotel": "https://www.google.com/travel/search?q=Hotel%20Fazenda%20Santa%20M%C3%B4nica%20Louveira&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiZDaGdJck9IS3RfbVJwUGFuQVJvTEwyY3ZNWFJrYURSZmVYa1FBUQ&ved=0CAAQ5JsGahcKEwjI3ouz2r2YAxUAAAAAHQAAAAAQBg",
+      "titulo": "Hotel Fazenda Santa Mônica: hotéis no Google",
+      "precos": [
+        "R$ 377",
+        "R$ 380",
+        "R$ 1.401",
+        "R$ 275",
+        "R$ 347",
+        "R$ 142",
+        "R$ 252",
+        "R$ 415",
+        "R$ 319",
+        "R$ 1.286",
+        "R$ 1.855",
+        "R$ 357",
+        "R$ 441",
+        "R$ 350",
+        "R$ 160",
+        "R$ 293",
+        "R$ 623",
+        "R$ 385",
+        "R$ 1.401",
+        "R$ 1.401"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com"
+      ]
+    },
+    {
+      "hotel": "royal_palm",
+      "checkin": "2027-03-12",
+      "noites": 2,
+      "tag": "g_royal_palm_0312_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Royal%20Palm%20Plaza%20Resort%20Campinas&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwiQ1ui82r2YAxUAAAAAHQAAAAAQBg&qs=MiRDaGNJemFfdXdlTGg5NndWR2dzdlp5OHhNakY2TWpFeU5SQUI",
+      "cards": 9,
+      "url_hotel": "https://www.google.com/travel/search?q=Royal%20Palm%20Plaza%20Resort%20Campinas&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwiQ1ui82r2YAxUAAAAAHQAAAAAQBg&qs=MiRDaGNJemFfdXdlTGg5NndWR2dzdlp5OHhNakY2TWpFeU5SQUI",
+      "guests_erro": "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"[aria-label*='óspede'], [aria-label*='viajante'], [aria-label*='Número de']\").first\n",
+      "url_pos_guests": "https://www.google.com/travel/search?q=Royal%20Palm%20Plaza%20Resort%20Campinas&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwiQ1ui82r2YAxUAAAAAHQAAAAAQBg&qs=MiRDaGNJemFfdXdlTGg5NndWR2dzdlp5OHhNakY2TWpFeU5SQUI",
+      "titulo": "Royal Palm Plaza Resort Campinas: hotéis no Google",
+      "precos": [
+        "R$ 286",
+        "R$ 476",
+        "R$ 474",
+        "R$ 507",
+        "R$ 306",
+        "R$ 292",
+        "R$ 281",
+        "R$ 304",
+        "R$ 252",
+        "R$ 151",
+        "R$ 2.474",
+        "R$ 470",
+        "R$ 214",
+        "R$ 223",
+        "R$ 2.167",
+        "R$ 212",
+        "R$ 494",
+        "R$ 335",
+        "R$ 408",
+        "R$ 660"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com",
+        "Site oficial"
+      ]
+    },
+    {
+      "hotel": "royal_palm",
+      "checkin": "2027-03-13",
+      "noites": 1,
+      "tag": "g_royal_palm_0313_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Royal%20Palm%20Plaza%20Resort%20Campinas&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwjY97HI2r2YAxUAAAAAHQAAAAAQBw&qs=MiRDaGNJemFfdXdlTGg5NndWR2dzdlp5OHhNakY2TWpFeU5SQUI",
+      "cards": 8,
+      "url_hotel": "https://www.google.com/travel/search?q=Royal%20Palm%20Plaza%20Resort%20Campinas&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwjY97HI2r2YAxUAAAAAHQAAAAAQKQ&qs=MidDaGtJcHRPTnRKWFhfSVJUR2cwdlp5OHhNV1k0YkRKdVh6WnpFQUU",
+      "titulo": "Royal Palm Tower Campinas (Anhanguera): hotéis no Google",
+      "precos": [
+        "R$ 360",
+        "R$ 318",
+        "R$ 251",
+        "R$ 260",
+        "R$ 474",
+        "R$ 507",
+        "R$ 281",
+        "R$ 314",
+        "R$ 151",
+        "R$ 470",
+        "R$ 476",
+        "R$ 223",
+        "R$ 1.740",
+        "R$ 292",
+        "R$ 212",
+        "R$ 290",
+        "R$ 289",
+        "R$ 238",
+        "R$ 230",
+        "R$ 660"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com",
+        "Site oficial"
+      ]
+    },
+    {
+      "hotel": "royal_palm",
+      "checkin": "2027-05-14",
+      "noites": 2,
+      "tag": "g_royal_palm_0514_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Royal%20Palm%20Plaza%20Resort%20Campinas&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiRDaGNJemFfdXdlTGg5NndWR2dzdlp5OHhNakY2TWpFeU5SQUI&ved=0CAAQ5JsGahcKEwjguuHR2r2YAxUAAAAAHQAAAAAQBg",
+      "cards": 11,
+      "url_hotel": "https://www.google.com/travel/search?q=Royal%20Palm%20Plaza%20Resort%20Campinas&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiRDaGNJemFfdXdlTGg5NndWR2dzdlp5OHhNakY2TWpFeU5SQUI&ved=0CAAQ5JsGahcKEwjguuHR2r2YAxUAAAAAHQAAAAAQBg",
+      "titulo": "Royal Palm Plaza Resort Campinas: hotéis no Google",
+      "precos": [
+        "R$ 207",
+        "R$ 476",
+        "R$ 217",
+        "R$ 312",
+        "R$ 507",
+        "R$ 474",
+        "R$ 273",
+        "R$ 184",
+        "R$ 306",
+        "R$ 386",
+        "R$ 2.244",
+        "R$ 1.806",
+        "R$ 189",
+        "R$ 252",
+        "R$ 151",
+        "R$ 470",
+        "R$ 296",
+        "R$ 358",
+        "R$ 207",
+        "R$ 520"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com",
+        "Site oficial"
+      ]
+    },
+    {
+      "hotel": "royal_palm",
+      "checkin": "2027-05-15",
+      "noites": 1,
+      "tag": "g_royal_palm_0515_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Royal%20Palm%20Plaza%20Resort%20Campinas&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiRDaGNJemFfdXdlTGg5NndWR2dzdlp5OHhNakY2TWpFeU5SQUI&ved=0CAAQ5JsGahcKEwiAma_b2r2YAxUAAAAAHQAAAAAQBg",
+      "cards": 10,
+      "url_hotel": "https://www.google.com/travel/search?q=Royal%20Palm%20Plaza%20Resort%20Campinas&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MidDaGtJcHRPTnRKWFhfSVJUR2cwdlp5OHhNV1k0YkRKdVh6WnpFQUU&ved=0CAAQ5JsGahcKEwiAma_b2r2YAxUAAAAAHQAAAAAQJg",
+      "titulo": "Royal Palm Tower Campinas (Anhanguera): hotéis no Google",
+      "precos": [
+        "R$ 207",
+        "R$ 318",
+        "R$ 257",
+        "R$ 448",
+        "R$ 286",
+        "R$ 275",
+        "R$ 393",
+        "R$ 487",
+        "R$ 207",
+        "R$ 295",
+        "R$ 448",
+        "R$ 314",
+        "R$ 196",
+        "R$ 261",
+        "R$ 151",
+        "R$ 470",
+        "R$ 214",
+        "R$ 292",
+        "R$ 1.776",
+        "R$ 520"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com",
+        "Site oficial"
+      ]
+    },
+    {
+      "hotel": "taua_atibaia",
+      "checkin": "2027-03-12",
+      "noites": 2,
+      "tag": "g_taua_atibaia_0312_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwjQob3l2r2YAxUAAAAAHQAAAAAQBg&qs=MiRDaGNJdHRudzBzQ3YwSTRyR2dzdlp5OHhkR1JpTUhZeWFoQUI",
+      "cards": 6,
+      "url_hotel": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CBgQh-kJahcKEwjQob3l2r2YAxUAAAAAHQAAAAAQFQ&qs=MiRDaGNJdHRudzBzQ3YwSTRyR2dzdlp5OHhkR1JpTUhZeWFoQUI",
+      "guests_erro": "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"[aria-label*='óspede'], [aria-label*='viajante'], [aria-label*='Número de']\").first\n",
+      "url_pos_guests": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CBgQh-kJahcKEwjQob3l2r2YAxUAAAAAHQAAAAAQFQ&qs=MiRDaGNJdHRudzBzQ3YwSTRyR2dzdlp5OHhkR1JpTUhZeWFoQUI",
+      "titulo": "Tauá Resort & Convention Atibaia: hotéis no Google",
+      "precos": [
+        "R$ 1.650",
+        "R$ 1.268",
+        "R$ 1.973",
+        "R$ 1.002",
+        "R$ 496",
+        "R$ 450",
+        "R$ 2.195",
+        "R$ 2.137",
+        "R$ 1.046",
+        "R$ 352",
+        "R$ 2.443",
+        "R$ 858",
+        "R$ 217",
+        "R$ 1.473",
+        "R$ 1.805",
+        "R$ 333",
+        "R$ 1.662",
+        "R$ 260",
+        "R$ 3.834",
+        "R$ 1.315"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com"
+      ]
+    },
+    {
+      "hotel": "taua_atibaia",
+      "checkin": "2027-03-13",
+      "noites": 1,
+      "tag": "g_taua_atibaia_0313_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MiRDaGNJdHRudzBzQ3YwSTRyR2dzdlp5OHhkR1JpTUhZeWFoQUI&ved=0CAAQ5JsGahcKEwjIgJfx2r2YAxUAAAAAHQAAAAAQBg",
+      "cards": 7,
+      "url_hotel": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MiRDaGNJdHRudzBzQ3YwSTRyR2dzdlp5OHhkR1JpTUhZeWFoQUI&ved=0CAAQ5JsGahcKEwjIgJfx2r2YAxUAAAAAHQAAAAAQBg",
+      "titulo": "Tauá Resort & Convention Atibaia: hotéis no Google",
+      "precos": [
+        "R$ 1.268",
+        "R$ 693",
+        "R$ 352",
+        "R$ 534",
+        "R$ 352",
+        "R$ 1.140",
+        "R$ 450",
+        "R$ 1.080",
+        "R$ 4.421",
+        "R$ 599",
+        "R$ 333",
+        "R$ 260",
+        "R$ 581",
+        "R$ 256",
+        "R$ 1.315",
+        "R$ 527",
+        "R$ 333",
+        "R$ 1.710",
+        "R$ 420",
+        "R$ 1.982."
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com"
+      ]
+    },
+    {
+      "hotel": "taua_atibaia",
+      "checkin": "2027-05-14",
+      "noites": 2,
+      "tag": "g_taua_atibaia_0514_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiRDaGNJdHRudzBzQ3YwSTRyR2dzdlp5OHhkR1JpTUhZeWFoQUI&ved=0CAAQ5JsGahcKEwjYq9v62r2YAxUAAAAAHQAAAAAQBg",
+      "cards": 9,
+      "url_hotel": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiRDaGNJdHRudzBzQ3YwSTRyR2dzdlp5OHhkR1JpTUhZeWFoQUI&ved=0CBMQh-kJahcKEwjYq9v62r2YAxUAAAAAHQAAAAAQFQ",
+      "titulo": "Tauá Resort & Convention Atibaia: hotéis no Google",
+      "precos": [
+        "R$ 2.260",
+        "R$ 1.268",
+        "R$ 1.986",
+        "R$ 1.011",
+        "R$ 450",
+        "R$ 2.152",
+        "R$ 1.057",
+        "R$ 352",
+        "R$ 599",
+        "R$ 247",
+        "R$ 1.443",
+        "R$ 1.135",
+        "R$ 1.323",
+        "R$ 334",
+        "R$ 1.127",
+        "R$ 1.865",
+        "R$ 1.591",
+        "R$ 260",
+        "R$ 676",
+        "R$ 569"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com"
+      ]
+    },
+    {
+      "hotel": "taua_atibaia",
+      "checkin": "2027-05-15",
+      "noites": 1,
+      "tag": "g_taua_atibaia_0515_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwiI_saE272YAxUAAAAAHQAAAAAQBA&qs=MiRDaGNJdHRudzBzQ3YwSTRyR2dzdlp5OHhkR1JpTUhZeWFoQUI",
+      "cards": 7,
+      "url_hotel": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwiI_saE272YAxUAAAAAHQAAAAAQBA&qs=MiRDaGNJdHRudzBzQ3YwSTRyR2dzdlp5OHhkR1JpTUhZeWFoQUI",
+      "titulo": "Tauá Resort & Convention Atibaia: hotéis no Google",
+      "precos": [
+        "R$ 1.268",
+        "R$ 693",
+        "R$ 1.986",
+        "R$ 247",
+        "R$ 352",
+        "R$ 534",
+        "R$ 1.163",
+        "R$ 450",
+        "R$ 485",
+        "R$ 676",
+        "R$ 334",
+        "R$ 260",
+        "R$ 581",
+        "R$ 1.710",
+        "R$ 420",
+        "R$ 2.485",
+        "R$ 1.268",
+        "R$ 2.007.",
+        "R$ 693",
+        "R$ 1.268"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com"
+      ]
+    },
+    {
+      "hotel": "bourbon_atibaia",
+      "checkin": "2027-03-12",
+      "noites": 2,
+      "tag": "g_bourbon_atibaia_0312_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Bourbon%20Atibaia%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MiZDaGdJMy11MHZLT0t5c0QwQVJvTEwyY3ZNWFJuWWpob05UY1FBUQ&ved=0CAAQ5JsGahcKEwiA-J2O272YAxUAAAAAHQAAAAAQBg",
+      "cards": 8,
+      "url_hotel": "https://www.google.com/travel/search?q=Bourbon%20Atibaia%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MiZDaGdJMy11MHZLT0t5c0QwQVJvTEwyY3ZNWFJuWWpob05UY1FBUQ&ved=0CA0Qh-kJahcKEwiA-J2O272YAxUAAAAAHQAAAAAQFg",
+      "guests_erro": "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"[aria-label*='óspede'], [aria-label*='viajante'], [aria-label*='Número de']\").first\n",
+      "url_pos_guests": "https://www.google.com/travel/search?q=Bourbon%20Atibaia%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MiZDaGdJMy11MHZLT0t5c0QwQVJvTEwyY3ZNWFJuWWpob05UY1FBUQ&ved=0CA0Qh-kJahcKEwiA-J2O272YAxUAAAAAHQAAAAAQFg",
+      "titulo": "Bourbon Resort Atibaia: hotéis no Google",
+      "precos": [
+        "R$ 1.650",
+        "R$ 1.268",
+        "R$ 1.973",
+        "R$ 1.002",
+        "R$ 496",
+        "R$ 352",
+        "R$ 2.195",
+        "R$ 1.046",
+        "R$ 424",
+        "R$ 352",
+        "R$ 2.443",
+        "R$ 2.137",
+        "R$ 217",
+        "R$ 1.473",
+        "R$ 333",
+        "R$ 804",
+        "R$ 260",
+        "R$ 1.662",
+        "R$ 569",
+        "R$ 3.834"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com",
+        "Trip.com"
+      ]
+    },
+    {
+      "hotel": "bourbon_atibaia",
+      "checkin": "2027-03-13",
+      "noites": 1,
+      "tag": "g_bourbon_atibaia_0313_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Bourbon%20Atibaia%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MiZDaGdJMy11MHZLT0t5c0QwQVJvTEwyY3ZNWFJuWWpob05UY1FBUQ&ved=0CAAQ5JsGahcKEwiQ2_OZ272YAxUAAAAAHQAAAAAQBg",
+      "cards": 5,
+      "url_hotel": "https://www.google.com/travel/search?q=Bourbon%20Atibaia%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGA0SBwjrDxADGA4yAggAKgcKBToDQlJM&qs=MiZDaGdJMy11MHZLT0t5c0QwQVJvTEwyY3ZNWFJuWWpob05UY1FBUQ&ved=0CBsQh-kJahcKEwiQ2_OZ272YAxUAAAAAHQAAAAAQFg",
+      "titulo": "Bourbon Resort Atibaia: hotéis no Google",
+      "precos": [
+        "R$ 1.268",
+        "R$ 693",
+        "R$ 352",
+        "R$ 534",
+        "R$ 352",
+        "R$ 1.140",
+        "R$ 333",
+        "R$ 260",
+        "R$ 4.421",
+        "R$ 450",
+        "R$ 599",
+        "R$ 581",
+        "R$ 270",
+        "R$ 256",
+        "R$ 1.315",
+        "R$ 527",
+        "R$ 333",
+        "R$ 1.710",
+        "R$ 4.421",
+        "R$ 4.421"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com"
+      ]
+    },
+    {
+      "hotel": "bourbon_atibaia",
+      "checkin": "2027-05-14",
+      "noites": 2,
+      "tag": "g_bourbon_atibaia_0514_2n",
+      "url_busca": "https://www.google.com/travel/search?q=Bourbon%20Atibaia%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiZDaGdJMy11MHZLT0t5c0QwQVJvTEwyY3ZNWFJuWWpob05UY1FBUQ&ved=0CAAQ5JsGahcKEwjIqZqj272YAxUAAAAAHQAAAAAQBg",
+      "cards": 9,
+      "url_hotel": "https://www.google.com/travel/search?q=Bourbon%20Atibaia%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA4SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiZDaGdJMy11MHZLT0t5c0QwQVJvTEwyY3ZNWFJuWWpob05UY1FBUQ&ved=0CA0Qh-kJahcKEwjIqZqj272YAxUAAAAAHQAAAAAQFA",
+      "titulo": "Bourbon Resort Atibaia: hotéis no Google",
+      "precos": [
+        "R$ 2.260",
+        "R$ 1.268",
+        "R$ 1.986",
+        "R$ 1.011",
+        "R$ 247",
+        "R$ 599",
+        "R$ 1.057",
+        "R$ 433",
+        "R$ 517",
+        "R$ 352",
+        "R$ 1.443",
+        "R$ 2.152",
+        "R$ 1.323",
+        "R$ 334",
+        "R$ 801",
+        "R$ 1.127",
+        "R$ 260",
+        "R$ 1.591",
+        "R$ 569",
+        "R$ 676"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com",
+        "Site oficial",
+        "Trip.com"
+      ]
+    },
+    {
+      "hotel": "bourbon_atibaia",
+      "checkin": "2027-05-15",
+      "noites": 1,
+      "tag": "g_bourbon_atibaia_0515_1n",
+      "url_busca": "https://www.google.com/travel/search?q=Bourbon%20Atibaia%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiZDaGdJMy11MHZLT0t5c0QwQVJvTEwyY3ZNWFJuWWpob05UY1FBUQ&ved=0CAAQ5JsGahcKEwjg6rqs272YAxUAAAAAHQAAAAAQBg",
+      "cards": 10,
+      "url_hotel": "https://www.google.com/travel/search?q=Bourbon%20Atibaia%20Resort&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxAFGA8SBwjrDxAFGBAyAggAKgcKBToDQlJM&qs=MiZDaGdJMy11MHZLT0t5c0QwQVJvTEwyY3ZNWFJuWWpob05UY1FBUQ&ved=0CA8Qh-kJahcKEwjg6rqs272YAxUAAAAAHQAAAAAQFg",
+      "titulo": "Bourbon Resort Atibaia: hotéis no Google",
+      "precos": [
+        "R$ 693",
+        "R$ 1.268",
+        "R$ 247",
+        "R$ 1.986",
+        "R$ 534",
+        "R$ 352",
+        "R$ 1.163",
+        "R$ 485",
+        "R$ 334",
+        "R$ 260",
+        "R$ 676",
+        "R$ 450",
+        "R$ 581",
+        "R$ 270",
+        "R$ 1.710",
+        "R$ 2.485",
+        "R$ 2.485",
+        "R$ 2.485",
+        "R$ 3.149",
+        "R$ 2.237"
+      ],
+      "usd": 0,
+      "bloqueio": false,
+      "fontes": [
+        "Booking.com",
+        "Expedia.com.br",
+        "Hotels.com",
+        "Site oficial",
+        "Trip.com"
+      ]
+    }
+  ],
+  "sites": [
+    {
+      "hotel": "santa_monica",
+      "site": "https://hotelfazendasantamonica.com.br/",
+      "status": 200,
+      "url_final": "https://hotelfazendasantamonica.com.br/",
+      "engine_snippets": [
+        "/fixed/css/flatpickr.min.css?ver=7.1.5\" media=\"all\"> <link rel=\"stylesheet\" id=\"omnibees-style-be-css\" href=\"https://hotelfazendasantamonica.com.br/wp-content/plugins/wp-booking-engine/views/fixed/css/style.c",
+        "addon-elements/assets/js/iconHelper.js?ver=1.0\"></script> <script id=\"flatpickr-omnibees-js\" src=\"https://hotelfazendasantamonica.com.br/wp-content/plugins/wp-booking-engine/views/fixed/js/flatpickr.min.js?ve",
+        "ew Date();       var flatpickrElements = document.querySelectorAll(\".flatpicker-omnibees-be\");        flatpickrElements.forEach(function (element) {         flatpickr(element, {           mode: \"range\",      ",
+        "mpleta para 2 adultos\",\"ctaText\":\"Ver disponibilidade\",\"ctaUrl\":\"https:\\/\\/book.omnibees.com\\/hotelresults?q=19725\\u0026lang=pt-PT\\u0026version=4\\u0026CheckIn=25092026\\u0026CheckOut=27092026\\u0026NRooms=1\\u00",
+        "r Agora      </button>     </div>   </form> </div> <script>   console.log(\"Init Omnibees Booking Engine 5.0\");    var bookingEngine = {     init: function () {       this.selectedDate();       this.showGuest(",
+        "rtant;   } </style> <div class=\"motor-reserva\">      <form action=\"https://book.omnibees.com/hotelresults\" method=\"GET\" target=\"_blank\" class=\"motor-reserva-v2\">               <input type=\"hidden\" id=\"hotel\" ",
+        "tor-reserva {     background:       #ffffff      !important;   }    .flatpicker-omnibees-be input,   .hospedes #lista-hospede,   .hotel-selection,   #codigo-promocional input {     color:       #6d6d6d      !",
+        "type=\"hidden\" id=\"version\" name=\"version\" value=\"4\">     <div class=\"flatpicker-omnibees-be\">       <a class=\"input-button\" title=\"toggle\" data-toggle=\"\">         <svg version=\"1.1\" id=\"Capa_1\" xmlns=\"http://"
+      ],
+      "requests_motor": [],
+      "links_reservar": [
+        [
+          "Facebook",
+          "https://www.facebook.com/HotelFazenda"
+        ]
+      ]
+    },
+    {
+      "hotel": "taua_atibaia",
+      "site": "https://tauaresorts.com.br/",
+      "status": 200,
+      "url_final": "https://tauaresorts.com.br/",
+      "engine_snippets": [],
+      "requests_motor": [
+        "https://www.oppuz.com/script/tauareservas.js"
+      ],
+      "links_reservar": [
+        [
+          "",
+          "https://www.facebook.com/TauaResorts"
+        ]
+      ]
+    },
+    {
+      "hotel": "taua_atibaia",
+      "site": "https://tauaresorts.com.br/atibaia/",
+      "status": 200,
+      "url_final": "https://tauaresorts.com.br/atibaia",
+      "engine_snippets": [],
+      "requests_motor": [
+        "https://www.oppuz.com/script/tauareservas.js",
+        "https://www.oppuz.com/track/tauareservas?track[action]=cat&track[info][0][0]=3&track[info][0][1]=atibaia&track[src]=reservas.tauaresorts.com.br%2F&tid=0.3144493720883099&user_id=6b14c5cf3b1a075fe0e11c6f&"
+      ],
+      "links_reservar": [
+        [
+          "",
+          "https://www.facebook.com/TauaResorts"
+        ]
+      ]
+    },
+    {
+      "hotel": "bourbon_atibaia",
+      "site": "https://www.bourbon.com.br/hotel/bourbon-atibaia-resort",
+      "status": 404,
+      "url_final": "https://www.bourbon.com.br/hotel/bourbon-atibaia-resort",
+      "engine_snippets": [
+        "         'bourbonkey.com.br',\\n                'oramont.com',\\n                'omnibees.com'\\n              ],\\n              'accept_incoming': true,\\n              'decorate_forms': true\\n            });\\n",
+        "\",\\\"createdAt\\\":\\\"2026-03-10T14:11:31.963Z\\\"},\\\"bookingSystem\\\":\\\"orangebox\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=1898\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\\",\\\"orangebox",
+        ",\\\"hotelCollection\\\":\\\"$17:props:hotels:0:hotelCollection\\\",\\\"bookingSystem\\\":\\\"omnibees\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=1901\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\",
+        ",\\\"hotelCollection\\\":\\\"$17:props:hotels:3:hotelCollection\\\",\\\"bookingSystem\\\":\\\"omnibees\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=1905\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\",
+        ",\\\"hotelCollection\\\":\\\"$17:props:hotels:3:hotelCollection\\\",\\\"bookingSystem\\\":\\\"omnibees\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=1907\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\",
+        ",\\\"hotelCollection\\\":\\\"$17:props:hotels:3:hotelCollection\\\",\\\"bookingSystem\\\":\\\"omnibees\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=5739\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\",
+        ",\\\"hotelCollection\\\":\\\"$17:props:hotels:3:hotelCollection\\\",\\\"bookingSystem\\\":\\\"omnibees\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=7820\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\",
+        "-03-23T17:31:52.992Z\\\"}],\\\"restaurantOrder\\\":[],\\\"linkOmnibees\\\":\\\"https://book.omnibees.com/hotelresults?c=1319\\u0026q=3720\\\",\\\"isEnabled\\\":true,\\\"updatedAt\\\":\\\"2026-10-06T18:21:25.090Z\\\",\\\"createdAt\\\":\\\"202",
+        "-03-23T17:36:11.083Z\\\"}],\\\"restaurantOrder\\\":[],\\\"linkOmnibees\\\":\\\"https://book.omnibees.com/hotelresults?c=1319\\u0026q=5936\\\",\\\"isEnabled\\\":true,\\\"updatedAt\\\":\\\"2026-07-23T13:40:47.932Z\\\",\\\"createdAt\\\":\\\"202",
+        "-03-23T17:38:05.472Z\\\"}],\\\"restaurantOrder\\\":[],\\\"linkOmnibees\\\":\\\"https://book.omnibees.com/hotelresults?c=1319\\u0026q=1904\\\",\\\"isEnabled\\\":true,\\\"updatedAt\\\":\\\"2026-07-17T18:53:54.921Z\\\",\\\"createdAt\\\":\\\"202"
+      ],
+      "requests_motor": [
+        "https://pub-33947438bedf4a86a487d44d2ed15cb5.r2.dev/media/youtube.svg"
+      ],
+      "links_reservar": [
+        [
+          "reservas@bourbon.com.br",
+          "mailto:reservas@bourbon.com.br"
+        ],
+        [
+          "",
+          "https://www.facebook.com/bourbonhoteis"
+        ]
+      ]
+    },
+    {
+      "hotel": "bourbon_atibaia",
+      "site": "https://www.bourbon.com.br/",
+      "status": 200,
+      "url_final": "https://www.bourbon.com.br/",
+      "engine_snippets": [
+        "           'bourbonkey.com.br',                 'oramont.com',                 'omnibees.com'               ],               'accept_incoming': true,               'decorate_forms': true             });      ",
+        "         'bourbonkey.com.br',\\n                'oramont.com',\\n                'omnibees.com'\\n              ],\\n              'accept_incoming': true,\\n              'decorate_forms': true\\n            });\\n",
+        "\",\\\"createdAt\\\":\\\"2026-03-10T14:11:31.963Z\\\"},\\\"bookingSystem\\\":\\\"orangebox\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=1898\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\\",\\\"orangebox",
+        ",\\\"hotelCollection\\\":\\\"$39:props:hotels:0:hotelCollection\\\",\\\"bookingSystem\\\":\\\"omnibees\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=1901\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\",
+        ",\\\"hotelCollection\\\":\\\"$39:props:hotels:3:hotelCollection\\\",\\\"bookingSystem\\\":\\\"omnibees\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=1905\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\",
+        ",\\\"hotelCollection\\\":\\\"$39:props:hotels:3:hotelCollection\\\",\\\"bookingSystem\\\":\\\"omnibees\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=1907\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\",
+        ",\\\"hotelCollection\\\":\\\"$39:props:hotels:3:hotelCollection\\\",\\\"bookingSystem\\\":\\\"omnibees\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=5739\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\",
+        ",\\\"hotelCollection\\\":\\\"$39:props:hotels:3:hotelCollection\\\",\\\"bookingSystem\\\":\\\"omnibees\\\",\\\"omnibeesURL\\\":\\\"https://book.omnibees.com/hotelresults?q=7820\\\",\\\"orangeboxURL\\\":\\\"https://bbooking.oramont.com/pt\\",
+        "-03-23T17:31:52.992Z\\\"}],\\\"restaurantOrder\\\":[],\\\"linkOmnibees\\\":\\\"https://book.omnibees.com/hotelresults?c=1319\\u0026q=3720\\\",\\\"isEnabled\\\":true,\\\"updatedAt\\\":\\\"2026-10-06T18:21:25.090Z\\\",\\\"createdAt\\\":\\\"202",
+        "-03-23T17:36:11.083Z\\\"}],\\\"restaurantOrder\\\":[],\\\"linkOmnibees\\\":\\\"https://book.omnibees.com/hotelresults?c=1319\\u0026q=5936\\\",\\\"isEnabled\\\":true,\\\"updatedAt\\\":\\\"2026-07-23T13:40:47.932Z\\\",\\\"createdAt\\\":\\\"202"
+      ],
+      "requests_motor": [],
+      "links_reservar": [
+        [
+          "Clique aqui",
+          "https://reservation-widget.tagme.com.br/smartlink/61a784022e30a4002193323c"
+        ],
+        [
+          "Clique aqui",
+          "https://reservation-widget.tagme.com.br/smartlink/658ac73ce90b85007156c006"
+        ],
+        [
+          "Clique aqui",
+          "https://reservation-widget.tagme.com.br/reservation/schedule/64c7fda2aa1d3000536b1de5/reservationWidget"
+        ],
+        [
+          "Clique aqui",
+          "https://reservation-widget.tagme.com.br/smartlink/6581f156c8a687007109fd10"
+        ],
+        [
+          "reservas@bourbon.com.br",
+          "mailto:reservas@bourbon.com.br"
+        ],
+        [
+          "",
+          "https://www.facebook.com/bourbonhoteis"
+        ]
+      ]
+    },
+    {
+      "hotel": "mavsa",
+      "site": "http://www.mavsa.com.br/",
+      "status": 404,
+      "url_final": "http://www.mavsa.com.br/",
+      "engine_snippets": [],
+      "requests_motor": [],
+      "links_reservar": []
+    },
+    {
+      "hotel": "mavsa",
+      "site": "https://mavsa.com.br/",
+      "status": 404,
+      "url_final": "https://mavsa.com.br/",
+      "engine_snippets": [],
+      "requests_motor": [],
+      "links_reservar": []
+    },
+    {
+      "hotel": "mavsa",
+      "site": "https://www.mavsaresort.com.br/",
+      "status": 200,
+      "url_final": "https://www.mavsaresort.com.br/",
+      "engine_snippets": [
+        " --> <!-- ASKSUITE CODE START --> <script id=\"script-infochat\" src=\"https://cdn.asksuite.com/infochat.js?dataConfig=https://control.asksuite.com/api/companies/mavsa-resort-convention-and-spa\"></script> <!-- A",
+        " value=\"https://mavsa.niara.tech/login\" label=\"\" type=\"url\" href=\"https://mavsa.niara.tech/login\" raw_url=\"https://mavsa.niara.tech/login\" target=\"_blank\"> <p class=\"svgclass\"> <i style=\"    margin-right: ",
+        "-infochat\" src=\"https://cdn.asksuite.com/infochat.js?dataConfig=https://control.asksuite.com/api/companies/mavsa-resort-convention-and-spa\"></script> <!-- ASKSUITE CODE END --> <!-- cookies --> <meta name=\"ad",
+        "04743265\" class=\"svg u_1704743265\" data-icon-custom=\"true\" data-icon-name=\"logo-omnibees-000.svg\" aria-labelledby=\"1085996182\"> <title id=\"1085996182\">Powered by Omnibees</title>   <g id=\"Camada_2\" data-name=",
+        "54/res/js/runtime-react.js\"></script></div><!--  Begin Body End Markup --> <!-- ASKSUITE CODE START --> <script id=\"script-infochat\" src=\"https://cdn.asksuite.com/infochat.js?dataConfig=https://control.asksui",
+        "://localhost:4173/widget-rooms.min.js', function() {         //     globalThis._NIARA_WIDGET_QUARTOS(element, data.config);         // })     }) })         }; </script>   <script type=\"text/javascript\">   ",
+        "abel=\"\" type=\"url\" href=\"https://mavsa.niara.tech/login\" raw_url=\"https://mavsa.niara.tech/login\" target=\"_blank\"> <p class=\"svgclass\"> <i style=\"    margin-right: 7px;\" class=\"texto\"> <svg width=\"100%\" he",
+        "ar request = $.ajax({             type: \"POST\",             url: 'https://beapi.omnibees.com/api/BE/GetHotelAvailCalendar',             headers: {                 'Authorization': 'Bearer 5da11b919fda479b1e36",
+        "avascript\" src=\"https://cdn.asksuite.com/infochat.js?dataConfig=https://control.asksuite.com/api/companies/mavsa-resort-convention-and-spa\"></script><meta name=\"adopt-website-id\" content=\"91e679e8-d257-4352-a",
+        "cript><link rel=\"stylesheet\" type=\"text/css\" href=\"https://s3.amazonaws.com/cdn.asksuite.com/infochat.css?v=1793372331454\" id=\"infochat\"><style class=\"style2Months\">div[data-time=\"1796523522661\"]::before { co"
+      ],
+      "requests_motor": [
+        "https://beapi.omnibees.com/api/BE/GetHotelAvailCalendar",
+        "https://widgets.omnibees.com/duda/icones/arrow_left.svg",
+        "https://widgets.omnibees.com/duda/icones/arrow_right.svg"
+      ],
+      "links_reservar": [
+        [
+          "SUSTENTABILIDADE",
+          "https://mavsaresort.siteletsbook.com.br/esg"
+        ],
+        [
+          "RESERVAR",
+          "https://reservas.mavsaresort.com.br/hotels/HOTEL_OMNI_9164"
+        ],
+        [
+          "SUSTENTABILIDADE",
+          "https://mavsaresort.siteletsbook.com.br/esg"
+        ],
+        [
+          "",
+          "https://reservas.mavsaresort.com.br/hotels/HOTEL_OMNI_9164?locate=pt-BR&currencyId=16&destinationName=&mysite=ob&startDate=2026-07-01&endDate=2026-07-31&adults=1&children=0&ag=&childrenAges=&promoCode=&_gl=1*y0vli8*_gcl_aw*R0NMLjE3ODIzMzUxMjAuQ2p3S0NBandnTzdSQmhCS0Vpd0FaTlA4NWpTM3ItcThqX3hnSXctdWZDQmpuQWdoSmNwMjEwWUdqN0lfS3JteGZmbXBvb0txWDk0UDJ4b0NDeFlRQXZEX0J3RQ..*_gcl_au*NjgwNDIzNTI1LjE3Nzk0ODIwMjYuOTM2NDYxNTUxLjE3ODIzMjI5MDYuMTc4MjMyMjkwNQ..*_ga*MTQ1MDc0NTc3LjE3NjI0NDIxMTI.*_ga_YQ474XJB8X*czE3ODIzMzI5MzgkbzQ0JGcxJHQxNzgyMzM1NTQzJGo2MCRsMCRoNDA4MjIxOTI4*_ga_898H8NLHVD*czE3ODIzMzI5MzgkbzE2OSRnMSR0MTc4MjMzNTU0NSRqNjAkbDAkaDc2NDA5MDk0Mw.."
+        ],
+        [
+          "",
+          "https://reservas.mavsaresort.com.br/hotels/HOTEL_OMNI_9164#adults=1&children=0&clientId=1a9591be-8e16-4aba-ba75-9d5cfc2dd9a9&clientName=Motor%20Niara&contentType=property&destinationCountry=BR&destinationName=Mavsa%20Resort&enablePromoCode=true&endDate=2026-12-06&hotelIds[]=HOTEL_OMNI_9164&personName=&propertyId=04f26874-4b5f-488f-8804-5efa5affceee&rooms[]=a1&startDate=2026-12-04"
+        ],
+        [
+          "",
+          "https://reservas.mavsaresort.com.br/hotels/HOTEL_OMNI_9164#adults=1&children=0&clientId=1a9591be-8e16-4aba-ba75-9d5cfc2dd9a9&clientName=Motor%20Niara&contentType=property&destinationCountry=BR&destinationName=Mavsa%20Resort&enablePromoCode=true&endDate=2026-12-06&hotelIds[]=HOTEL_OMNI_9164&personName=&propertyId=04f26874-4b5f-488f-8804-5efa5affceee&rooms[]=a1&startDate=2026-12-04"
+        ],
+        [
+          "",
+          "https://reservas.mavsaresort.com.br/hotels/HOTEL_OMNI_9164?q=9164&locate=pt-BR&currencyId=16&destinationName=&mysite=ob&startDate=2026-12-23&endDate=2026-12-27&adults=1&children=0&ag=&childrenAges=&promoCode=&_gl=1*nu8919*_ga*MTEzODUwMDc2OS4xNzkwODU3ODg0*_ga_898H8NLHVD*czE3OTMwMzg5ODckbzEwJGcxJHQxNzkzMDQwOTQzJGo2MCRsMCRoNjAzMDUzOTc2*_gcl_aw*R0NMLjE3OTA4NTc4ODQuQ2p3S0NBandpZmpWQmhCS0Vpd0FZeDRLOUpVbGhXU3pabHo1OWVsbWtoXzZ0VkpkQnFjb3JNTjFPT1RlenFZdzJQdF9IRVRFUGxmM0Job0NKdVFRQXZEX0J3RQ..*_gcl_au*MTgzODA5NzYzMy4xNzkwODU3ODgzLi0uLS4xNzkyNTg0ODcyLjczMjY5NTkxLjE3OTMwMzkxNjguMTc5MzA0MDAyNA..*_ga_YQ474XJB8X*czE3OTMwMzg5ODYkbzEwJGcxJHQxNzkzMDQwOTQzJGo2MCRsMCRoMjE3NzY2NTU5"
+        ],
+        [
+          "",
+          "https://reservas.mavsaresort.com.br/hotels/HOTEL_OMNI_9164?q=9164&locate=pt-BR&currencyId=16&destinationName=&mysite=ob&startDate=2026-12-23&endDate=2026-12-27&adults=1&children=0&ag=&childrenAges=&promoCode=&_gl=1*nu8919*_ga*MTEzODUwMDc2OS4xNzkwODU3ODg0*_ga_898H8NLHVD*czE3OTMwMzg5ODckbzEwJGcxJHQxNzkzMDQwOTQzJGo2MCRsMCRoNjAzMDUzOTc2*_gcl_aw*R0NMLjE3OTA4NTc4ODQuQ2p3S0NBandpZmpWQmhCS0Vpd0FZeDRLOUpVbGhXU3pabHo1OWVsbWtoXzZ0VkpkQnFjb3JNTjFPT1RlenFZdzJQdF9IRVRFUGxmM0Job0NKdVFRQXZEX0J3RQ..*_gcl_au*MTgzODA5NzYzMy4xNzkwODU3ODgzLi0uLS4xNzkyNTg0ODcyLjczMjY5NTkxLjE3OTMwMzkxNjguMTc5MzA0MDAyNA..*_ga_YQ474XJB8X*czE3OTMwMzg5ODYkbzEwJGcxJHQxNzkzMDQwOTQzJGo2MCRsMCRoMjE3NzY2NTU5"
+        ],
+        [
+          "",
+          "https://reservas.mavsaresort.com.br/hotels/HOTEL_OMNI_9164#adults=1&children=0&clientId=1a9591be-8e16-4aba-ba75-9d5cfc2dd9a9&clientName=Motor%20Niara&contentType=property&destinationCountry=BR&destinationName=Mavsa%20Resort&enablePromoCode=true&endDate=2027-01-03&hotelIds[]=HOTEL_OMNI_9164&personName=&propertyId=04f26874-4b5f-488f-8804-5efa5affceee&rooms[]=a1&startDate=2026-12-29"
+        ],
+        [
+          "",
+          "https://reservas.mavsaresort.com.br/hotels/HOTEL_OMNI_9164#adults=1&children=0&clientId=1a9591be-8e16-4aba-ba75-9d5cfc2dd9a9&clientName=Motor%20Niara&contentType=property&destinationCountry=BR&destinationName=Mavsa%20Resort&enablePromoCode=true&endDate=2027-01-03&hotelIds[]=HOTEL_OMNI_9164&personName=&propertyId=04f26874-4b5f-488f-8804-5efa5affceee&rooms[]=a1&startDate=2026-12-29"
+        ],
+        [
+          "",
+          "https://reservas.mavsaresort.com.br/hotels/HOTEL_OMNI_9164?q=9164&locate=pt-BR&currencyId=16&destinationName=&mysite=ob&startDate=2027-01-08&endDate=2027-01-10&adults=1&children=0&ag=&childrenAges=&promoCode=&_gl=1*kwl7hi*_ga*MTA4NjUxMTExOS4xNzkwODYwNzY5*_ga_898H8NLHVD*czE3OTQ1OTQzNDYkbzIxJGcwJHQxNzk0NTk0MzQ3JGo1OSRsMCRoMTM4MTcxMjE1Mw..*_gcl_aw*R0NMLjE3OTQ1OTQzNDcuQ2owS0NRaUFoOXZYQmhES0FSSXNBTW9vWWhlSE9jQWNVOWhjVnNUZ2Q1SFFhd01zdzRhcDduNnhTbW8yT0I1V3hCRm5vSHRLRUZRV3E1UWFBbXZqRUFMd193Y0I.*_gcl_au*MTI4OTYzODY2Mi4xNzkwODYwNzcwLi0uLS4xNzk0NDgzNjc4LjE0OTcyNzIxODguMTc5NDQ4MzY3OS4xNzk0NDk0NTgw*_ga_YQ474XJB8X*czE3OTQ1OTQzNDYkbzIwJGcwJHQxNzk0NTk0MzQ2JGo2MCRsMCRoODU3OTU3NjA0"
+        ],
+        [
+          "Reservas: 55 (15) 3246.8210",
+          "tel:551532468210"
+        ],
+        [
+          "E-mail: reservas@mavsaresort.com.br",
+          "mailto:reservas@mavsaresort.com.br"
+        ],
+        [
+          "",
+          "https://www.facebook.com/mavsaresort"
+        ]
+      ]
+    },
+    {
+      "hotel": "royal_palm",
+      "site": "https://royalpalmplazaresort.com.br/",
+      "status": 403,
+      "url_final": "https://royalpalmplazaresort.com.br/",
+      "engine_snippets": [],
+      "requests_motor": [],
+      "links_reservar": []
+    }
+  ]
+}
