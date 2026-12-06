@@ -1,0 +1,1484 @@
+[
+ {
+  "t": "DIV",
+  "aria": "Menu principal",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "DIV",
+  "aria": "Voltar",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "DIV",
+  "aria": "Fechar",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Pular para o conteúdo principal",
+  "jsname": "QTgKSc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Feedback de acessibilidade",
+  "jsname": "kzCbEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Explorar",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Voos",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Hotéis",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Aluguel por temporada",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Mudar a aparência",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "A",
+  "aria": "Google Apps",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "OK",
+  "txt": "OK",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Redefinir",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Tentar novamente",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Tentar novamente",
+  "jsname": null
+ },
+ {
+  "t": "INPUT",
+  "aria": "Pesquise lugares, hotéis e muito mais",
+  "txt": "",
+  "jsname": "yrriRe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Limpar",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "INPUT",
+  "aria": "Pesquise lugares, hotéis e muito mais",
+  "txt": "",
+  "jsname": "yrriRe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Limpar",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Pular para o conteúdo principal",
+  "jsname": "QTgKSc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Todos os filtros",
+  "txt": "Todos os filtros",
+  "jsname": "eYWn9c"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Abrir",
+  "txt": "Abrir",
+  "jsname": "QLsA6b"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Minha Central de Anúncios",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Acesse Expedia.com.br",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Minha Central de Anúncios",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Acesse Booking.com",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Minha Central de Anúncios",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Acesse Hotels.com",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Minha Central de Anúncios",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Acesse Expedia.com.br",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Mais resultados",
+  "jsname": "gsSOLb"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Voltar para a lista de todos os resultad",
+  "jsname": "QTgKSc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Abrir Tauá Resort & Convention Atibaia em uma nova guia.",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Fechar",
+  "jsname": "cJ3Oob"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "OK",
+  "txt": "OK",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Redefinir",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Tentar novamente",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Tentar novamente",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "R$ 2.137 para as datas 12 – 14 de mar. de 2027, Tauá Resort & Convention Atibaia",
+  "txt": "R$ 2.137\n12 – 14 de mar. de 2027",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Compartilhar",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Reservar um quarto",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Ver mais fotos",
+  "txt": "Ver mais fotos",
+  "jsname": "eanbce"
+ },
+ {
+  "t": "INPUT",
+  "aria": "Fazer check-in",
+  "txt": "",
+  "jsname": "yrriRe"
+ },
+ {
+  "t": "INPUT",
+  "aria": "Fazer check-out",
+  "txt": "",
+  "jsname": "yrriRe"
+ },
+ {
+  "t": "DIV",
+  "aria": "Quantidade de pessoas. O número atual é: 2.",
+  "txt": "2",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Remover adulto",
+  "txt": "",
+  "jsname": "DUGJie"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Adicionar adulto",
+  "txt": "",
+  "jsname": "TdyTDe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Remover criança",
+  "txt": "",
+  "jsname": "DUGJie"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Adicionar criança",
+  "txt": "",
+  "jsname": "TdyTDe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Cancelar",
+  "jsname": "IbE0S"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Concluído",
+  "jsname": "kZlJze"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Preço exibidoPreço por noite com taxas",
+  "txt": "Preço por noite com taxas",
+  "jsname": "z2Jm1b"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Apenas com cancelamento gratuito",
+  "txt": "",
+  "jsname": "scr2fc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Minha Central de Anúncios",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Hotels.com",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Vio.com",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Kiwi.com",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver mais opções a partir de R$ 2.137",
+  "jsname": "wQivvd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Mais informações sobre o monitoramento de preços",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Fechar caixa de diálogo",
+  "txt": "",
+  "jsname": "plIjzf"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Fechar caixa de diálogo",
+  "txt": "",
+  "jsname": "plIjzf"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Mais informações sobre o monitoramento de preços",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Fechar caixa de diálogo",
+  "txt": "",
+  "jsname": "plIjzf"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Fechar caixa de diálogo",
+  "txt": "",
+  "jsname": "plIjzf"
+ },
+ {
+  "t": "DIV",
+  "aria": null,
+  "txt": "3 observações importantes·18 minutos de ",
+  "jsname": "P0kyrf"
+ },
+ {
+  "t": "DIV",
+  "aria": "Menos",
+  "txt": "",
+  "jsname": "oQHHlc"
+ },
+ {
+  "t": "DIV",
+  "aria": null,
+  "txt": "Menos",
+  "jsname": null
+ },
+ {
+  "t": "SPAN",
+  "aria": null,
+  "txt": "Envie um feedback",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Minha Central de Anúncios",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Mais informações",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Escrever uma avaliação",
+  "jsname": "uge3Rd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Pesquisar avaliações",
+  "txt": "Pesquisar avaliações",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ambiente (10)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Familiar (23)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Propriedade (41)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Serviço (33)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Piscina (11)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Jantar (15)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ginástica (16)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Negócios (8)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Limpeza (5)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver mais avaliações",
+  "jsname": null
+ },
+ {
+  "t": "DIV",
+  "aria": null,
+  "txt": "Exterior",
+  "jsname": null
+ },
+ {
+  "t": "DIV",
+  "aria": null,
+  "txt": "Comer e beber",
+  "jsname": null
+ },
+ {
+  "t": "DIV",
+  "aria": null,
+  "txt": "Comodidades",
+  "jsname": null
+ },
+ {
+  "t": "DIV",
+  "aria": null,
+  "txt": "Quarto",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver todas as fotos",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver mais detalhes do hotel",
+  "jsname": null
+ },
+ {
+  "t": "DIV",
+  "aria": null,
+  "txt": "Mais resultados da Web",
+  "jsname": "bKkfmc"
+ },
+ {
+  "t": "DIV",
+  "aria": null,
+  "txt": "Mostrar menos",
+  "jsname": "dxoMad"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Moeda​BRL",
+  "jsname": "z2Jm1b"
+ },
+ {
+  "t": "DIV",
+  "aria": null,
+  "txt": "Denunciar conteúdo ilegal",
+  "jsname": null
+ },
+ {
+  "t": "INPUT",
+  "aria": "Fazer check-in",
+  "txt": "",
+  "jsname": "yrriRe"
+ },
+ {
+  "t": "INPUT",
+  "aria": "Fazer check-out",
+  "txt": "",
+  "jsname": "yrriRe"
+ },
+ {
+  "t": "DIV",
+  "aria": "Quantidade de pessoas. O número atual é: 2.",
+  "txt": "2",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Remover adulto",
+  "txt": "",
+  "jsname": "DUGJie"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Adicionar adulto",
+  "txt": "",
+  "jsname": "TdyTDe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Remover criança",
+  "txt": "",
+  "jsname": "DUGJie"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Adicionar criança",
+  "txt": "",
+  "jsname": "TdyTDe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Cancelar",
+  "jsname": "IbE0S"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Concluído",
+  "jsname": "kZlJze"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Preço exibidoPreço por noite com taxas",
+  "txt": "Preço por noite com taxas",
+  "jsname": "z2Jm1b"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Apenas com cancelamento gratuito",
+  "txt": "",
+  "jsname": "scr2fc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Minha Central de Anúncios",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Hotels.com",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Vio.com",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Kiwi.com",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Etrip.net",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de dealbase.com",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Booking.com",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Hotels.com",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Tripening Hotels",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Central de Reservas",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de Bluepillow.com",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Acessar o site de eDreams",
+  "txt": "Acessar site",
+  "jsname": "Nu1Wwd"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Mais informações sobre o monitoramento de preços",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Fechar caixa de diálogo",
+  "txt": "",
+  "jsname": "plIjzf"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Fechar caixa de diálogo",
+  "txt": "",
+  "jsname": "plIjzf"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Mais informações sobre o monitoramento de preços",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Fechar caixa de diálogo",
+  "txt": "",
+  "jsname": "plIjzf"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Fechar caixa de diálogo",
+  "txt": "",
+  "jsname": "plIjzf"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Minha Central de Anúncios",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Trocar a visibilidade da resposta",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Moeda​BRL",
+  "jsname": "z2Jm1b"
+ },
+ {
+  "t": "DIV",
+  "aria": null,
+  "txt": "Denunciar conteúdo ilegal",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Mais informações",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Anterior",
+  "txt": "",
+  "jsname": "ux1Cpc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Avançar",
+  "txt": "",
+  "jsname": "KpyLEe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Escrever uma avaliação",
+  "jsname": "uge3Rd"
+ },
+ {
+  "t": "INPUT",
+  "aria": "Apagar palavra pesquisada",
+  "txt": "",
+  "jsname": "YPqjbf"
+ },
+ {
+  "t": "SPAN",
+  "aria": "Apagar pesquisa de avaliações",
+  "txt": "",
+  "jsname": "X5DuWc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Tudo",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ambiente (10)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Familiar (23)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Propriedade (41)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Serviço (33)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Piscina (11)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Jantar (15)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ginástica (16)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Negócios (8)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Limpeza (5)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Local Para Dormir (5)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Local (5)",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Mais 2 filtros de avaliações",
+  "txt": "Mais 2",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "SPAN",
+  "aria": null,
+  "txt": "Ler mais",
+  "jsname": "kDNJsb"
+ },
+ {
+  "t": "DIV",
+  "aria": "Mais informações",
+  "txt": "Denunciar avaliação",
+  "jsname": null
+ },
+ {
+  "t": "SPAN",
+  "aria": null,
+  "txt": "Ler mais",
+  "jsname": "kDNJsb"
+ },
+ {
+  "t": "DIV",
+  "aria": "Mais informações",
+  "txt": "Denunciar avaliação",
+  "jsname": null
+ },
+ {
+  "t": "SPAN",
+  "aria": null,
+  "txt": "Ler mais",
+  "jsname": "kDNJsb"
+ },
+ {
+  "t": "DIV",
+  "aria": "Mais informações",
+  "txt": "Denunciar avaliação",
+  "jsname": null
+ },
+ {
+  "t": "SPAN",
+  "aria": null,
+  "txt": "Ler mais",
+  "jsname": "kDNJsb"
+ },
+ {
+  "t": "DIV",
+  "aria": "Mais informações",
+  "txt": "Denunciar avaliação",
+  "jsname": null
+ },
+ {
+  "t": "SPAN",
+  "aria": null,
+  "txt": "Ler mais",
+  "jsname": "kDNJsb"
+ },
+ {
+  "t": "DIV",
+  "aria": "Mais informações",
+  "txt": "Denunciar avaliação",
+  "jsname": null
+ },
+ {
+  "t": "SPAN",
+  "aria": null,
+  "txt": "Ler mais",
+  "jsname": "kDNJsb"
+ },
+ {
+  "t": "DIV",
+  "aria": "Mais informações",
+  "txt": "Denunciar avaliação",
+  "jsname": null
+ },
+ {
+  "t": "SPAN",
+  "aria": null,
+  "txt": "Ler mais",
+  "jsname": "kDNJsb"
+ },
+ {
+  "t": "DIV",
+  "aria": "Mais informações",
+  "txt": "Denunciar avaliação",
+  "jsname": null
+ },
+ {
+  "t": "SPAN",
+  "aria": null,
+  "txt": "Ler mais",
+  "jsname": "kDNJsb"
+ },
+ {
+  "t": "DIV",
+  "aria": "Mais informações",
+  "txt": "Denunciar avaliação",
+  "jsname": null
+ },
+ {
+  "t": "SPAN",
+  "aria": null,
+  "txt": "Ler mais",
+  "jsname": "kDNJsb"
+ },
+ {
+  "t": "DIV",
+  "aria": "Mais informações",
+  "txt": "Denunciar avaliação",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Mostrar todas as avaliações",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Ler mais",
+  "txt": "Mais",
+  "jsname": "z5C9Gb"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Saiba mais sobre comodidades",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Fechar caixa de diálogo",
+  "txt": "",
+  "jsname": "plIjzf"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Ver preços",
+  "jsname": "TCVeib"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Ver mapa ampliado",
+  "txt": "",
+  "jsname": "LgbsSe"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "Atualizar lista",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Aumentar zoom do mapa",
+  "txt": "",
+  "jsname": "eJuzjc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Diminuir zoom do mapa",
+  "txt": "",
+  "jsname": "a4WLyb"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Ativar/desativar camada de acesso",
+  "txt": "",
+  "jsname": "yxECE"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Desativada",
+  "txt": "Desativada",
+  "jsname": "N0u7tc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "A pé",
+  "jsname": "K5LxSc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": null,
+  "txt": "De carro",
+  "jsname": "K5LxSc"
+ },
+ {
+  "t": "INPUT",
+  "aria": "Controle deslizante de acessibilidade",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "INPUT",
+  "aria": "Controle deslizante de acessibilidade",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Transporte",
+  "txt": "",
+  "jsname": "bO1Ktc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Áreas com restaurantes",
+  "txt": "",
+  "jsname": "d1sWWb"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Atrações",
+  "txt": "",
+  "jsname": "HPj1ce"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Áreas para compras",
+  "txt": "",
+  "jsname": "WzWCdc"
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Atalhos do teclado",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Ativar a visualização em tela cheia",
+  "txt": "",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Atalhos do teclado",
+  "txt": "Atalhos do teclado",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Dados do mapa",
+  "txt": "Dados do mapa",
+  "jsname": null
+ },
+ {
+  "t": "BUTTON",
+  "aria": "Escala do mapa: 50 m por 46 pixels",
+  "txt": "50 m",
+  "jsname": null
+ }
+]

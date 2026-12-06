@@ -1,0 +1,271 @@
+{
+  "google_ocupacao": {
+    "url_antes": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwiA4JrZ372YAxUAAAAAHQAAAAAQBw&qs=MiRDaGNJdHRudzBzQ3YwSTRyR2dzdlp5OHhkR1JpTUhZeWFoQUI",
+    "candidatos": [
+      {
+        "t": "DIV",
+        "aria": "Quantidade de pessoas. O número atual é: 2.",
+        "txt": "2",
+        "jsname": null
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Remover adulto",
+        "txt": "",
+        "jsname": "DUGJie"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Adicionar adulto",
+        "txt": "",
+        "jsname": "TdyTDe"
+      },
+      {
+        "t": "DIV",
+        "aria": "Quantidade de pessoas. O número atual é: 2.",
+        "txt": "2",
+        "jsname": null
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Remover adulto",
+        "txt": "",
+        "jsname": "DUGJie"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Adicionar adulto",
+        "txt": "",
+        "jsname": "TdyTDe"
+      }
+    ],
+    "tentou": [
+      "Quantidade de pessoas. O número atual é: 2."
+    ],
+    "controles_dialogo": [
+      {
+        "t": "DIV",
+        "aria": "Quantidade de pessoas. O número atual é: 2.",
+        "txt": "2",
+        "jsname": null
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Remover adulto",
+        "txt": "",
+        "jsname": "DUGJie"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Adicionar adulto",
+        "txt": "",
+        "jsname": "TdyTDe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Remover criança",
+        "txt": "",
+        "jsname": "DUGJie"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Adicionar criança",
+        "txt": "",
+        "jsname": "TdyTDe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Trocar a visibilidade da resposta",
+        "txt": "",
+        "jsname": "LgbsSe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Trocar a visibilidade da resposta",
+        "txt": "",
+        "jsname": "LgbsSe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Trocar a visibilidade da resposta",
+        "txt": "",
+        "jsname": "LgbsSe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Trocar a visibilidade da resposta",
+        "txt": "",
+        "jsname": "LgbsSe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Trocar a visibilidade da resposta",
+        "txt": "",
+        "jsname": "LgbsSe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Trocar a visibilidade da resposta",
+        "txt": "",
+        "jsname": "LgbsSe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Trocar a visibilidade da resposta",
+        "txt": "",
+        "jsname": "LgbsSe"
+      },
+      {
+        "t": "DIV",
+        "aria": "Quantidade de pessoas. O número atual é: 2.",
+        "txt": "2",
+        "jsname": null
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Remover adulto",
+        "txt": "",
+        "jsname": "DUGJie"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Adicionar adulto",
+        "txt": "",
+        "jsname": "TdyTDe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Remover criança",
+        "txt": "",
+        "jsname": "DUGJie"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Adicionar criança",
+        "txt": "",
+        "jsname": "TdyTDe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Trocar a visibilidade da resposta",
+        "txt": "",
+        "jsname": "LgbsSe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Trocar a visibilidade da resposta",
+        "txt": "",
+        "jsname": "LgbsSe"
+      },
+      {
+        "t": "BUTTON",
+        "aria": "Trocar a visibilidade da resposta",
+        "txt": "",
+        "jsname": "LgbsSe"
+      }
+    ],
+    "n_select": 0,
+    "url_depois": "https://www.google.com/travel/search?q=Tau%C3%A1%20Resort%20Atibaia&hl=pt-BR&gl=br&curr=BRL&ts=CAESFgoCCAMKAggDCgQIAhAMCgQIAhAMEAEaHgoCGgASGBISCgcI6w8QAxgMEgcI6w8QAxgOMgIIACoJCgU6A0JSTBoA&ved=0CAAQ5JsGahcKEwiA4JrZ372YAxUAAAAAHQAAAAAQTQ&qs=CAEyJENoY0l0dG53MHNDdjBJNHJHZ3N2Wnk4eGRHUmlNSFl5YWhBQg&ap=MAA",
+    "ts_hex": "08 01 12 16 0a 02 08 03 0a 02 08 03 0a 04 08 02 10 0c 0a 04 08 02 10 0c 10 01 1a 1e 0a 02 1a 00 12 18 12 12 0a 07 08 eb 0f 10 03 18 0c 12 07 08 eb 0f 10 03 18 0e 32 02 08 00 2a 09 0a 05 3a 03 42 52 4c 1a 00",
+    "por_noite_ou_total": [
+      "Preço por noite com taxas"
+    ],
+    "precos": [
+      "R$ 2.443",
+      "R$ 710",
+      "R$ 1.973",
+      "R$ 496",
+      "R$ 3.890",
+      "R$ 352",
+      "R$ 217",
+      "R$ 1.543",
+      "R$ 1.805",
+      "R$ 333",
+      "R$ 1.543",
+      "R$ 1.662",
+      "R$ 260",
+      "R$ 1.315",
+      "R$ 569"
+    ]
+  },
+  "omnibees": [
+    {
+      "hotel": "bourbon_atibaia",
+      "ch": 0,
+      "url": "https://book.omnibees.com/hotelresults?q=1895&lang=pt-BR&version=4&CheckIn=12032027&CheckOut=14032027&NRooms=1&ad=2&ch=0&ag=&currencyId=16",
+      "status": 403,
+      "url_final": "https://book.omnibees.com/hotelresults?q=1895&lang=pt-BR&version=4&CheckIn=12032027&CheckOut=14032027&NRooms=1&ad=2&ch=0&ag=&currencyId=16",
+      "precos": [],
+      "regimes": [],
+      "bloqueio": false,
+      "json_urls": []
+    },
+    {
+      "hotel": "bourbon_atibaia",
+      "ch": 2,
+      "url": "https://book.omnibees.com/hotelresults?q=1895&lang=pt-BR&version=4&CheckIn=12032027&CheckOut=14032027&NRooms=1&ad=2&ch=2&ag=2;5&currencyId=16",
+      "status": 403,
+      "url_final": "https://book.omnibees.com/hotelresults?q=1895&lang=pt-BR&version=4&CheckIn=12032027&CheckOut=14032027&NRooms=1&ad=2&ch=2&ag=2;5&currencyId=16",
+      "precos": [],
+      "regimes": [],
+      "bloqueio": false,
+      "json_urls": []
+    },
+    {
+      "hotel": "santa_monica",
+      "ch": 0,
+      "url": "https://book.omnibees.com/hotelresults?q=19725&lang=pt-BR&version=4&CheckIn=12032027&CheckOut=14032027&NRooms=1&ad=2&ch=0&ag=&currencyId=16",
+      "status": 403,
+      "url_final": "https://book.omnibees.com/hotelresults?q=19725&lang=pt-BR&version=4&CheckIn=12032027&CheckOut=14032027&NRooms=1&ad=2&ch=0&ag=&currencyId=16",
+      "precos": [],
+      "regimes": [],
+      "bloqueio": false,
+      "json_urls": []
+    },
+    {
+      "hotel": "santa_monica",
+      "ch": 2,
+      "url": "https://book.omnibees.com/hotelresults?q=19725&lang=pt-BR&version=4&CheckIn=12032027&CheckOut=14032027&NRooms=1&ad=2&ch=2&ag=2;5&currencyId=16",
+      "status": 403,
+      "url_final": "https://book.omnibees.com/hotelresults?q=19725&lang=pt-BR&version=4&CheckIn=12032027&CheckOut=14032027&NRooms=1&ad=2&ch=2&ag=2;5&currencyId=16",
+      "precos": [],
+      "regimes": [],
+      "bloqueio": false,
+      "json_urls": []
+    }
+  ],
+  "jequitimar": {
+    "Sofitel Guarujá Jequitimar": {
+      "url": "https://www.google.com/travel/search?q=Sofitel%20Guaruj%C3%A1%20Jequitimar&hl=pt-BR&gl=br&curr=BRL&ts=CAAaFhIUEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwiYiI2C4L2YAxUAAAAAHQAAAAAQBQ",
+      "len": 747,
+      "precos": [],
+      "trecho": []
+    },
+    "Jequitimar Guarujá": {
+      "url": "https://www.google.com/travel/search?q=Jequitimar%20Guaruj%C3%A1&hl=pt-BR&gl=br&curr=BRL&ts=CAAaGhIYEhIKBwjrDxADGAwSBwjrDxADGA4yAggAKgcKBToDQlJM&ved=0CAAQ5JsGahcKEwjQj7CG4L2YAxUAAAAAHQAAAAAQBg&qs=MiZDaGdJbzdLNnNvYjlqTmlaQVJvTEwyY3ZNWFkwY0hZME9XUVFBUQ",
+      "len": 12571,
+      "precos": [
+        "R$ 1.124",
+        "R$ 721",
+        "R$ 1.443",
+        "R$ 417",
+        "R$ 750",
+        "R$ 695",
+        "R$ 1.303",
+        "R$ 381",
+        "R$ 1.146",
+        "R$ 369"
+      ],
+      "trecho": [
+        "Hotel Jequitimar Guarujá Resort & Spa By Accor",
+        "Hotel Jequitimar Guarujá Resort & Spa By Accor",
+        "Abrir Hotel Jequitimar Guarujá Resort & Spa By Accor em uma nova guia.",
+        "Hotel Jequitimar Guarujá Resort & SPA by Accor",
+        "A localização à beira-mar, a gastronomia e os aposentos confortáveis do Hotel Jequitimar (https://www.google.com/search?kgmid=%2Fg%2F1v4pv49d) garante...",
+        "Hotel Jequitimar Guarujá Resort & SPA by Accor",
+        "Hotel Jequitimar Guarujá provides: Free Wi-Fi, parking, and breakfast; Air conditioning, TV, and wheelchair accessibility; Outdoor pool, Jequitimar Spa, and ...",
+        "Perguntas frequentes sobre Hotel Jequitimar Guarujá Resort & Spa By Accor"
+      ]
+    }
+  }
+}
