@@ -108,7 +108,7 @@ function opps(n, ids) {
     .sort((a, b) => a[1].vs_mediana_pct - b[1].vs_mediana_pct).slice(0, 10);
   document.getElementById("opps").innerHTML = xs.length ? xs.map(([k, c]) => { const [h, ci] = k.split("|");
     return `<div class="opp" data-k="${k}"><span>${nome[h]}<br><span class="muted">${dlabel(ci, +n)}</span></span>
-      <span style="text-align:right"><b>${fmt(c.preco_noite)}</b>/noite<br><span class="tag">${c.vs_mediana_pct}% vs mediana</span></span></div>`; }).join("")
+      <span style="text-align:right"><b>${fmt(c.preco_noite)}</b>/noite<br><span class="tag">${c.vs_mediana_pct}% vs típico ${fmt(c.mediana)}</span></span></div>`; }).join("")
     : '<div class="muted">Sem dados ainda.</div>';
   document.querySelectorAll(".opp").forEach(e => e.onclick = () => { sel = e.dataset.k; render(); detail(sel); });
 }

@@ -83,7 +83,13 @@ def ofertas(seg):
         if not m or i + 1 >= len(linhas) or not linhas[i + 1].startswith("Acessar site"):
             continue
         ctx = linhas[max(0, i - 3):i]
-        fonte = next((c for c in reversed(ctx) if re.fullmatch(FONTES, c)), "")
+        # fonte: ate 6 linhas acima, sem atravessar a oferta anterior
+        acima = []
+        for c in reversed(linhas[max(0, i - 6):i]):
+            if c.startswith("Acessar site"):
+                break
+            acima.append(c)
+        fonte = next((c for c in acima if re.fullmatch(FONTES, c)), "")
         desc = " | ".join(ctx)
         out.append({"preco": brl(m.group(1)), "fonte": fonte, "regime": regime(desc), "desc": desc[:160]})
     return out

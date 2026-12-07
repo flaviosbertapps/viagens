@@ -37,6 +37,7 @@ def construir():
                 for k, c in celulas.items():
                     if k.startswith(h["id"] + "|") and k.endswith(f"|{e['noites']}") and "preco_noite" in c:
                         c["vs_mediana_pct"] = round((c["preco_noite"] - med) / med * 100, 1)
+                        c["mediana"] = round(med)
     datas = [{"checkin": ci.isoformat(), "noites": n, "feriado": feriado_proximo(ci, n)} for ci, n in estadias()]
     out = {"gerado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "ocupacao": CONFIG["ocupacao"], "estadias": CONFIG["estadias"],
