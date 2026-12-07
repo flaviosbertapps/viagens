@@ -27,7 +27,7 @@ def prioridade(obs, hoje):
             ultima[k] = o["coletado_em"]
     tarefas = []
     for h in CONFIG["hoteis"]:
-        for ci, n in estadias():
+        for ci, n in estadias(h["id"]):
             if ci <= hoje:
                 continue
             k = (h["id"], ci.isoformat(), n)

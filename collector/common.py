@@ -25,12 +25,15 @@ def feriado_proximo(ci, noites):
     return ""
 
 
-def estadias():
+def estadias(hotel=None):
+    """(checkin, noites) do ano; com hotel, so as estadias configuradas para ele."""
     ano = CONFIG["ano"]
     out = []
     d = date(ano, 1, 1)
     while d.year == ano:
         for e in CONFIG["estadias"]:
+            if hotel and "hoteis" in e and hotel not in e["hoteis"]:
+                continue
             if d.weekday() == e["inicio_dia_semana"]:
                 out.append((d, e["noites"]))
         d += timedelta(days=1)

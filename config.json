@@ -1,19 +1,72 @@
 {
   "ano": 2027,
-  "ocupacao": {"adultos": 2, "idades_criancas": [2, 5]},
+  "ocupacao": {
+    "adultos": 2,
+    "idades_criancas": [
+      2,
+      5
+    ]
+  },
   "estadias": [
-    {"id": "sex-dom", "inicio_dia_semana": 4, "noites": 2},
-    {"id": "sab-dom", "inicio_dia_semana": 5, "noites": 1}
+    {
+      "id": "sex-dom",
+      "inicio_dia_semana": 4,
+      "noites": 2
+    },
+    {
+      "id": "sab-dom",
+      "inicio_dia_semana": 5,
+      "noites": 1,
+      "hoteis": [
+        "jequitimar",
+        "taua_atibaia"
+      ]
+    }
   ],
   "lote_por_execucao": 60,
   "alerta_queda_pct": 10,
   "hoteis": [
-    {"id": "jequitimar", "nome": "Jequitimar Guarujá", "busca": "Jequitimar Guarujá", "match": "Jequitimar"},
-    {"id": "novotel_itu", "nome": "Novotel Itu", "busca": "Novotel Itu Golf & Resort", "match": "Novotel Itu"},
-    {"id": "mavsa", "nome": "Mavsa", "busca": "Mavsa Resort", "match": "Mavsa"},
-    {"id": "santa_monica", "nome": "Santa Mônica (Louveira)", "busca": "Hotel Fazenda Santa Mônica Louveira", "match": "Santa Mônica"},
-    {"id": "royal_palm", "nome": "Royal Palm Plaza", "busca": "Royal Palm Plaza Resort Campinas", "match": "Royal Palm Plaza"},
-    {"id": "taua_atibaia", "nome": "Tauá Atibaia", "busca": "Tauá Resort Atibaia", "match": "Tauá Resort & Convention Atibaia"},
-    {"id": "bourbon_atibaia", "nome": "Bourbon Atibaia", "busca": "Bourbon Resort Atibaia", "match": "Bourbon Resort Atibaia"}
+    {
+      "id": "jequitimar",
+      "nome": "Jequitimar Guarujá",
+      "busca": "Jequitimar Guarujá",
+      "match": "Jequitimar"
+    },
+    {
+      "id": "novotel_itu",
+      "nome": "Novotel Itu",
+      "busca": "Novotel Itu Golf & Resort",
+      "match": "Novotel Itu"
+    },
+    {
+      "id": "mavsa",
+      "nome": "Mavsa",
+      "busca": "Mavsa Resort",
+      "match": "Mavsa"
+    },
+    {
+      "id": "santa_monica",
+      "nome": "Santa Mônica (Louveira)",
+      "busca": "Hotel Fazenda Santa Mônica Louveira",
+      "match": "Santa Mônica"
+    },
+    {
+      "id": "royal_palm",
+      "nome": "Royal Palm Plaza",
+      "busca": "Royal Palm Plaza Resort Campinas",
+      "match": "Royal Palm Plaza"
+    },
+    {
+      "id": "taua_atibaia",
+      "nome": "Tauá Atibaia",
+      "busca": "Tauá Resort Atibaia",
+      "match": "Tauá Resort & Convention Atibaia"
+    },
+    {
+      "id": "bourbon_atibaia",
+      "nome": "Bourbon Atibaia",
+      "busca": "Bourbon Resort Atibaia",
+      "match": "Bourbon Resort Atibaia"
+    }
   ]
 }
