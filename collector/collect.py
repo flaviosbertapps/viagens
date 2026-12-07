@@ -2,7 +2,7 @@
 
 Prioridade: combinacoes nunca coletadas, depois as mais antigas; datas proximas
 e feriados envelhecem mais rapido."""
-import json, os, re, sys, time
+import json, os, random, re, sys, time
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import quote
 from playwright.sync_api import sync_playwright
@@ -20,6 +20,8 @@ REGIMES = [("pensão completa", r"pens[ãa]o completa|todas as refei"), ("all in
 def prioridade(obs, hoje):
     ultima = {}
     for o in obs:
+        if o["status"] in ("erro", "erro_google", "bloqueado", "hotel_nao_encontrado", "invalido"):
+            continue  # falha nao conta como coletado
         k = (o["hotel"], o["checkin"], int(o["noites"]))
         if k not in ultima or o["coletado_em"] > ultima[k]:
             ultima[k] = o["coletado_em"]
@@ -104,6 +106,14 @@ def coletar_um(page, h, ci, n, qs_cache, adultos=None, idades=None):
             page.wait_for_timeout(3500)
             if "/sorry/" in page.url:
                 row["status"] = "bloqueado"; return row
+            for espera in (20, 60):
+                if not page.inner_text("body").lstrip().startswith("500."):
+                    break
+                page.wait_for_timeout(espera * 1000)
+                page.goto(url, wait_until="domcontentloaded", timeout=45000)
+                page.wait_for_timeout(3500)
+            if page.inner_text("body").lstrip().startswith("500."):
+                row["status"] = "erro_google"; return row
             if "Voltar para a lista" not in page.inner_text("body"):
                 try:
                     page.locator(f"a:has-text(\"{h['match']}\")").first.click(timeout=6000)
@@ -182,10 +192,10 @@ def main():
                     r2["status"] = "ok_so_adultos"; r = r2
             print(r["hotel"], r["checkin"], r["noites"], r["status"], r["preco_noite"], r["fonte"], r["regime"])
             rows.append(r)
-            bloqueios = bloqueios + 1 if r["status"] == "bloqueado" else 0
+            bloqueios = bloqueios + 1 if r["status"] in ("bloqueado", "erro_google") else 0
             if bloqueios >= 3:
-                print("3 bloqueios seguidos; parando o lote"); break
-            time.sleep(2)
+                print("3 erros/bloqueios seguidos; parando o lote"); break
+            time.sleep(random.uniform(4, 8))
         b.close()
     gravar_obs(rows)
     ok = sum(r["status"] == "ok" for r in rows)
