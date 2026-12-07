@@ -77,7 +77,8 @@ def ofertas(seg):
     out = []
     for i, l in enumerate(linhas):
         m = re.fullmatch(r"R\$\s?([\d\.]+)", l)
-        if not m:
+        # oferta real do hotel: preco seguido do botao "Acessar site"
+        if not m or i + 1 >= len(linhas) or not linhas[i + 1].startswith("Acessar site"):
             continue
         ctx = linhas[max(0, i - 3):i]
         fonte = next((c for c in reversed(ctx) if re.fullmatch(FONTES, c)), "")
