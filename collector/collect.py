@@ -64,7 +64,8 @@ def painel(text, match):
     if match.lower() not in nome_antes.lower():
         return None
     seg = text[i:]
-    for fim in ["Monitorar este hotel", "Hotéis semelhantes", "Patrocinado·Hotéis"]:
+    for fim in ["Monitorar este hotel", "Hotéis semelhantes", "Patrocinado·Hotéis", "Hotéis conhecidos",
+                "Aluguel por temporada", "As pessoas também"]:
         j = seg.find(fim)
         if j > 0:
             seg = seg[:j]; break
@@ -136,6 +137,11 @@ def coletar_um(page, h, ci, n, qs_cache, adultos=None, idades=None):
             if m:
                 row["status"] = "indisponivel"
                 row["ofertas"] = json.dumps({"sugestao": m.group(1), "preco": brl(m.group(2))}, ensure_ascii=False)
+                return row
+            m = re.search(r"disponibilidade para estadia de (\d+) noites?.*?R\$\s?([\d\.]+)", seg)
+            if m:
+                row["status"] = "estadia_minima"
+                row["ofertas"] = json.dumps({"min_noites": int(m.group(1)), "preco_noite_extra": brl(m.group(2))})
                 return row
             if "Entrar em contato com esse hotel" in seg:
                 row["status"] = "sem_oferta"

@@ -87,7 +87,7 @@ function render() {
     for (const ho of D.hoteis) {
       const k = `${ho.id}|${d.checkin}|${d.noites}`, c = D.celulas[k];
       if (!c) { h += `<td class="na">·</td>`; continue; }
-      if (c.preco_noite == null) { h += `<td class="c na" data-k="${k}" title="${c.status}">${{indisponivel:"esgotado",sem_oferta:"sem oferta",sem_preco:"sem preço"}[c.status] || "—"}</td>`; continue; }
+      if (c.preco_noite == null) { h += `<td class="c na" data-k="${k}" title="${c.status}">${{indisponivel:"esgotado",estadia_minima:"mín. 2 noites",sem_oferta:"sem oferta",sem_preco:"sem preço"}[c.status] || "—"}</td>`; continue; }
       const v = modo === "noite" ? c.preco_noite : c.preco_total;
       const ch = c.variacao_pct ? `<span class="chg ${c.variacao_pct < 0 ? "dn" : "up"}">${c.variacao_pct < 0 ? "▼" : "▲"}</span>` : "";
       h += `<td class="c${sel === k ? " sel" : ""}" data-k="${k}" style="background:${bg(c.vs_mediana_pct)}">${fmt(v)}${c.so_adultos ? '<sup title="só 2 adultos: sem oferta para 2+2">*</sup>' : ""}${ch}</td>`;
