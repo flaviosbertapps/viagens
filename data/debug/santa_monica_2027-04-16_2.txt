@@ -1,0 +1,3 @@
+500. Isto é um erro.
+
+Ocorreu um erro. Tente novamente mais tarde. Isso é tudo o que sabemos.
