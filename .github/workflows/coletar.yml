@@ -43,10 +43,18 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data/obs site/data.json
-          if [ -d data/alvo ]; then git add -A data/alvo; fi
-          git commit -qm "coleta $(date -u +%F-%H%M)" || exit 0
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          # guarda os arquivos novos, parte da main mais recente e regenera o site (sem conflitos)
+          mkdir -p /tmp/novos && cp -r data/obs data/alvo /tmp/novos/ 2>/dev/null || true
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp -r /tmp/novos/* data/ 2>/dev/null || true
+            (cd collector && python build_site.py)
+            git add -A data/obs site/data.json
+            if [ -d data/alvo ]; then git add -A data/alvo; fi
+            git commit -qm "coleta $(date -u +%F-%H%M)" || exit 0
+            git push -q origin HEAD:main && break
+            sleep 5
+          done
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
       - id: deploy
