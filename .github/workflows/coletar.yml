@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       lote: {description: "Cotações neste lote", default: "60"}
+      alvo: {description: "Depurar uma cotação (hotel:AAAA-MM-DD:noites)", default: ""}
   push:
     branches: [main]
     paths: [collector/**, config.json, .github/workflows/coletar.yml]
@@ -25,6 +26,7 @@ jobs:
       - name: Coletar lote
         working-directory: collector
         env:
+          ALVO: ${{ github.event.inputs.alvo }}
           LOTE: ${{ github.event.inputs.lote || (github.event_name == 'push' && '20') || '' }}
         run: python collect.py
       - name: Gerar dados do site

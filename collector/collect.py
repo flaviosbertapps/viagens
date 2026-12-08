@@ -144,6 +144,9 @@ def coletar_um(page, h, ci, n, qs_cache, adultos=None, idades=None):
                 break
         dbg = DEBUG / f"{h['id']}_{ci}_{n}"
         dbg.with_suffix(".txt").write_text(page.inner_text("body"))
+        if os.environ.get("ALVO"):
+            page.screenshot(path=str(dbg.with_suffix(".png")), full_page=True)
+            dbg.with_suffix(".html").write_text(page.content())
         if not seg:
             page.screenshot(path=str(dbg.with_suffix(".png")))
             row["status"] = "hotel_nao_encontrado"; return row
@@ -180,7 +183,12 @@ def coletar_um(page, h, ci, n, qs_cache, adultos=None, idades=None):
 
 def main():
     lote = int(os.environ.get("LOTE") or CONFIG["lote_por_execucao"])
-    tarefas = prioridade(ler_obs(), date.today())[:lote]
+    alvo = os.environ.get("ALVO")  # ex.: "mavsa:2027-02-12:2" para depurar uma cotacao
+    if alvo:
+        hid, ci, n = alvo.split(":")
+        tarefas = [(0, next(h for h in CONFIG["hoteis"] if h["id"] == hid), date.fromisoformat(ci), int(n))]
+    else:
+        tarefas = prioridade(ler_obs(), date.today())[:lote]
     print(f"{len(tarefas)} tarefas neste lote")
     rows, qs_cache = [], {}
     import shutil; shutil.rmtree(DEBUG, ignore_errors=True); DEBUG.mkdir(parents=True)
