@@ -67,18 +67,23 @@ def google_ts(ci, co, adultos, idades, moeda="BRL"):
     return base64.urlsafe_b64encode(raw).decode().rstrip("=")
 
 
+OBS_DIR = ROOT / "data" / "obs"   # um arquivo por execucao: evita conflitos de git
+
+
 def ler_obs():
-    if not OBS.exists():
-        return []
-    with OBS.open(newline="") as f:
-        return list(csv.DictReader(f))
+    arqs = ([OBS] if OBS.exists() else []) + sorted(OBS_DIR.glob("*.csv"))
+    rows = []
+    for a in arqs:
+        with a.open(newline="") as f:
+            rows += list(csv.DictReader(f))
+    return rows
 
 
 def gravar_obs(rows):
-    novo = not OBS.exists()
-    OBS.parent.mkdir(exist_ok=True)
-    with OBS.open("a", newline="") as f:
+    from datetime import datetime, timezone
+    OBS_DIR.mkdir(parents=True, exist_ok=True)
+    arq = OBS_DIR / (datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S") + ".csv")
+    with arq.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
-        if novo:
-            w.writeheader()
+        w.writeheader()
         w.writerows(rows)

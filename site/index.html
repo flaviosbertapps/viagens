@@ -79,7 +79,7 @@ function render() {
   const est = D.estadias.find(e => e.id === dur);
   const datas = D.datas.filter(d => d.noites === est.noites);
   const hoteis = est.hoteis ? D.hoteis.filter(h => est.hoteis.includes(h.id)) : D.hoteis;
-  let h = "<thead><tr><th>Fim de semana</th>" + hoteis.map(x => `<th>${x.nome}</th>`).join("") + "</tr></thead><tbody>";
+  let h = "<thead><tr><th>Fim de semana</th>" + hoteis.map(x => `<th${x.preco_corrigido ? ' title="O Google mostra o total da estadia como diária para este hotel; valores divididos pelo nº de noites"' : ""}>${x.nome}${x.preco_corrigido ? " †" : ""}</th>`).join("") + "</tr></thead><tbody>";
   let mes = -1;
   for (const d of datas) {
     const m = new Date(d.checkin + "T12:00").getMonth();

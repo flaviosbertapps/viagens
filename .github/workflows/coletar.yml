@@ -43,7 +43,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data site/data.json
+          git add -A data/obs site/data.json
+          if [ -d data/alvo ]; then git add -A data/alvo; fi
           git commit -qm "coleta $(date -u +%F-%H%M)" || exit 0
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
       - uses: actions/upload-pages-artifact@v3

@@ -10,7 +10,7 @@ from common import CONFIG, ROOT, estadias, feriado_proximo, google_ts, gravar_ob
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 OCC = CONFIG["ocupacao"]
-DEBUG = ROOT / "data" / "debug"
+DEBUG = ROOT / "data" / ("alvo" if os.environ.get("ALVO") else "debug")
 N_HOSP = OCC["adultos"] + len(OCC["idades_criancas"])
 FONTES = r"(Booking\.com|Expedia[\w\.]*|Hot[ée]is\.com|Hotels\.com|Decolar[\w\.]*|Trip\.com|Agoda|Priceline|Zarpo|Vrbo|Accor[\w ]*|ALL\.com|Site oficial|[A-Z][\w&\.\- ]{2,40}(?:Resort|Hotel|Hotéis)[\w ]*)"
 REGIMES = [("pensão completa", r"pens[ãa]o completa|todas as refei"), ("all inclusive", r"all[- ]inclusive|tudo inclu"),

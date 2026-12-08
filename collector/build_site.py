@@ -6,8 +6,21 @@ from common import CONFIG, ROOT, estadias, feriado_proximo, ler_obs
 from datetime import date
 
 
+def corrigir(o):
+    """Hoteis cujo 'preco por noite' no Google e na verdade o total da estadia."""
+    if o["hotel"] in TOTAL_COMO_NOITE and o["status"] in ("ok", "ok_so_adultos"):
+        n = int(o["noites"]); total = int(o["preco_noite"])
+        o = dict(o, preco_noite=str(round(total / n)), preco_total=str(total))
+        ofs = json.loads(o["ofertas"] or "[]")
+        o["ofertas"] = json.dumps([dict(x, preco=round(x["preco"] / n)) for x in ofs], ensure_ascii=False)
+    return o
+
+
+TOTAL_COMO_NOITE = {h["id"] for h in CONFIG["hoteis"] if h.get("google_preco_e_total")}
+
+
 def construir():
-    obs = ler_obs()
+    obs = [corrigir(o) for o in ler_obs()]
     hist = defaultdict(list)
     for o in obs:
         hist[(o["hotel"], o["checkin"], int(o["noites"]))].append(o)
@@ -41,7 +54,7 @@ def construir():
     datas = [{"checkin": ci.isoformat(), "noites": n, "feriado": feriado_proximo(ci, n)} for ci, n in estadias()]
     out = {"gerado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "ocupacao": CONFIG["ocupacao"], "estadias": CONFIG["estadias"],
-           "hoteis": [{"id": h["id"], "nome": h["nome"]} for h in CONFIG["hoteis"]],
+           "hoteis": [{"id": h["id"], "nome": h["nome"], "preco_corrigido": bool(h.get("google_preco_e_total"))} for h in CONFIG["hoteis"]],
            "datas": datas, "celulas": celulas, "total_observacoes": len(obs)}
     (ROOT / "site" / "data.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     return out
