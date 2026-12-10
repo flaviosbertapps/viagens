@@ -191,7 +191,10 @@ def main():
             tarefas.append((0, next(h for h in CONFIG["hoteis"] if h["id"] == hid), date.fromisoformat(ci), int(n)))
     else:
         tarefas = prioridade(ler_obs(), date.today())[:lote]
-    print(f"{len(tarefas)} tarefas neste lote")
+    import calibrar
+    cal = calibrar.carregar()
+    calib = [] if alvo else calibrar.pendentes(cal, ler_obs(), date.today())
+    print(f"{len(tarefas)} tarefas neste lote; {len(calib)} calibrações")
     rows, qs_cache = [], {}
     import shutil; shutil.rmtree(DEBUG, ignore_errors=True); DEBUG.mkdir(parents=True)
     with sync_playwright() as p:
@@ -212,6 +215,13 @@ def main():
             if bloqueios >= 3:
                 print("3 erros/bloqueios seguidos; parando o lote"); break
             time.sleep(random.uniform(4, 8))
+        for h, ci, so_adultos in calib:
+            idades = [] if so_adultos else None
+            r2 = coletar_um(page, h, ci, 2, qs_cache, idades=idades); time.sleep(random.uniform(4, 8))
+            r3 = coletar_um(page, h, ci, 3, qs_cache, idades=idades); time.sleep(random.uniform(4, 8))
+            res = calibrar.registrar(cal, h["id"], ci, r2, r3)
+            print("calibração", h["id"], ci, r2["status"], r3["status"], res)
+        calibrar.salvar(cal)
         b.close()
     gravar_obs(rows)
     ok = sum(r["status"] == "ok" for r in rows)

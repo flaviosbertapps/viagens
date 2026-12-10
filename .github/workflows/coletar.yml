@@ -6,6 +6,7 @@ on:
     inputs:
       lote: {description: "Cotações neste lote", default: "60"}
       alvo: {description: "Depurar uma cotação (hotel:AAAA-MM-DD:noites)", default: ""}
+      calibrar: {description: "todos = recalibrar todos os hotéis", default: ""}
   push:
     branches: [main]
     paths: [collector/**, config.json, .github/workflows/coletar.yml]
@@ -27,6 +28,7 @@ jobs:
         working-directory: collector
         env:
           ALVO: ${{ github.event.inputs.alvo }}
+          CALIBRAR: ${{ github.event.inputs.calibrar }}
           LOTE: ${{ github.event.inputs.lote || (github.event_name == 'push' && '20') || '' }}
         run: python collect.py
       - name: Gerar dados do site
@@ -44,13 +46,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # guarda os arquivos novos, parte da main mais recente e regenera o site (sem conflitos)
-          mkdir -p /tmp/novos && cp -r data/obs data/alvo /tmp/novos/ 2>/dev/null || true
+          mkdir -p /tmp/novos && cp -r data/obs data/alvo data/calibracao.json /tmp/novos/ 2>/dev/null || true
           for i in 1 2 3 4; do
             git fetch -q origin main && git reset -q --hard origin/main
             cp -r /tmp/novos/* data/ 2>/dev/null || true
             (cd collector && python build_site.py)
-            git add -A data/obs site/data.json
-            if [ -d data/alvo ]; then git add -A data/alvo; fi
+            git add -A data site/data.json
             git commit -qm "coleta $(date -u +%F-%H%M)" || exit 0
             git push -q origin HEAD:main && break
             sleep 5

@@ -79,7 +79,7 @@ function render() {
   const est = D.estadias.find(e => e.id === dur);
   const datas = D.datas.filter(d => d.noites === est.noites);
   const hoteis = est.hoteis ? D.hoteis.filter(h => est.hoteis.includes(h.id)) : D.hoteis;
-  let h = "<thead><tr><th>Fim de semana</th>" + hoteis.map(x => `<th${x.preco_corrigido ? ' title="O Google mostra o total da estadia como diária para este hotel; valores divididos pelo nº de noites"' : ""}>${x.nome}${x.preco_corrigido ? " †" : ""}</th>`).join("") + "</tr></thead><tbody>";
+  let h = "<thead><tr><th>Fim de semana</th>" + hoteis.map(x => `<th>${x.nome}</th>`).join("") + "</tr></thead><tbody>";
   let mes = -1;
   for (const d of datas) {
     const m = new Date(d.checkin + "T12:00").getMonth();
@@ -91,7 +91,7 @@ function render() {
       if (c.preco_noite == null) { h += `<td class="c na" data-k="${k}" title="${c.status}">${{indisponivel:"esgotado",estadia_minima:"mín. 2 noites",sem_oferta:"sem oferta",sem_preco:"sem preço"}[c.status] || "—"}</td>`; continue; }
       const v = modo === "noite" ? c.preco_noite : c.preco_total;
       const ch = c.variacao_pct ? `<span class="chg ${c.variacao_pct < 0 ? "dn" : "up"}">${c.variacao_pct < 0 ? "▼" : "▲"}</span>` : "";
-      h += `<td class="c${sel === k ? " sel" : ""}" data-k="${k}" style="background:${bg(c.vs_mediana_pct)}">${fmt(v)}${c.so_adultos ? '<sup title="só 2 adultos: sem oferta para 2+2">*</sup>' : ""}${ch}</td>`;
+      h += `<td class="c${sel === k ? " sel" : ""}" data-k="${k}" style="background:${bg(c.vs_mediana_pct)}">${fmt(v)}${c.so_adultos ? '<sup title="só 2 adultos: sem oferta para 2+2">*</sup>' : ""}${c.corrigido ? '<sup title="corrigido: a fonte informa o total da estadia como diária">†</sup>' : ""}${c.duvidosa ? '<sup title="calibração inconclusiva">?</sup>' : ""}${ch}</td>`;
     }
     h += "</tr>";
   }
@@ -127,11 +127,14 @@ function detail(k) {
   if (c.preco_noite == null) { document.getElementById("det").innerHTML = s + `<p>Status: ${c.status}</p>`; return; }
   s += `<p style="font-size:18px;margin:8px 0">${fmt(c.preco_noite)}<span class="muted"> /noite · total ${fmt(c.preco_total)}</span></p>`;
   s += `<div class="muted">${c.fonte || "fonte ?"} · ${c.regime || "regime não informado"}</div>`;
+  if (c.corrigido) s += `<div class="warn">† ${c.fonte || "esta fonte"} informa o total da estadia como diária (teste 3÷2 noites = ${c.corrigido}); valor dividido pelo nº de noites</div>`;
+  if (c.duvidosa) s += `<div class="warn">? calibração inconclusiva para ${c.fonte || "esta fonte"} (razão ${c.duvidosa})</div>`;
+  if (c.nao_calibrada) s += `<div class="muted">fonte ainda não calibrada</div>`;
   if (c.so_adultos) s += `<div class="warn">* preço para 2 adultos — nenhuma oferta online para 2 adultos + 2 crianças</div>`;
   else if (!c.hospedes_ok) s += `<div class="warn">⚠ ocupação (2+2) não confirmada na página</div>`;
   s += `<h2 style="margin-top:12px">Histórico</h2>` + spark(c.historico);
   if (c.ofertas?.length) s += `<h2 style="margin-top:12px">Ofertas</h2><table>` +
-    c.ofertas.map(o => `<tr><td>${o.fonte || "—"}<br><span class="muted">${o.regime || ""}</span></td><td style="text-align:right">${fmt(o.preco)}</td></tr>`).join("") + "</table>";
+    c.ofertas.map(o => `<tr><td>${o.fonte || "—"}${o.corrigido ? " †" : ""}${o.duvidosa ? " ?" : ""}<br><span class="muted">${o.regime || ""}</span></td><td style="text-align:right">${fmt(o.preco)}</td></tr>`).join("") + "</table>";
   document.getElementById("det").innerHTML = s;
 }
 

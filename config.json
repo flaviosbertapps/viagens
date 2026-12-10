@@ -42,9 +42,7 @@
       "id": "mavsa",
       "nome": "Mavsa",
       "busca": "Mavsa Resort",
-      "match": "Mavsa",
-      "google_preco_e_total": true,
-      "nota": "Google/site oficial informa o total da estadia como 'por noite' (conferido 12-14/fev/2027: Google R$ 7.897 x site R$ ~4.100/noite)"
+      "match": "Mavsa"
     },
     {
       "id": "santa_monica",

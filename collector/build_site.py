@@ -6,36 +6,41 @@ from common import CONFIG, ROOT, estadias, feriado_proximo, ler_obs
 from datetime import date
 
 
-def corrigir(o):
-    """Hoteis cujo 'preco por noite' no Google e na verdade o total da estadia."""
-    if o["hotel"] in TOTAL_COMO_NOITE and o["status"] in ("ok", "ok_so_adultos"):
-        n = int(o["noites"]); total = int(o["preco_noite"])
-        o = dict(o, preco_noite=str(round(total / n)), preco_total=str(total))
-        ofs = json.loads(o["ofertas"] or "[]")
-        o["ofertas"] = json.dumps([dict(x, preco=round(x["preco"] / n)) for x in ofs], ensure_ascii=False)
-    return o
-
-
-TOTAL_COMO_NOITE = {h["id"] for h in CONFIG["hoteis"] if h.get("google_preco_e_total")}
-
-
 def construir():
-    obs = [corrigir(o) for o in ler_obs()]
+    import calibrar
+    cal = calibrar.carregar()
+    obs = ler_obs()
+    def ajustada(o):
+        """Linha com a calibracao aplicada as ofertas; preco = menor oferta ajustada."""
+        if o["status"] not in ("ok", "ok_so_adultos") or not o["ofertas"].startswith("["):
+            return o, []
+        n = int(o["noites"])
+        ofs = calibrar.ajustar(o["hotel"], n, json.loads(o["ofertas"]), cal)
+        if not ofs:
+            return o, []
+        m = min(ofs, key=lambda x: x["preco"])
+        o = dict(o, preco_noite=str(m["preco"]), preco_total=str(m["preco"] * n), fonte=m.get("fonte") or o["fonte"],
+                 _corrigido=m.get("corrigido"), _duvidosa=m.get("duvidosa"), _nao_cal=bool(m.get("nao_calibrada")))
+        return o, ofs
+
     hist = defaultdict(list)
     for o in obs:
         hist[(o["hotel"], o["checkin"], int(o["noites"]))].append(o)
     celulas = {}
     for k, lst in hist.items():
         lst.sort(key=lambda o: o["coletado_em"])
-        oks = [o for o in lst if o["status"] in ("ok", "ok_so_adultos")]
+        adj = [ajustada(o) for o in lst if o["status"] in ("ok", "ok_so_adultos")]
+        oks = [a for a, _ in adj]
         ult = lst[-1]
         c = {"status": ult["status"], "coletado_em": ult["coletado_em"],
              "historico": [[o["coletado_em"][:10], int(o["preco_noite"])] for o in oks]}
         if oks:
-            u = oks[-1]
-            c.update(so_adultos=u["status"] == "ok_so_adultos", preco_noite=int(u["preco_noite"]), preco_total=int(u["preco_total"]), fonte=u["fonte"],
-                     regime=u["regime"], hospedes_ok=u["hospedes_ok"] == "1",
-                     ofertas=json.loads(u["ofertas"] or "[]"), minimo_visto=min(int(o["preco_noite"]) for o in oks))
+            u, ofs = adj[-1]
+            c.update(so_adultos=u["status"] == "ok_so_adultos", preco_noite=int(u["preco_noite"]),
+                     preco_total=int(u["preco_total"]), fonte=u["fonte"], regime=u["regime"],
+                     hospedes_ok=u["hospedes_ok"] == "1", ofertas=ofs,
+                     corrigido=u.get("_corrigido"), duvidosa=u.get("_duvidosa"), nao_calibrada=u.get("_nao_cal", False),
+                     minimo_visto=min(int(o["preco_noite"]) for o in oks))
             if len(oks) >= 2:
                 ant = int(oks[-2]["preco_noite"])
                 c["variacao_pct"] = round((c["preco_noite"] - ant) / ant * 100, 1)
@@ -54,7 +59,7 @@ def construir():
     datas = [{"checkin": ci.isoformat(), "noites": n, "feriado": feriado_proximo(ci, n)} for ci, n in estadias()]
     out = {"gerado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "ocupacao": CONFIG["ocupacao"], "estadias": CONFIG["estadias"],
-           "hoteis": [{"id": h["id"], "nome": h["nome"], "preco_corrigido": bool(h.get("google_preco_e_total"))} for h in CONFIG["hoteis"]],
+           "hoteis": [{"id": h["id"], "nome": h["nome"]} for h in CONFIG["hoteis"]],
            "datas": datas, "celulas": celulas, "total_observacoes": len(obs)}
     (ROOT / "site" / "data.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     return out
