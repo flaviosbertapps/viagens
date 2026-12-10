@@ -185,8 +185,10 @@ def main():
     lote = int(os.environ.get("LOTE") or CONFIG["lote_por_execucao"])
     alvo = os.environ.get("ALVO")  # ex.: "mavsa:2027-02-12:2" para depurar uma cotacao
     if alvo:
-        hid, ci, n = alvo.split(":")
-        tarefas = [(0, next(h for h in CONFIG["hoteis"] if h["id"] == hid), date.fromisoformat(ci), int(n))]
+        tarefas = []
+        for a in alvo.split(","):  # varios alvos separados por virgula
+            hid, ci, n = a.strip().split(":")
+            tarefas.append((0, next(h for h in CONFIG["hoteis"] if h["id"] == hid), date.fromisoformat(ci), int(n)))
     else:
         tarefas = prioridade(ler_obs(), date.today())[:lote]
     print(f"{len(tarefas)} tarefas neste lote")
