@@ -1,0 +1,182 @@
+{
+  "mavsa": {
+    "checkin": "2027-04-23",
+    "2ad": {
+      "status": "ok",
+      "hospedes_ok": "0",
+      "por_fonte": {
+        "Hotels.com": 3552,
+        "?": 3262,
+        "Expedia.com": 3456,
+        "Site oficial": 4115,
+        "Trip.com": 3527,
+        "Booking.com": 4115,
+        "Agoda": 4115
+      }
+    },
+    "2ad+5": {
+      "status": "ok",
+      "hospedes_ok": "1",
+      "por_fonte": {
+        "Booking.com": 5967,
+        "?": 5967,
+        "Site oficial": 5967
+      }
+    },
+    "2ad+2,5": {
+      "status": "ok",
+      "hospedes_ok": "1",
+      "por_fonte": {
+        "Booking.com": 7975,
+        "?": 7975,
+        "Site oficial": 7819
+      }
+    },
+    "4ad": {
+      "status": "ok",
+      "hospedes_ok": "1",
+      "por_fonte": {
+        "Booking.com": 7975,
+        "?": 7975,
+        "Site oficial": 7819
+      }
+    },
+    "2ad+12,12": {
+      "status": "ok",
+      "hospedes_ok": "1",
+      "por_fonte": {
+        "Booking.com": 7975,
+        "?": 7975,
+        "Site oficial": 7819
+      }
+    }
+  },
+  "bourbon_atibaia": {
+    "checkin": "2027-04-23",
+    "2ad": {
+      "status": "ok",
+      "hospedes_ok": "0",
+      "por_fonte": {
+        "?": 1975,
+        "Expedia.com": 2291,
+        "Hotels.com": 2291,
+        "Site oficial": 2237,
+        "Trip.com": 2103
+      }
+    },
+    "2ad+5": {
+      "status": "ok",
+      "hospedes_ok": "0",
+      "por_fonte": {
+        "Booking.com": 3149,
+        "?": 3149,
+        "Site oficial": 2834
+      }
+    },
+    "2ad+2,5": {
+      "status": "ok",
+      "hospedes_ok": "1",
+      "por_fonte": {
+        "Site oficial": 4819,
+        "?": 4819
+      }
+    },
+    "4ad": {
+      "status": "ok",
+      "hospedes_ok": "1",
+      "por_fonte": {
+        "Site oficial": 4819
+      }
+    },
+    "2ad+12,12": {
+      "status": "ok",
+      "hospedes_ok": "1",
+      "por_fonte": {
+        "Site oficial": 4819,
+        "?": 4819
+      }
+    }
+  },
+  "taua_atibaia": {
+    "checkin": "2027-06-18",
+    "2ad": {
+      "status": "ok",
+      "hospedes_ok": "0",
+      "por_fonte": {
+        "Expedia.com": 2538,
+        "Hotels.com": 2538,
+        "?": 2246,
+        "Booking.com": 2433
+      }
+    },
+    "2ad+5": {
+      "status": "ok",
+      "hospedes_ok": "1",
+      "por_fonte": {
+        "Booking.com": 3163,
+        "?": 3163
+      }
+    },
+    "2ad+2,5": {
+      "status": "ok",
+      "hospedes_ok": "1",
+      "por_fonte": {
+        "Booking.com": 3890,
+        "?": 3890
+      }
+    },
+    "4ad": {
+      "status": "ok",
+      "hospedes_ok": "1",
+      "por_fonte": {
+        "Booking.com": 3890,
+        "?": 3890
+      }
+    },
+    "2ad+12,12": {
+      "status": "ok",
+      "hospedes_ok": "1",
+      "por_fonte": {
+        "Booking.com": 3890,
+        "?": 3890
+      }
+    }
+  },
+  "novotel_itu": {
+    "checkin": "2027-06-04",
+    "2ad": {
+      "status": "ok",
+      "hospedes_ok": "0",
+      "por_fonte": {
+        "Expedia.com": 2097,
+        "Hotels.com": 2097,
+        "?": 2059,
+        "Agoda": 2070,
+        "Trip.com": 2073,
+        "Booking.com": 2070
+      }
+    },
+    "2ad+5": {
+      "status": "ok",
+      "hospedes_ok": "0",
+      "por_fonte": {
+        "Booking.com": 2805
+      }
+    },
+    "2ad+2,5": {
+      "status": "sem_oferta",
+      "hospedes_ok": "0",
+      "por_fonte": {}
+    },
+    "4ad": {
+      "status": "sem_oferta",
+      "hospedes_ok": "0",
+      "por_fonte": {}
+    },
+    "2ad+12,12": {
+      "status": "sem_oferta",
+      "hospedes_ok": "0",
+      "por_fonte": {}
+    }
+  }
+}
