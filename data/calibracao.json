@@ -1,0 +1,89 @@
+{
+  "fontes": {
+    "jequitimar|Tripening Hotels": {
+      "modo": "noite",
+      "razao": 1.01,
+      "p2": 2087,
+      "p3": 2116,
+      "checkin": "2027-09-03",
+      "medido_em": "2026-12-10T21:28:52+00:00"
+    },
+    "jequitimar|Booking.com": {
+      "modo": "noite",
+      "razao": 1.01,
+      "p2": 2074,
+      "p3": 2102,
+      "checkin": "2027-09-03",
+      "medido_em": "2026-12-10T21:28:52+00:00"
+    },
+    "jequitimar|?": {
+      "modo": "noite",
+      "razao": 0.99,
+      "p2": 2121,
+      "p3": 2102,
+      "checkin": "2027-09-03",
+      "medido_em": "2026-12-10T21:28:52+00:00"
+    },
+    "novotel_itu|?": {
+      "modo": "noite",
+      "razao": 0.67,
+      "p2": 2072,
+      "p3": 1382,
+      "checkin": "2027-06-04",
+      "medido_em": "2026-12-10T21:29:21+00:00"
+    },
+    "novotel_itu|Hotels.com": {
+      "modo": "noite",
+      "razao": 1.0,
+      "p2": 2097,
+      "p3": 2100,
+      "checkin": "2027-06-04",
+      "medido_em": "2026-12-10T21:29:21+00:00"
+    },
+    "novotel_itu|Booking.com": {
+      "modo": "noite",
+      "razao": 1.0,
+      "p2": 2070,
+      "p3": 2064,
+      "checkin": "2027-06-04",
+      "medido_em": "2026-12-10T21:29:21+00:00"
+    },
+    "novotel_itu|Agoda": {
+      "modo": "noite",
+      "razao": 1.0,
+      "p2": 2070,
+      "p3": 2064,
+      "checkin": "2027-06-04",
+      "medido_em": "2026-12-10T21:29:21+00:00"
+    },
+    "novotel_itu|Trip.com": {
+      "modo": "noite",
+      "razao": 1.0,
+      "p2": 2073,
+      "p3": 2074,
+      "checkin": "2027-06-04",
+      "medido_em": "2026-12-10T21:29:21+00:00"
+    },
+    "mavsa|Site oficial": {
+      "modo": "noite",
+      "razao": 0.9,
+      "p2": 7819,
+      "p3": 7050,
+      "checkin": "2027-04-23",
+      "medido_em": "2026-12-10T21:29:48+00:00"
+    },
+    "mavsa|Booking.com": {
+      "modo": "noite",
+      "razao": 0.96,
+      "p2": 7975,
+      "p3": 7660,
+      "checkin": "2027-04-23",
+      "medido_em": "2026-12-10T21:29:48+00:00"
+    }
+  },
+  "hoteis": {
+    "jequitimar": "2026-12-10T21:28:52+00:00",
+    "novotel_itu": "2026-12-10T21:29:21+00:00",
+    "mavsa": "2026-12-10T21:29:48+00:00"
+  }
+}
