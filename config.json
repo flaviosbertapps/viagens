@@ -5,7 +5,9 @@
     "idades_criancas": [
       2,
       5
-    ]
+    ],
+    "teto_a_cada": 4,
+    "_nota": "Série principal: só adultos. Família (com crianças) é cotada como teto, porque o Google cobra crianças como adultos."
   },
   "estadias": [
     {
@@ -30,43 +32,50 @@
       "id": "jequitimar",
       "nome": "Jequitimar Guarujá",
       "busca": "Jequitimar Guarujá",
-      "match": "Jequitimar"
+      "match": "Jequitimar",
+      "criancas": null
     },
     {
       "id": "novotel_itu",
       "nome": "Novotel Itu",
       "busca": "Novotel Itu Golf & Resort",
-      "match": "Novotel Itu"
+      "match": "Novotel Itu",
+      "criancas": null
     },
     {
       "id": "mavsa",
       "nome": "Mavsa",
       "busca": "Mavsa Resort",
-      "match": "Mavsa"
+      "match": "Mavsa",
+      "criancas": null
     },
     {
       "id": "santa_monica",
       "nome": "Santa Mônica (Louveira)",
       "busca": "Hotel Fazenda Santa Mônica Louveira",
-      "match": "Santa Mônica"
+      "match": "Santa Mônica",
+      "criancas": null
     },
     {
       "id": "royal_palm",
       "nome": "Royal Palm Plaza",
       "busca": "Royal Palm Plaza Resort Campinas",
-      "match": "Royal Palm Plaza"
+      "match": "Royal Palm Plaza",
+      "criancas": null
     },
     {
       "id": "taua_atibaia",
       "nome": "Tauá Atibaia",
       "busca": "Tauá Resort Atibaia",
-      "match": "Tauá Resort & Convention Atibaia"
+      "match": "Tauá Resort & Convention Atibaia",
+      "criancas": null
     },
     {
       "id": "bourbon_atibaia",
       "nome": "Bourbon Atibaia",
       "busca": "Bourbon Resort Atibaia",
-      "match": "Bourbon Resort Atibaia"
+      "match": "Bourbon Resort Atibaia",
+      "criancas": null
     }
   ]
 }

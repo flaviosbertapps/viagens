@@ -6,12 +6,12 @@ import json, os, random, re, sys, time
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import quote
 from playwright.sync_api import sync_playwright
-from common import CONFIG, ROOT, estadias, feriado_proximo, google_ts, gravar_obs, ler_obs
+from common import CONFIG, ROOT, estadias, feriado_proximo, google_ts, gravar_obs, ler_obs, ocupacao_de
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 OCC = CONFIG["ocupacao"]
 DEBUG = ROOT / "data" / ("alvo" if os.environ.get("ALVO") else "debug")
-N_HOSP = OCC["adultos"] + len(OCC["idades_criancas"])
+OCUPACOES = {"adultos": (OCC["adultos"], []), "familia": (OCC["adultos"], OCC["idades_criancas"])}
 FONTES = r"(Booking\.com|Expedia[\w\.]*|Hot[ée]is\.com|Hotels\.com|Decolar[\w\.]*|Trip\.com|Agoda|Priceline|Zarpo|Vrbo|Accor[\w ]*|ALL\.com|Site oficial|[A-Z][\w&\.\- ]{2,40}(?:Resort|Hotel|Hotéis)[\w ]*)"
 REGIMES = [("pensão completa", r"pens[ãa]o completa|todas as refei"), ("all inclusive", r"all[- ]inclusive|tudo inclu"),
            ("meia pensão", r"meia[- ]pens[ãa]o"), ("café da manhã", r"caf[ée] da manh[ãa]")]
@@ -22,7 +22,7 @@ def prioridade(obs, hoje):
     for o in obs:
         if o["status"] in ("erro", "erro_google", "bloqueado", "hotel_nao_encontrado", "invalido"):
             continue  # falha nao conta como coletado
-        k = (o["hotel"], o["checkin"], int(o["noites"]))
+        k = (o["hotel"], o["checkin"], int(o["noites"]), ocupacao_de(o))
         if k not in ultima or o["coletado_em"] > ultima[k]:
             ultima[k] = o["coletado_em"]
     tarefas = []
@@ -30,18 +30,21 @@ def prioridade(obs, hoje):
         for ci, n in estadias(h["id"]):
             if ci <= hoje:
                 continue
-            k = (h["id"], ci.isoformat(), n)
-            dias = (ci - hoje).days
-            ttl = 2 if dias <= 60 else 4 if dias <= 150 else 7   # dias ate "envelhecer"
-            if feriado_proximo(ci, n):
-                ttl = max(1, ttl // 2)
-            if k not in ultima:
-                score = 1000 - dias / 10
-            else:
-                idade = (datetime.now(timezone.utc) - datetime.fromisoformat(ultima[k])).total_seconds() / 86400
-                score = idade / ttl
-            if k not in ultima or score >= 1:
-                tarefas.append((score, h, ci, n))
+            for oc in OCUPACOES:
+                k = (h["id"], ci.isoformat(), n, oc)
+                dias = (ci - hoje).days
+                ttl = 2 if dias <= 60 else 4 if dias <= 150 else 7   # dias ate "envelhecer"
+                if feriado_proximo(ci, n):
+                    ttl = max(1, ttl // 2)
+                if oc == "familia":
+                    ttl *= OCC.get("teto_a_cada", 4)
+                if k not in ultima:
+                    score = (1000 if oc == "adultos" else 500) - dias / 10
+                else:
+                    idade = (datetime.now(timezone.utc) - datetime.fromisoformat(ultima[k])).total_seconds() / 86400
+                    score = idade / ttl
+                if k not in ultima or score >= 1:
+                    tarefas.append((score, h, ci, n, oc))
     tarefas.sort(key=lambda t: -t[0])
     return tarefas
 
@@ -95,15 +98,18 @@ def ofertas(seg):
     return out
 
 
-def coletar_um(page, h, ci, n, qs_cache, adultos=None, idades=None):
+def coletar_um(page, h, ci, n, qs_cache, adultos=None, idades=None, ocupacao=None):
     co = ci + timedelta(days=n)
+    if ocupacao:
+        adultos, idades = OCUPACOES[ocupacao]
     adultos = OCC["adultos"] if adultos is None else adultos
     idades = OCC["idades_criancas"] if idades is None else idades
+    ocupacao = ocupacao or ("adultos" if not idades else "familia")
     ts = google_ts(ci, co, adultos, idades)
     base = f"https://www.google.com/travel/search?q={quote(h['busca'])}&hl=pt-BR&gl=br&curr=BRL&ts={ts}"
     row = {"coletado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"), "hotel": h["id"],
            "checkin": ci.isoformat(), "noites": n, "status": "erro", "preco_noite": "", "preco_total": "",
-           "fonte": "", "regime": "", "hospedes_ok": "", "ofertas": ""}
+           "fonte": "", "regime": "", "hospedes_ok": "", "ofertas": "", "ocupacao": ocupacao}
     try:
         urls = ([base + "&qs=" + qs_cache[h["id"]]] if h["id"] in qs_cache else []) + [base]
         seg = None
@@ -151,7 +157,7 @@ def coletar_um(page, h, ci, n, qs_cache, adultos=None, idades=None):
             page.screenshot(path=str(dbg.with_suffix(".png")))
             row["status"] = "hotel_nao_encontrado"; return row
         ofs = ofertas(seg)
-        row["hospedes_ok"] = "1" if re.search(rf"\b{N_HOSP} hóspedes", seg) else "0"
+        row["hospedes_ok"] = "1" if re.search(rf"\b{adultos + len(idades)} hóspedes", seg) else "0"
         if not ofs:
             m = re.search(r"Disponível para ([^\n]+?) por R\$\s?([\d\.]+)", seg)
             if m:
@@ -188,7 +194,8 @@ def main():
         tarefas = []
         for a in alvo.split(","):  # varios alvos separados por virgula
             hid, ci, n = a.strip().split(":")
-            tarefas.append((0, next(h for h in CONFIG["hoteis"] if h["id"] == hid), date.fromisoformat(ci), int(n)))
+            for oc in OCUPACOES:
+                tarefas.append((0, next(h for h in CONFIG["hoteis"] if h["id"] == hid), date.fromisoformat(ci), int(n), oc))
     else:
         tarefas = prioridade(ler_obs(), date.today())[:lote]
     import calibrar
@@ -203,22 +210,17 @@ def main():
                             viewport={"width": 1366, "height": 900})
         page = ctx.new_page()
         bloqueios = 0
-        for _, h, ci, n in tarefas:
-            r = coletar_um(page, h, ci, n, qs_cache)
-            if r["status"] == "sem_oferta" and (OCC["idades_criancas"]):
-                r2 = coletar_um(page, h, ci, n, qs_cache, adultos=OCC["adultos"], idades=[])
-                if r2["status"] == "ok":
-                    r2["status"] = "ok_so_adultos"; r = r2
-            print(r["hotel"], r["checkin"], r["noites"], r["status"], r["preco_noite"], r["fonte"], r["regime"])
+        for _, h, ci, n, oc in tarefas:
+            r = coletar_um(page, h, ci, n, qs_cache, ocupacao=oc)
+            print(r["hotel"], r["checkin"], r["noites"], oc, r["status"], r["preco_noite"], r["fonte"], r["regime"])
             rows.append(r)
             bloqueios = bloqueios + 1 if r["status"] in ("bloqueado", "erro_google") else 0
             if bloqueios >= 3:
                 print("3 erros/bloqueios seguidos; parando o lote"); break
             time.sleep(random.uniform(4, 8))
-        for h, ci, so_adultos in calib:
-            idades = [] if so_adultos else None
-            r2 = coletar_um(page, h, ci, 2, qs_cache, idades=idades); time.sleep(random.uniform(4, 8))
-            r3 = coletar_um(page, h, ci, 3, qs_cache, idades=idades); time.sleep(random.uniform(4, 8))
+        for h, ci, _ in calib:
+            r2 = coletar_um(page, h, ci, 2, qs_cache, ocupacao="adultos"); time.sleep(random.uniform(4, 8))
+            r3 = coletar_um(page, h, ci, 3, qs_cache, ocupacao="adultos"); time.sleep(random.uniform(4, 8))
             res = calibrar.registrar(cal, h["id"], ci, r2, r3)
             print("calibração", h["id"], ci, r2["status"], r3["status"], res)
         calibrar.salvar(cal)

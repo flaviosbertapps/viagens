@@ -88,10 +88,11 @@ function render() {
     for (const ho of hoteis) {
       const k = `${ho.id}|${d.checkin}|${d.noites}`, c = D.celulas[k];
       if (!c) { h += `<td class="na">·</td>`; continue; }
+      if (c.preco_noite == null && c.teto_noite) { h += `<td class="c na" data-k="${k}" title="só a cotação da família (teto); 2 adultos ainda não cotado">≤ ${fmt(modo === "noite" ? c.teto_noite : c.teto_noite * d.noites)}</td>`; continue; }
       if (c.preco_noite == null) { h += `<td class="c na" data-k="${k}" title="${c.status}">${{indisponivel:"esgotado",estadia_minima:"mín. 2 noites",sem_oferta:"sem oferta",sem_preco:"sem preço"}[c.status] || "—"}</td>`; continue; }
       const v = modo === "noite" ? c.preco_noite : c.preco_total;
       const ch = c.variacao_pct ? `<span class="chg ${c.variacao_pct < 0 ? "dn" : "up"}">${c.variacao_pct < 0 ? "▼" : "▲"}</span>` : "";
-      h += `<td class="c${sel === k ? " sel" : ""}" data-k="${k}" style="background:${bg(c.vs_mediana_pct)}">${fmt(v)}${c.so_adultos ? '<sup title="só 2 adultos: sem oferta para 2+2">*</sup>' : ""}${c.corrigido ? '<sup title="corrigido: a fonte informa o total da estadia como diária">†</sup>' : ""}${c.duvidosa ? '<sup title="calibração inconclusiva">?</sup>' : ""}${ch}</td>`;
+      h += `<td class="c${sel === k ? " sel" : ""}" data-k="${k}" style="background:${bg(c.vs_mediana_pct)}">${fmt(v)}${c.corrigido ? '<sup title="corrigido: a fonte informa o total da estadia como diária">†</sup>' : ""}${c.duvidosa ? '<sup title="calibração inconclusiva">?</sup>' : ""}${ch}</td>`;
     }
     h += "</tr>";
   }
@@ -124,14 +125,16 @@ function spark(hist) {
 function detail(k) {
   const c = D.celulas[k], [h, ci, n] = k.split("|"), nome = D.hoteis.find(x => x.id === h).nome;
   let s = `<b>${nome}</b><div class="muted">${dlabel(ci, +n)} · ${n} noite(s) · coletado ${c.coletado_em.slice(0,16).replace("T"," ")} UTC</div>`;
-  if (c.preco_noite == null) { document.getElementById("det").innerHTML = s + `<p>Status: ${c.status}</p>`; return; }
+  if (c.preco_noite == null) { document.getElementById("det").innerHTML = s + (c.teto_noite ? `<p>Família (teto): ${fmt(c.teto_noite)}/noite · 2 adultos ainda não cotado</p>` : `<p>Status: ${c.status}</p>`); return; }
   s += `<p style="font-size:18px;margin:8px 0">${fmt(c.preco_noite)}<span class="muted"> /noite · total ${fmt(c.preco_total)}</span></p>`;
   s += `<div class="muted">${c.fonte || "fonte ?"} · ${c.regime || "regime não informado"}</div>`;
   if (c.corrigido) s += `<div class="warn">† ${c.fonte || "esta fonte"} informa o total da estadia como diária (teste 3÷2 noites = ${c.corrigido}); valor dividido pelo nº de noites</div>`;
   if (c.duvidosa) s += `<div class="warn">? calibração inconclusiva para ${c.fonte || "esta fonte"} (razão ${c.duvidosa})</div>`;
   if (c.nao_calibrada) s += `<div class="muted">fonte ainda não calibrada</div>`;
-  if (c.so_adultos) s += `<div class="warn">* preço para 2 adultos — nenhuma oferta online para 2 adultos + 2 crianças</div>`;
-  else if (!c.hospedes_ok) s += `<div class="warn">⚠ ocupação (2+2) não confirmada na página</div>`;
+  const pol = D.hoteis.find(x => x.id === h).criancas;
+  if (c.teto_noite) s += `<div style="margin-top:6px">Com as crianças: <b>até ${fmt(c.teto_noite)}</b>/noite <span class="muted">(Google cobra criança como adulto · ${c.teto_em})</span></div>`;
+  if (c.estimativa_familia) s += `<div>Estimativa da família: <b>${fmt(c.estimativa_familia)}</b>/noite <span class="muted">(${pol.texto || "política do hotel"})</span></div>`;
+  else if (c.teto_noite) s += `<div class="muted">Política de crianças do hotel não informada no config</div>`;
   s += `<h2 style="margin-top:12px">Histórico</h2>` + spark(c.historico);
   if (c.ofertas?.length) s += `<h2 style="margin-top:12px">Ofertas</h2><table>` +
     c.ofertas.map(o => `<tr><td>${o.fonte || "—"}${o.corrigido ? " †" : ""}${o.duvidosa ? " ?" : ""}<br><span class="muted">${o.regime || ""}</span></td><td style="text-align:right">${fmt(o.preco)}</td></tr>`).join("") + "</table>";
@@ -142,7 +145,7 @@ fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   D = d; dur = d.estadias[0].id;
   const o = d.ocupacao;
   document.getElementById("sub").textContent =
-    `${o.adultos} adultos + crianças de ${o.idades_criancas.join(" e ")} anos · fonte Google Hotels · ${d.total_observacoes} cotações · atualizado ${d.gerado_em.slice(0,16).replace("T"," ")} UTC`;
+    `preços para ${o.adultos} adultos (crianças de ${o.idades_criancas.join(" e ")} anos no detalhe) · fonte Google Hotels · ${d.total_observacoes} cotações · atualizado ${d.gerado_em.slice(0,16).replace("T"," ")} UTC`;
   document.getElementById("dur").innerHTML = d.estadias.map(e =>
     `<button data-v="${e.id}" class="${e.id === dur ? "on" : ""}">${e.id === "sex-dom" ? "sex → dom" : "sáb → dom"}</button>`).join("");
   document.querySelectorAll("#dur button").forEach(b => b.onclick = () => { dur = b.dataset.v; sel = null;

@@ -7,7 +7,7 @@ Se informa o total, ele cresce com as noites (razao ~1,5)."""
 import json, os
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
-from common import CONFIG, ROOT
+from common import CONFIG, ROOT, ocupacao_de
 
 ARQ = ROOT / "data" / "calibracao.json"
 VALIDADE_DIAS = 14
@@ -50,7 +50,7 @@ def pendentes(cal, obs, hoje):
         if not (forcar or cal["hoteis"].get(hid, "") < limite or nova_fonte):
             continue
         # sexta futura (>7 dias) que ja teve preco em 2 noites, preferindo a com mais fontes
-        cands = [o for o in obs if o["hotel"] == hid and o["noites"] == "2" and o["status"] in ("ok", "ok_so_adultos")
+        cands = [o for o in obs if o["hotel"] == hid and o["noites"] == "2" and o["status"] in ("ok", "ok_so_adultos") and ocupacao_de(o) == "adultos"
                  and o["checkin"] > (hoje + timedelta(days=7)).isoformat() and o["ofertas"].startswith("[")]
         if not cands:
             continue

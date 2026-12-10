@@ -6,7 +6,13 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "config.json").read_text())
 OBS = ROOT / "data" / "observacoes.csv"
 FIELDS = ["coletado_em", "hotel", "checkin", "noites", "status", "preco_noite", "preco_total",
-          "fonte", "regime", "hospedes_ok", "ofertas"]
+          "fonte", "regime", "hospedes_ok", "ofertas", "ocupacao"]
+
+# "adultos" = serie principal (so adultos); "familia" = com as criancas (teto)
+def ocupacao_de(o):
+    if o.get("ocupacao"):
+        return o["ocupacao"]
+    return "adultos" if o["status"] == "ok_so_adultos" else "familia"   # linhas antigas
 
 # Feriados nacionais 2027 (Pascoa 28/03)
 FERIADOS = {date(2027, 1, 1): "Ano Novo", date(2027, 2, 8): "Carnaval", date(2027, 2, 9): "Carnaval",

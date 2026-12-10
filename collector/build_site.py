@@ -2,8 +2,26 @@
 import json, statistics
 from collections import defaultdict
 from datetime import datetime, timezone
-from common import CONFIG, ROOT, estadias, feriado_proximo, ler_obs
+from common import CONFIG, ROOT, estadias, feriado_proximo, ler_obs, ocupacao_de
 from datetime import date
+
+
+POLITICA = {h["id"]: h.get("criancas") for h in CONFIG["hoteis"]}
+
+
+def estimar(hotel, piso, teto):
+    """Estimativa da diaria da familia pela politica de criancas do hotel (se informada).
+    Cada crianca no Google custa (teto - piso) / n_criancas; a politica diz quanto disso se paga."""
+    pol, idades = POLITICA.get(hotel), CONFIG["ocupacao"]["idades_criancas"]
+    if not pol or not idades or teto <= piso:
+        return None
+    por_crianca = (teto - piso) / len(idades)
+    frac = 0
+    for a in idades:
+        if a <= pol.get("gratis_ate", -1):
+            continue
+        frac += pol.get("pct_ate_desconto", 100) / 100 if a <= pol.get("desconto_ate", -1) else 1
+    return round(piso + frac * por_crianca)
 
 
 def construir():
@@ -23,11 +41,20 @@ def construir():
                  _corrigido=m.get("corrigido"), _duvidosa=m.get("duvidosa"), _nao_cal=bool(m.get("nao_calibrada")))
         return o, ofs
 
-    hist = defaultdict(list)
+    hist, fam = defaultdict(list), defaultdict(list)
     for o in obs:
-        hist[(o["hotel"], o["checkin"], int(o["noites"]))].append(o)
+        k = (o["hotel"], o["checkin"], int(o["noites"]))
+        (hist if ocupacao_de(o) == "adultos" else fam)[k].append(o)
     celulas = {}
-    for k, lst in hist.items():
+    for k in set(hist) | set(fam):
+        lst = hist.get(k, [])
+        if not lst:  # so ha cotacao da familia
+            c = {"status": "sem_cotacao_adultos", "coletado_em": max(o["coletado_em"] for o in fam[k]), "historico": []}
+            fk = sorted((ajustada(o)[0] for o in fam[k] if o["status"] in ("ok", "ok_so_adultos")), key=lambda o: o["coletado_em"])
+            if fk:
+                c["teto_noite"] = int(fk[-1]["preco_noite"]); c["teto_em"] = fk[-1]["coletado_em"][:10]
+            celulas["|".join(map(str, k))] = c
+            continue
         lst.sort(key=lambda o: o["coletado_em"])
         adj = [ajustada(o) for o in lst if o["status"] in ("ok", "ok_so_adultos")]
         oks = [a for a, _ in adj]
@@ -36,7 +63,7 @@ def construir():
              "historico": [[o["coletado_em"][:10], int(o["preco_noite"])] for o in oks]}
         if oks:
             u, ofs = adj[-1]
-            c.update(so_adultos=u["status"] == "ok_so_adultos", preco_noite=int(u["preco_noite"]),
+            c.update(preco_noite=int(u["preco_noite"]),
                      preco_total=int(u["preco_total"]), fonte=u["fonte"], regime=u["regime"],
                      hospedes_ok=u["hospedes_ok"] == "1", ofertas=ofs,
                      corrigido=u.get("_corrigido"), duvidosa=u.get("_duvidosa"), nao_calibrada=u.get("_nao_cal", False),
@@ -44,6 +71,13 @@ def construir():
             if len(oks) >= 2:
                 ant = int(oks[-2]["preco_noite"])
                 c["variacao_pct"] = round((c["preco_noite"] - ant) / ant * 100, 1)
+        # teto: ultima cotacao da familia (Google cobra criancas como adultos)
+        fk = sorted((ajustada(o)[0] for o in fam.get(k, []) if o["status"] in ("ok", "ok_so_adultos")), key=lambda o: o["coletado_em"])
+        if fk and "preco_noite" in c:
+            c["teto_noite"] = int(fk[-1]["preco_noite"]); c["teto_em"] = fk[-1]["coletado_em"][:10]
+            est = estimar(k[0], c["preco_noite"], c["teto_noite"])
+            if est:
+                c["estimativa_familia"] = est
         celulas["|".join(map(str, k))] = c
     # mediana por hotel/duracao -> desconto relativo
     for h in CONFIG["hoteis"]:
@@ -59,7 +93,7 @@ def construir():
     datas = [{"checkin": ci.isoformat(), "noites": n, "feriado": feriado_proximo(ci, n)} for ci, n in estadias()]
     out = {"gerado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "ocupacao": CONFIG["ocupacao"], "estadias": CONFIG["estadias"],
-           "hoteis": [{"id": h["id"], "nome": h["nome"]} for h in CONFIG["hoteis"]],
+           "hoteis": [{"id": h["id"], "nome": h["nome"], "criancas": h.get("criancas")} for h in CONFIG["hoteis"]],
            "datas": datas, "celulas": celulas, "total_observacoes": len(obs)}
     (ROOT / "site" / "data.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     return out
