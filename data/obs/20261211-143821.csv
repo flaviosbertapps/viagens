@@ -1,0 +1,3 @@
+coletado_em,hotel,checkin,noites,status,preco_noite,preco_total,fonte,regime,hospedes_ok,ofertas,ocupacao
+2026-12-11T14:37:50+00:00,mavsa,2027-01-08,2,ok,7790,15580,Site oficial,,1,"[{""preco"": 7790, ""fonte"": ""Site oficial"", ""regime"": """", ""desc"": ""2 hóspedes | , | Preço por noite com tributos e tarifas""}]",adultos
+2026-12-11T14:38:07+00:00,mavsa,2027-01-08,2,ok,14800,29600,Site oficial,,1,"[{""preco"": 14800, ""fonte"": ""Site oficial"", ""regime"": """", ""desc"": ""4 hóspedes | , | Preço por noite com tributos e tarifas""}]",familia
