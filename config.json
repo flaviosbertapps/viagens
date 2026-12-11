@@ -77,5 +77,14 @@
       "match": "Bourbon Resort Atibaia",
       "criancas": null
     }
-  ]
+  ],
+  "fontes_aceitas": {
+    "_nota": "Só estas fontes viram preço principal (as demais aparecem no detalhe). Regex, sem diferenciar maiúsculas.",
+    "padroes": [
+      "^Site oficial$",
+      "^Booking\\.com$",
+      "^Hot[ée]is\\.com$"
+    ],
+    "aceitar_nome_do_hotel": true
+  }
 }

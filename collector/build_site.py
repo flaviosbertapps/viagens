@@ -6,6 +6,22 @@ from common import CONFIG, ROOT, estadias, feriado_proximo, ler_obs, ocupacao_de
 from datetime import date
 
 
+import re as _re
+_FA = CONFIG.get("fontes_aceitas", {})
+_PADROES = [_re.compile(p, _re.I) for p in _FA.get("padroes", [])]
+_MATCH = {h["id"]: h["match"].lower() for h in CONFIG["hoteis"]}
+
+
+def fonte_aceita(hotel, fonte):
+    """Site oficial (ou o proprio nome do hotel), Booking.com, Hoteis.com - configuravel."""
+    if not _PADROES:
+        return bool(fonte)
+    f = (fonte or "").strip()
+    if any(p.search(f) for p in _PADROES):
+        return True
+    return _FA.get("aceitar_nome_do_hotel", False) and bool(f) and _MATCH[hotel] in f.lower()
+
+
 POLITICA = {h["id"]: h.get("criancas") for h in CONFIG["hoteis"]}
 
 
@@ -37,8 +53,12 @@ def construir():
         if not ofs:
             return o, []
         # preco principal: menor oferta de fonte identificada; sem fonte so se nao houver outra
-        com_fonte = [x for x in ofs if x.get("fonte")]
-        m = min(com_fonte or ofs, key=lambda x: x["preco"])
+        for x in ofs:
+            x["aceita"] = fonte_aceita(o["hotel"], x.get("fonte"))
+        aceitas = [x for x in ofs if x["aceita"]]
+        if not aceitas:
+            return dict(o, status="sem_fonte_aceita"), ofs
+        m = min(aceitas, key=lambda x: x["preco"])
         o = dict(o, preco_noite=str(m["preco"]), preco_total=str(m["preco"] * n), fonte=m.get("fonte") or o["fonte"],
                  _corrigido=m.get("corrigido"), _duvidosa=m.get("duvidosa"), _nao_cal=bool(m.get("nao_calibrada")))
         return o, ofs
@@ -52,16 +72,21 @@ def construir():
         lst = hist.get(k, [])
         if not lst:  # so ha cotacao da familia
             c = {"status": "sem_cotacao_adultos", "coletado_em": max(o["coletado_em"] for o in fam[k]), "historico": []}
-            fk = sorted((ajustada(o)[0] for o in fam[k] if o["status"] in ("ok", "ok_so_adultos")), key=lambda o: o["coletado_em"])
+            fk = sorted((a for a in (ajustada(o)[0] for o in fam[k] if o["status"] in ("ok", "ok_so_adultos"))
+                         if a["status"] != "sem_fonte_aceita"), key=lambda o: o["coletado_em"])
             if fk:
                 c["teto_noite"] = int(fk[-1]["preco_noite"]); c["teto_em"] = fk[-1]["coletado_em"][:10]
             celulas["|".join(map(str, k))] = c
             continue
         lst.sort(key=lambda o: o["coletado_em"])
-        adj = [ajustada(o) for o in lst if o["status"] in ("ok", "ok_so_adultos")]
+        adj = [a for a in (ajustada(o) for o in lst if o["status"] in ("ok", "ok_so_adultos"))
+               if a[0]["status"] != "sem_fonte_aceita"]
         oks = [a for a, _ in adj]
         ult = lst[-1]
-        c = {"status": ult["status"], "coletado_em": ult["coletado_em"],
+        st = ult["status"]
+        if st in ("ok", "ok_so_adultos") and not adj:
+            st = "sem_fonte_aceita"
+        c = {"status": st, "coletado_em": ult["coletado_em"],
              "historico": [[o["coletado_em"][:10], int(o["preco_noite"])] for o in oks]}
         if oks:
             u, ofs = adj[-1]
@@ -74,7 +99,8 @@ def construir():
                 ant = int(oks[-2]["preco_noite"])
                 c["variacao_pct"] = round((c["preco_noite"] - ant) / ant * 100, 1)
         # teto: ultima cotacao da familia (Google cobra criancas como adultos)
-        fk = sorted((ajustada(o)[0] for o in fam.get(k, []) if o["status"] in ("ok", "ok_so_adultos")), key=lambda o: o["coletado_em"])
+        fk = sorted((a for a in (ajustada(o)[0] for o in fam.get(k, []) if o["status"] in ("ok", "ok_so_adultos"))
+                     if a["status"] != "sem_fonte_aceita"), key=lambda o: o["coletado_em"])
         if fk and "preco_noite" in c:
             c["teto_noite"] = int(fk[-1]["preco_noite"]); c["teto_em"] = fk[-1]["coletado_em"][:10]
             est = estimar(k[0], c["preco_noite"], c["teto_noite"])

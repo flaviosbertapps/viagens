@@ -89,7 +89,7 @@ function render() {
       const k = `${ho.id}|${d.checkin}|${d.noites}`, c = D.celulas[k];
       if (!c) { h += `<td class="na">·</td>`; continue; }
       if (c.preco_noite == null && c.teto_noite) { h += `<td class="c na" data-k="${k}" title="só a cotação da família (teto); 2 adultos ainda não cotado">≤ ${fmt(modo === "noite" ? c.teto_noite : c.teto_noite * d.noites)}</td>`; continue; }
-      if (c.preco_noite == null) { h += `<td class="c na" data-k="${k}" title="${c.status}">${{indisponivel:"esgotado",estadia_minima:"mín. 2 noites",sem_oferta:"sem oferta",sem_preco:"sem preço"}[c.status] || "—"}</td>`; continue; }
+      if (c.preco_noite == null) { h += `<td class="c na" data-k="${k}" title="${c.status}">${{indisponivel:"esgotado",estadia_minima:"mín. 2 noites",sem_fonte_aceita:"outras fontes",sem_oferta:"sem oferta",sem_preco:"sem preço"}[c.status] || "—"}</td>`; continue; }
       const v = modo === "noite" ? c.preco_noite : c.preco_total;
       const ch = c.variacao_pct ? `<span class="chg ${c.variacao_pct < 0 ? "dn" : "up"}">${c.variacao_pct < 0 ? "▼" : "▲"}</span>` : "";
       h += `<td class="c${sel === k ? " sel" : ""}" data-k="${k}" style="background:${bg(c.vs_mediana_pct)}">${fmt(v)}${c.corrigido ? '<sup title="corrigido: a fonte informa o total da estadia como diária">†</sup>' : ""}${c.duvidosa ? '<sup title="calibração inconclusiva">?</sup>' : ""}${ch}</td>`;
@@ -144,7 +144,7 @@ function detail(k) {
   else if (c.teto_noite) s += `<div class="muted">Política de crianças do hotel não informada no config</div>`;
   s += `<h2 style="margin-top:12px">Histórico</h2>` + spark(c.historico);
   if (c.ofertas?.length) s += `<h2 style="margin-top:12px">Ofertas</h2><table>` +
-    c.ofertas.map(o => `<tr><td>${o.fonte || "—"}${o.corrigido ? " †" : ""}${o.duvidosa ? " ?" : ""}<br><span class="muted">${descOferta(o.desc) || o.regime || ""}</span></td><td style="text-align:right">${fmt(o.preco)}</td></tr>`).join("") + "</table>";
+    c.ofertas.map(o => `<tr style="${o.aceita === false ? "opacity:.45" : ""}" title="${o.aceita === false ? "fonte fora da lista aceita" : ""}"><td>${o.fonte || "—"}${o.corrigido ? " †" : ""}${o.duvidosa ? " ?" : ""}<br><span class="muted">${descOferta(o.desc) || o.regime || ""}</span></td><td style="text-align:right">${fmt(o.preco)}</td></tr>`).join("") + "</table>";
   document.getElementById("det").innerHTML = s;
 }
 
