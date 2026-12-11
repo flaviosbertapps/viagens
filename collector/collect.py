@@ -201,11 +201,14 @@ def main():
             hid, ci, n = a.strip().split(":")
             for oc in OCUPACOES:
                 tarefas.append((0, next(h for h in CONFIG["hoteis"] if h["id"] == hid), date.fromisoformat(ci), int(n), oc))
+    elif os.environ.get("HOTEL"):  # varredura completa de um hotel (so adultos)
+        h = next(x for x in CONFIG["hoteis"] if x["id"] == os.environ["HOTEL"])
+        tarefas = [(0, h, ci, n, "adultos") for ci, n in estadias(h["id"]) if ci > date.today()]
     else:
         tarefas = prioridade(ler_obs(), date.today())[:lote]
     import calibrar
     cal = calibrar.carregar()
-    calib = [] if alvo else calibrar.pendentes(cal, ler_obs(), date.today())
+    calib = [] if (alvo or os.environ.get("HOTEL")) else calibrar.pendentes(cal, ler_obs(), date.today())
     print(f"{len(tarefas)} tarefas neste lote; {len(calib)} calibrações")
     rows, qs_cache = [], {}
     import shutil; shutil.rmtree(DEBUG, ignore_errors=True); DEBUG.mkdir(parents=True)

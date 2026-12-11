@@ -1,0 +1,57 @@
+name: varredura
+# Varredura completa (2 adultos, todas as datas futuras), um job por hotel em paralelo.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: {group: varredura, cancel-in-progress: false}
+jobs:
+  hotel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        hotel: [jequitimar, novotel_itu, mavsa, santa_monica, royal_palm, taua_atibaia, bourbon_atibaia]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - name: Coletar
+        working-directory: collector
+        env: {HOTEL: "${{ matrix.hotel }}"}
+        run: python collect.py
+      - name: Salvar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/novos && cp -r data/obs /tmp/novos/
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp -r /tmp/novos/* data/
+            git add -A data/obs
+            git commit -qm "varredura ${{ matrix.hotel }} $(date -u +%F-%H%M)" || exit 0
+            git push -q origin HEAD:main && break
+            sleep $((RANDOM % 15 + 5))
+          done
+  publicar:
+    needs: hotel
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Gerar site
+        run: |
+          cd collector && python build_site.py && cd ..
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data.json && git commit -qm "varredura: site" && git push -q origin HEAD:main || true
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - uses: actions/deploy-pages@v4

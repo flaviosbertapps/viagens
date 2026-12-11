@@ -88,7 +88,9 @@ def ler_obs():
 def gravar_obs(rows):
     from datetime import datetime, timezone
     OBS_DIR.mkdir(parents=True, exist_ok=True)
-    arq = OBS_DIR / (datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S") + ".csv")
+    import os
+    suf = ("-" + os.environ["HOTEL"]) if os.environ.get("HOTEL") else ""
+    arq = OBS_DIR / (datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S") + suf + ".csv")
     with arq.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()

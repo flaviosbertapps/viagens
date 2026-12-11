@@ -27,8 +27,8 @@ def saude_da_coleta():
     arqs = sorted(OBS_DIR.glob("*.csv"))
     if not arqs:
         return
-    ult = arqs[-1]
-    quando = datetime.strptime(ult.stem, "%Y%m%d-%H%M%S").replace(tzinfo=timezone.utc)
+    ult = max(arqs, key=lambda a: a.stat().st_mtime)
+    quando = datetime.strptime(ult.stem[:15], "%Y%m%d-%H%M%S").replace(tzinfo=timezone.utc)
     if datetime.now(timezone.utc) - quando > timedelta(hours=1):
         return  # arquivo nao e desta execucao
     rows = list(csv.DictReader(ult.open()))
