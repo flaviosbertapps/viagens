@@ -122,6 +122,13 @@ function spark(hist) {
     <div class="muted">${hist[0][0]} → ${hist[hist.length-1][0]} · mín ${fmt(lo)} · máx ${fmt(hi)}</div>`;
 }
 
+// descricao util da oferta (quarto, regime, condicoes), sem o ruido do texto da pagina
+function descOferta(d) {
+  if (!d) return "";
+  const lixo = /^(,|·|Acessar site|Preço por noite.*|Patrocinado.*|Todas as opções|Site oficial|\d+ hóspedes?)$/i;
+  return d.split(" | ").map(x => x.trim()).filter(x => x && !lixo.test(x) && !/^(Booking|Expedia|Hot[ée]is|Hotels|Agoda|Trip|Decolar)/i.test(x)).join(" · ");
+}
+
 function detail(k) {
   const c = D.celulas[k], [h, ci, n] = k.split("|"), nome = D.hoteis.find(x => x.id === h).nome;
   let s = `<b>${nome}</b><div class="muted">${dlabel(ci, +n)} · ${n} noite(s) · coletado ${c.coletado_em.slice(0,16).replace("T"," ")} UTC</div>`;
@@ -137,7 +144,7 @@ function detail(k) {
   else if (c.teto_noite) s += `<div class="muted">Política de crianças do hotel não informada no config</div>`;
   s += `<h2 style="margin-top:12px">Histórico</h2>` + spark(c.historico);
   if (c.ofertas?.length) s += `<h2 style="margin-top:12px">Ofertas</h2><table>` +
-    c.ofertas.map(o => `<tr><td>${o.fonte || "—"}${o.corrigido ? " †" : ""}${o.duvidosa ? " ?" : ""}<br><span class="muted">${o.regime || ""}</span></td><td style="text-align:right">${fmt(o.preco)}</td></tr>`).join("") + "</table>";
+    c.ofertas.map(o => `<tr><td>${o.fonte || "—"}${o.corrigido ? " †" : ""}${o.duvidosa ? " ?" : ""}<br><span class="muted">${descOferta(o.desc) || o.regime || ""}</span></td><td style="text-align:right">${fmt(o.preco)}</td></tr>`).join("") + "</table>";
   document.getElementById("det").innerHTML = s;
 }
 

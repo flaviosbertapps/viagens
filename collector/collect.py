@@ -148,7 +148,7 @@ def coletar_um(page, h, ci, n, qs_cache, adultos=None, idades=None, ocupacao=Non
                 if m:
                     qs_cache[h["id"]] = m.group(1)
                 break
-        dbg = DEBUG / f"{h['id']}_{ci}_{n}"
+        dbg = DEBUG / f"{h['id']}_{ci}_{n}_{ocupacao}"
         dbg.with_suffix(".txt").write_text(page.inner_text("body"))
         if os.environ.get("ALVO"):
             page.screenshot(path=str(dbg.with_suffix(".png")), full_page=True)
