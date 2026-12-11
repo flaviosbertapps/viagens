@@ -83,7 +83,8 @@
     "padroes": [
       "^Site oficial$",
       "^Booking\\.com$",
-      "^Hot[ée]is\\.com$"
+      "^Hot[ée]is\\.com$",
+      "^Expedia(\\.com)?(\\.br)?$"
     ],
     "aceitar_nome_do_hotel": true
   }
