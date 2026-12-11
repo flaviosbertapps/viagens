@@ -93,6 +93,11 @@ def ofertas(seg):
                 break
             acima.append(c)
         fonte = next((c for c in acima if re.fullmatch(FONTES, c)), "")
+        if not fonte and acima:
+            # bloco da oferta comeca no nome de quem vende (logo apos o "Acessar site" anterior)
+            prim = acima[-1]
+            if len(prim) <= 40 and not re.match(r"^[\d,·R\$]|^(Preço|Patrocinado|Todas as|Cancelamento|Wi-Fi|Café)", prim):
+                fonte = prim
         desc = " | ".join(ctx)
         out.append({"preco": brl(m.group(1)), "fonte": fonte, "regime": regime(desc), "desc": desc[:160]})
     return out

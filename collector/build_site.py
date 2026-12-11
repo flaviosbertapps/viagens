@@ -36,7 +36,9 @@ def construir():
         ofs = calibrar.ajustar(o["hotel"], n, json.loads(o["ofertas"]), cal)
         if not ofs:
             return o, []
-        m = min(ofs, key=lambda x: x["preco"])
+        # preco principal: menor oferta de fonte identificada; sem fonte so se nao houver outra
+        com_fonte = [x for x in ofs if x.get("fonte")]
+        m = min(com_fonte or ofs, key=lambda x: x["preco"])
         o = dict(o, preco_noite=str(m["preco"]), preco_total=str(m["preco"] * n), fonte=m.get("fonte") or o["fonte"],
                  _corrigido=m.get("corrigido"), _duvidosa=m.get("duvidosa"), _nao_cal=bool(m.get("nao_calibrada")))
         return o, ofs
