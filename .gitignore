@@ -1,1 +1,5 @@
 data/debug/
+data/alvo/*.png
+data/alvo/*.html
+probe/results/**/*.png
+probe/results/**/*.html

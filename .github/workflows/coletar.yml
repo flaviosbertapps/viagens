@@ -7,6 +7,7 @@ on:
       lote: {description: "Cotações neste lote", default: "60"}
       alvo: {description: "Depurar uma cotação (hotel:AAAA-MM-DD:noites)", default: ""}
       calibrar: {description: "todos = recalibrar todos os hotéis", default: ""}
+      teste_email: {description: "1 = só enviar e-mail de teste", default: ""}
   push:
     branches: [main]
     paths: [collector/**, config.json, .github/workflows/coletar.yml]
@@ -40,6 +41,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           ALERTA_PARA: ${{ secrets.ALERTA_PARA }}
+          TESTE_EMAIL: ${{ github.event.inputs.teste_email }}
         run: python alerts.py
       - name: Salvar no repositório
         run: |

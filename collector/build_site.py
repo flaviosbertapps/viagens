@@ -86,6 +86,10 @@ def construir():
                   if k.startswith(h["id"] + "|") and k.endswith(f"|{e['noites']}") and "preco_noite" in c]
             if ps:
                 med = statistics.median(ps)
+                # mediana resistente a eventos (shows, feriadoes): ignora picos muito fora do padrao
+                normais = [p for p in ps if med / 1.6 <= p <= med * 1.6]
+                if len(normais) >= 3:
+                    med = statistics.median(normais)
                 for k, c in celulas.items():
                     if k.startswith(h["id"] + "|") and k.endswith(f"|{e['noites']}") and "preco_noite" in c:
                         c["vs_mediana_pct"] = round((c["preco_noite"] - med) / med * 100, 1)
