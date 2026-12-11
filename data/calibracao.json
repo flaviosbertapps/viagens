@@ -10,27 +10,27 @@
     },
     "jequitimar|Booking.com": {
       "modo": "noite",
-      "razao": 1.01,
-      "p2": 2074,
-      "p3": 2102,
-      "checkin": "2027-09-03",
-      "medido_em": "2026-12-10T22:28:21+00:00"
+      "razao": 0.93,
+      "p2": 3174,
+      "p3": 2949,
+      "checkin": "2027-01-08",
+      "medido_em": "2026-12-11T03:00:06+00:00"
     },
     "jequitimar|?": {
       "modo": "noite",
-      "razao": 1.0,
-      "p2": 2112,
-      "p3": 2102,
-      "checkin": "2027-09-03",
-      "medido_em": "2026-12-10T22:28:21+00:00"
+      "razao": 1.01,
+      "p2": 2823,
+      "p3": 2848,
+      "checkin": "2027-01-08",
+      "medido_em": "2026-12-11T03:00:06+00:00"
     },
     "novotel_itu|?": {
       "modo": "noite",
-      "razao": 0.67,
-      "p2": 2059,
-      "p3": 1376,
-      "checkin": "2027-06-04",
-      "medido_em": "2026-12-10T22:28:50+00:00"
+      "razao": 0.84,
+      "p2": 2255,
+      "p3": 1892,
+      "checkin": "2027-01-15",
+      "medido_em": "2026-12-11T03:00:30+00:00"
     },
     "novotel_itu|Hotels.com": {
       "modo": "noite",
@@ -42,19 +42,19 @@
     },
     "novotel_itu|Booking.com": {
       "modo": "noite",
-      "razao": 1.0,
-      "p2": 2070,
-      "p3": 2064,
-      "checkin": "2027-06-04",
-      "medido_em": "2026-12-10T22:28:50+00:00"
+      "razao": 0.98,
+      "p2": 2700,
+      "p3": 2655,
+      "checkin": "2027-01-15",
+      "medido_em": "2026-12-11T03:00:30+00:00"
     },
     "novotel_itu|Agoda": {
       "modo": "noite",
-      "razao": 1.0,
-      "p2": 2070,
-      "p3": 2064,
-      "checkin": "2027-06-04",
-      "medido_em": "2026-12-10T22:28:50+00:00"
+      "razao": 0.98,
+      "p2": 2700,
+      "p3": 2655,
+      "checkin": "2027-01-15",
+      "medido_em": "2026-12-11T03:00:30+00:00"
     },
     "novotel_itu|Trip.com": {
       "modo": "noite",
@@ -95,11 +95,84 @@
       "p3": 3479,
       "checkin": "2027-11-05",
       "medido_em": "2026-12-10T22:29:16+00:00"
+    },
+    "jequitimar|Trip.com": {
+      "modo": "noite",
+      "razao": 0.94,
+      "p2": 3206,
+      "p3": 3006,
+      "checkin": "2027-01-08",
+      "medido_em": "2026-12-11T03:00:06+00:00"
+    },
+    "jequitimar|Hotels.com": {
+      "modo": "noite",
+      "razao": 0.93,
+      "p2": 3176,
+      "p3": 2951,
+      "checkin": "2027-01-08",
+      "medido_em": "2026-12-11T03:00:06+00:00"
+    },
+    "jequitimar|Expedia.com": {
+      "modo": "noite",
+      "razao": 0.93,
+      "p2": 3176,
+      "p3": 2951,
+      "checkin": "2027-01-08",
+      "medido_em": "2026-12-11T03:00:06+00:00"
+    },
+    "jequitimar|Agoda": {
+      "modo": "noite",
+      "razao": 0.93,
+      "p2": 3174,
+      "p3": 2949,
+      "checkin": "2027-01-08",
+      "medido_em": "2026-12-11T03:00:06+00:00"
+    },
+    "santa_monica|Site oficial": {
+      "modo": "noite",
+      "razao": 1.1,
+      "p2": 1496,
+      "p3": 1640,
+      "checkin": "2027-01-08",
+      "medido_em": "2026-12-11T03:00:57+00:00"
+    },
+    "santa_monica|Tripening Hotels": {
+      "modo": "noite",
+      "razao": 1.1,
+      "p2": 1547,
+      "p3": 1696,
+      "checkin": "2027-01-08",
+      "medido_em": "2026-12-11T03:00:57+00:00"
+    },
+    "santa_monica|?": {
+      "modo": "noite",
+      "razao": 1.09,
+      "p2": 1622,
+      "p3": 1769,
+      "checkin": "2027-01-08",
+      "medido_em": "2026-12-11T03:00:57+00:00"
+    },
+    "santa_monica|Booking.com": {
+      "modo": "noite",
+      "razao": 1.1,
+      "p2": 1537,
+      "p3": 1685,
+      "checkin": "2027-01-08",
+      "medido_em": "2026-12-11T03:00:57+00:00"
+    },
+    "santa_monica|Agoda": {
+      "modo": "noite",
+      "razao": 1.1,
+      "p2": 1537,
+      "p3": 1685,
+      "checkin": "2027-01-08",
+      "medido_em": "2026-12-11T03:00:57+00:00"
     }
   },
   "hoteis": {
-    "jequitimar": "2026-12-10T22:28:21+00:00",
-    "novotel_itu": "2026-12-10T22:28:50+00:00",
-    "mavsa": "2026-12-10T22:29:16+00:00"
+    "jequitimar": "2026-12-11T03:00:06+00:00",
+    "novotel_itu": "2026-12-11T03:00:30+00:00",
+    "mavsa": "2026-12-10T22:29:16+00:00",
+    "santa_monica": "2026-12-11T03:00:57+00:00"
   }
 }
