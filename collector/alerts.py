@@ -161,7 +161,7 @@ def main():
         itens = [item(d, k, c, [f"{round(abs(c['vs_mediana_pct']))}% abaixo do típico", "exemplo de layout"]) for k, c in cands]
     if not itens:
         print("sem alertas"); return
-    itens.sort(key=lambda i: i["ci"])
+    itens.sort(key=lambda i: (i["ci"], i["hotel"], int(i["noites"])))  # ordem cronologica
     titulo = f"{len(itens)} queda{'s' if len(itens) > 1 else ''} de preço"
     hoteis = sorted({i["hotel"] for i in itens})
     assunto = ("[teste] " if teste else "") + f"Viagens: {itens[0]['hotel']} {brl(itens[0]['preco'])}/noite" + \
