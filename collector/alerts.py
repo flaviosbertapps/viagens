@@ -59,6 +59,7 @@ def saude_da_coleta():
                f"Veja a execução no GitHub Actions.")
 
 LIMIAR = CONFIG["alerta_queda_pct"]
+RECORDE_PCT = CONFIG.get("alerta_recorde_pct", 5)
 
 
 def brl(v):
@@ -150,8 +151,12 @@ def main():
         motivo = []
         if c.get("variacao_pct", 0) <= -LIMIAR:
             motivo.append(f"caiu {round(abs(c['variacao_pct']))}% desde a última coleta")
-        if len(c["historico"]) >= 3 and c["preco_noite"] <= c["minimo_visto"] and c.get("variacao_pct", 0) < 0:
-            motivo.append("menor preço já visto")
+        # recorde so conta se bater o minimo anterior com folga (evita alertas de 1-3%)
+        ant = [v for _, v in c["historico"][:-1]]
+        if len(ant) >= 2 and c["preco_noite"] <= min(ant) * (1 - RECORDE_PCT / 100):
+            motivo.append(f"menor preço já visto ({round((1 - c['preco_noite'] / min(ant)) * 100)}% abaixo do recorde anterior)")
+        if motivo and (c.get("vs_mediana_pct") or 0) > 0:
+            continue  # caiu, mas ainda esta acima do tipico: nao e oportunidade
         if motivo:
             itens.append(item(d, k, c, motivo))
     teste = os.environ.get("TESTE_EMAIL") == "layout"
