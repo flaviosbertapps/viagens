@@ -153,10 +153,10 @@ def main():
             motivo.append(f"caiu {round(abs(c['variacao_pct']))}% desde a última coleta")
         # recorde so conta se bater o minimo anterior com folga (evita alertas de 1-3%)
         ant = [v for _, v in c["historico"][:-1]]
-        if len(ant) >= 2 and c["preco_noite"] <= min(ant) * (1 - RECORDE_PCT / 100):
+        # recorde acima do tipico e ruido; queda >= LIMIAR alerta sempre (feriados sao caros por natureza)
+        if len(ant) >= 2 and c["preco_noite"] <= min(ant) * (1 - RECORDE_PCT / 100) \
+                and (c.get("vs_mediana_pct") or 0) <= 0:
             motivo.append(f"menor preço já visto ({round((1 - c['preco_noite'] / min(ant)) * 100)}% abaixo do recorde anterior)")
-        if motivo and (c.get("vs_mediana_pct") or 0) > 0:
-            continue  # caiu, mas ainda esta acima do tipico: nao e oportunidade
         if motivo:
             itens.append(item(d, k, c, motivo))
     teste = os.environ.get("TESTE_EMAIL") == "layout"
