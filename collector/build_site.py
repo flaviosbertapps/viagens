@@ -133,3 +133,6 @@ def construir():
 
 if __name__ == "__main__":
     construir()
+    import especial  # paginas avulsas listadas em config.json "especiais" (ex.: "2027-01-18:4")
+    for e in CONFIG.get("especiais", []):
+        especial.main(e)

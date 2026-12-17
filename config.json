@@ -86,5 +86,8 @@
       "^Expedia(\\.com)?(\\.br)?$"
     ],
     "aceitar_nome_do_hotel": true
-  }
+  },
+  "especiais": [
+    "2027-01-18:4"
+  ]
 }
