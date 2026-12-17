@@ -23,6 +23,8 @@ def main(per=None):
     co = ci + timedelta(days=n)
     obs = [o for o in ler_obs() if o["checkin"] == ci_s and int(o["noites"]) == n]
     linhas = []
+    d = json.loads((ROOT / "site" / "data.json").read_text())
+    medianas = {k.split("|")[0]: c["mediana"] for k, c in d["celulas"].items() if k.endswith("|2") and c.get("mediana")}
     for h in CONFIG["hoteis"]:
         reg = {"cfg": h}
         for oc in ("adultos", "familia"):
@@ -55,9 +57,17 @@ def main(per=None):
         extra = ""
         if f and f["melhor"]:
             extra += f'<div class="s">família (2+2, teto): {brl(f["melhor"]["preco"])}/noite · total {brl(f["melhor"]["preco"] * n)}</div>'
-        if a and len(a["aceitas"]) > 1:
+        vistos, outras = {(m or {}).get("fonte")}, []
+        for x in (a or {}).get("aceitas", []):
+            if x.get("fonte") not in vistos:
+                vistos.add(x.get("fonte")); outras.append(x)
+        if outras:
             extra += '<div class="s">outras aceitas: ' + ", ".join(
-                f'{escape(x.get("fonte") or "?")} {brl(x["preco"])}' for x in a["aceitas"][1:4]) + "</div>"
+                f'{escape(x.get("fonte") or "?")} {brl(x["preco"])}' for x in outras[:3]) + "</div>"
+        med = medianas.get(r["cfg"]["id"])
+        if m and med and m["preco"] > 2.5 * med:
+            extra += (f'<div class="s" style="color:#b54708">⚠ suspeito: {m["preco"] / med:.1f}× o típico de fim de semana '
+                      f'({brl(med)}). Pode ser pacote ou total lido como diária — confira.</div>')
         if a and a["outras"]:
             extra += '<div class="s dim">fontes não aceitas: ' + ", ".join(
                 f'{escape(x.get("fonte") or "?")} {brl(x["preco"])}' for x in a["outras"]) + "</div>"
