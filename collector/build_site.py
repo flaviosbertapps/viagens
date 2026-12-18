@@ -107,21 +107,36 @@ def construir():
             if est:
                 c["estimativa_familia"] = est
         celulas["|".join(map(str, k))] = c
-    # mediana por hotel/duracao -> desconto relativo
+    # mediana por hotel/duracao/tipo (feriado x fim de semana comum) -> desconto relativo
+    from datetime import date as _d
+    fer = {}
+    def tipo(k):
+        if k not in fer:
+            _, ci, n = k.split("|")
+            fer[k] = "feriado" if feriado_proximo(_d.fromisoformat(ci), int(n)) else "comum"
+        return fer[k]
+    def robusta(ps):
+        med = statistics.median(ps)
+        normais = [p for p in ps if med / 1.6 <= p <= med * 1.6]  # ignora eventos (shows etc.)
+        return statistics.median(normais) if len(normais) >= 3 else med
     for h in CONFIG["hoteis"]:
         for e in CONFIG["estadias"]:
-            ps = [c["preco_noite"] for k, c in celulas.items()
+            ks = [k for k, c in celulas.items()
                   if k.startswith(h["id"] + "|") and k.endswith(f"|{e['noites']}") and "preco_noite" in c]
-            if ps:
-                med = statistics.median(ps)
-                # mediana resistente a eventos (shows, feriadoes): ignora picos muito fora do padrao
-                normais = [p for p in ps if med / 1.6 <= p <= med * 1.6]
-                if len(normais) >= 3:
-                    med = statistics.median(normais)
-                for k, c in celulas.items():
-                    if k.startswith(h["id"] + "|") and k.endswith(f"|{e['noites']}") and "preco_noite" in c:
-                        c["vs_mediana_pct"] = round((c["preco_noite"] - med) / med * 100, 1)
-                        c["mediana"] = round(med)
+            if not ks:
+                continue
+            grupos = {t: [celulas[k]["preco_noite"] for k in ks if tipo(k) == t] for t in ("comum", "feriado")}
+            geral = robusta([celulas[k]["preco_noite"] for k in ks])
+            meds = {t: (robusta(ps) if len(ps) >= 3 else None) for t, ps in grupos.items()}
+            # feriado "mais barato" que fim de semana comum = dado ruim (tarifa-base de datas distantes): descarta
+            if meds["feriado"] and meds["comum"] and meds["feriado"] < meds["comum"]:
+                meds["feriado"] = None
+            for k in ks:
+                c, t = celulas[k], tipo(k)
+                med = meds[t] or meds["comum"] or geral  # feriados com poucos dados caem na mediana comum
+                c["vs_mediana_pct"] = round((c["preco_noite"] - med) / med * 100, 1)
+                c["mediana"] = round(med)
+                c["mediana_tipo"] = "feriados" if t == "feriado" and meds["feriado"] else "fins de semana comuns"
     datas = [{"checkin": ci.isoformat(), "noites": n, "feriado": feriado_proximo(ci, n)} for ci, n in estadias()]
     out = {"gerado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "ocupacao": CONFIG["ocupacao"], "estadias": CONFIG["estadias"],

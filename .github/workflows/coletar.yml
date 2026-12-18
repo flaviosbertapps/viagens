@@ -1,8 +1,8 @@
 name: coletar
 on:
   schedule:
-    - cron: "17 9,13,17 * * *"   # lotes do dia (UTC)
-    - cron: "17 21 * * *"        # ultimo lote (18h17 BRT): manda o resumo diario de alertas
+    - cron: "17 13,17,21 * * *"  # lotes do dia (UTC)
+    - cron: "17 9 * * *"         # primeiro lote (6h17 BRT): manda o resumo diario de alertas
   workflow_dispatch:
     inputs:
       lote: {description: "Cotações neste lote", default: "60"}
@@ -43,7 +43,7 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           ALERTA_PARA: ${{ secrets.ALERTA_PARA }}
           TESTE_EMAIL: ${{ github.event.inputs.teste_email }}
-          ALERTA_DIARIO: ${{ github.event.schedule == '17 21 * * *' && '1' || '' }}
+          ALERTA_DIARIO: ${{ github.event.schedule == '17 9 * * *' && '1' || '' }}
         run: python alerts.py
       - name: Salvar no repositório
         run: |

@@ -92,7 +92,7 @@ def card(it):
    <div style="font-size:18px;font-weight:700;color:#1d1d1b;margin:2px 0 8px">{escape(it["hotel"])}</div>
    <div style="margin:0 0 6px"><span style="font-size:26px;font-weight:700;color:#1f8a4c">{brl(it["preco"])}</span>
      <span style="font-size:13px;color:#6b6a66">/noite</span>{antes}</div>
-   <div style="font-size:13px;color:#6b6a66;margin:0 0 10px">total {brl(it["total"])} · {it["noites"]} noite(s) · {escape(it["fonte"] or "fonte ?")}{' · ' + escape(it["regime"]) if it["regime"] else ''}{' · típico ' + brl(it["mediana"]) if it.get("mediana") else ''}</div>
+   <div style="font-size:13px;color:#6b6a66;margin:0 0 10px">total {brl(it["total"])} · {it["noites"]} noite(s) · {escape(it["fonte"] or "fonte ?")}{' · ' + escape(it["regime"]) if it["regime"] else ''}{' · típico' + (' de feriado' if it.get('mediana_tipo') == 'feriados' else '') + ' ' + brl(it["mediana"]) if it.get("mediana") else ''}</div>
    <div style="margin:0 0 12px">{selos}</div>
    <a href="{it["link"]}" style="display:inline-block;background:#1d1d1b;color:#ffffff;text-decoration:none;border-radius:8px;padding:8px 14px;font-size:13px">Ver no Google Hotels</a>
   </td></tr>
@@ -131,7 +131,7 @@ def item(d, k, c, motivos):
     hist = c.get("historico") or []
     fer = next((x["feriado"] for x in d["datas"] if x["checkin"] == ci and x["noites"] == int(n)), "")
     return {"hotel": cfg["nome"], "periodo": periodo(ci, n), "feriado": fer, "noites": n, "preco": c["preco_noite"],
-            "total": c["preco_total"], "fonte": c.get("fonte"), "regime": c.get("regime"), "mediana": c.get("mediana"),
+            "total": c["preco_total"], "fonte": c.get("fonte"), "regime": c.get("regime"), "mediana": c.get("mediana"), "mediana_tipo": c.get("mediana_tipo"),
             "antes": hist[-2][1] if len(hist) >= 2 and hist[-2][1] > c["preco_noite"] else None,
             "motivos": motivos, "link": link_google(cfg, ci, n), "ci": ci}
 
@@ -142,7 +142,7 @@ def main():
         return
     saude_da_coleta()
     if not os.environ.get("TESTE_EMAIL") and not os.environ.get("ALERTA_DIARIO"):
-        print("alertas de preço só no resumo diário (último lote do dia)"); return
+        print("alertas de preço só no resumo diário (primeiro lote do dia)"); return
     d = json.loads((ROOT / "site" / "data.json").read_text())
     nomes = {h["id"]: h["nome"] for h in d["hoteis"]}
     corte = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()  # resumo do dia
