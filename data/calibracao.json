@@ -10,11 +10,11 @@
     },
     "jequitimar|Booking.com": {
       "modo": "noite",
-      "razao": 0.95,
+      "razao": 0.92,
       "p2": 1999,
-      "p3": 1902,
+      "p3": 1839,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-18T00:49:01+00:00"
+      "medido_em": "2026-12-18T15:56:58+00:00"
     },
     "jequitimar|?": {
       "modo": "noite",
@@ -35,10 +35,10 @@
     "novotel_itu|Hotels.com": {
       "modo": "noite",
       "razao": 0.97,
-      "p2": 2210,
-      "p3": 2151,
+      "p2": 2257,
+      "p3": 2197,
       "checkin": "2027-02-12",
-      "medido_em": "2026-12-18T00:49:26+00:00"
+      "medido_em": "2026-12-18T15:57:26+00:00"
     },
     "novotel_itu|Booking.com": {
       "modo": "noite",
@@ -46,7 +46,7 @@
       "p2": 2250,
       "p3": 2190,
       "checkin": "2027-02-12",
-      "medido_em": "2026-12-18T00:49:26+00:00"
+      "medido_em": "2026-12-18T15:57:26+00:00"
     },
     "novotel_itu|Agoda": {
       "modo": "noite",
@@ -54,7 +54,7 @@
       "p2": 2250,
       "p3": 2190,
       "checkin": "2027-02-12",
-      "medido_em": "2026-12-18T00:49:26+00:00"
+      "medido_em": "2026-12-18T15:57:26+00:00"
     },
     "novotel_itu|Trip.com": {
       "modo": "noite",
@@ -70,7 +70,7 @@
       "p2": 6026,
       "p3": 3846,
       "checkin": "2027-02-26",
-      "medido_em": "2026-12-18T00:49:53+00:00"
+      "medido_em": "2026-12-18T15:57:52+00:00"
     },
     "mavsa|Booking.com": {
       "modo": "noite",
@@ -106,27 +106,27 @@
     },
     "jequitimar|Hotels.com": {
       "modo": "noite",
-      "razao": 0.95,
-      "p2": 1964,
-      "p3": 1869,
+      "razao": 0.97,
+      "p2": 1910,
+      "p3": 1845,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-18T00:49:01+00:00"
+      "medido_em": "2026-12-18T15:56:58+00:00"
     },
     "jequitimar|Expedia.com": {
       "modo": "noite",
-      "razao": 0.95,
-      "p2": 1964,
-      "p3": 1869,
+      "razao": 0.97,
+      "p2": 1910,
+      "p3": 1845,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-18T00:49:01+00:00"
+      "medido_em": "2026-12-18T15:56:58+00:00"
     },
     "jequitimar|Agoda": {
       "modo": "noite",
-      "razao": 0.95,
+      "razao": 0.92,
       "p2": 1999,
-      "p3": 1902,
+      "p3": 1839,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-18T00:49:01+00:00"
+      "medido_em": "2026-12-18T15:56:58+00:00"
     },
     "santa_monica|Site oficial": {
       "modo": "noite",
@@ -171,26 +171,26 @@
     "novotel_itu|Expedia.com": {
       "modo": "noite",
       "razao": 0.97,
-      "p2": 2210,
-      "p3": 2151,
+      "p2": 2257,
+      "p3": 2197,
       "checkin": "2027-02-12",
-      "medido_em": "2026-12-18T00:49:26+00:00"
+      "medido_em": "2026-12-18T15:57:26+00:00"
     },
     "mavsa|Expedia.com": {
       "modo": "noite",
-      "razao": 1.02,
-      "p2": 3408,
-      "p3": 3478,
+      "razao": 1.03,
+      "p2": 3445,
+      "p3": 3553,
       "checkin": "2027-02-26",
-      "medido_em": "2026-12-18T00:49:53+00:00"
+      "medido_em": "2026-12-18T15:57:52+00:00"
     },
     "jequitimar|Etrip.net": {
       "modo": "noite",
-      "razao": 0.94,
-      "p2": 1804,
-      "p3": 1704,
+      "razao": 0.91,
+      "p2": 1706,
+      "p3": 1552,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-18T00:49:01+00:00"
+      "medido_em": "2026-12-18T15:56:58+00:00"
     },
     "jequitimar|Kiwi.com": {
       "modo": "noite",
@@ -202,19 +202,19 @@
     },
     "jequitimar|Vio.com": {
       "modo": "noite",
-      "razao": 0.94,
-      "p2": 1804,
-      "p3": 1704,
+      "razao": 0.91,
+      "p2": 1706,
+      "p3": 1552,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-18T00:49:01+00:00"
+      "medido_em": "2026-12-18T15:56:58+00:00"
     },
     "jequitimar|goseek.com": {
       "modo": "noite",
-      "razao": 0.94,
-      "p2": 1804,
-      "p3": 1704,
+      "razao": 0.91,
+      "p2": 1706,
+      "p3": 1552,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-18T00:49:01+00:00"
+      "medido_em": "2026-12-18T15:56:58+00:00"
     },
     "jequitimar|KAYAK.com": {
       "modo": "noite",
@@ -227,10 +227,10 @@
     "jequitimar|Central de Reservas": {
       "modo": "noite",
       "razao": 0.95,
-      "p2": 1640,
-      "p3": 1559,
+      "p2": 1620,
+      "p3": 1543,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-16T04:41:10+00:00"
+      "medido_em": "2026-12-18T15:56:58+00:00"
     },
     "novotel_itu|eDreams": {
       "modo": "noite",
@@ -251,10 +251,10 @@
     "mavsa|Stayforlong": {
       "modo": "noite",
       "razao": 0.99,
-      "p2": 3340,
-      "p3": 3307,
+      "p2": 3361,
+      "p3": 3329,
       "checkin": "2027-02-26",
-      "medido_em": "2026-12-17T16:05:07+00:00"
+      "medido_em": "2026-12-18T15:57:52+00:00"
     },
     "mavsa|Etrip.net": {
       "modo": "noite",
@@ -282,11 +282,11 @@
     },
     "mavsa|Trip.com": {
       "modo": "noite",
-      "razao": 0.96,
-      "p2": 3544,
-      "p3": 3407,
-      "checkin": "2027-05-14",
-      "medido_em": "2026-12-11T18:10:08+00:00"
+      "razao": 0.99,
+      "p2": 3580,
+      "p3": 3552,
+      "checkin": "2027-02-26",
+      "medido_em": "2026-12-18T15:57:52+00:00"
     },
     "novotel_itu|trivago DEALS": {
       "modo": "noite",
@@ -299,34 +299,34 @@
     "novotel_itu|Travelocity.com": {
       "modo": "noite",
       "razao": 0.97,
-      "p2": 2210,
-      "p3": 2151,
+      "p2": 2257,
+      "p3": 2197,
       "checkin": "2027-02-12",
-      "medido_em": "2026-12-18T00:49:26+00:00"
+      "medido_em": "2026-12-18T15:57:26+00:00"
     },
     "mavsa|Travelocity.com": {
       "modo": "noite",
-      "razao": 1.02,
-      "p2": 3408,
-      "p3": 3478,
+      "razao": 1.03,
+      "p2": 3445,
+      "p3": 3553,
       "checkin": "2027-02-26",
-      "medido_em": "2026-12-18T00:49:53+00:00"
+      "medido_em": "2026-12-18T15:57:52+00:00"
     },
     "novotel_itu|Vio.com": {
       "modo": "noite",
       "razao": 0.97,
-      "p2": 1632,
-      "p3": 1578,
+      "p2": 1662,
+      "p3": 1608,
       "checkin": "2027-02-12",
-      "medido_em": "2026-12-17T21:24:01+00:00"
+      "medido_em": "2026-12-18T15:57:26+00:00"
     },
     "novotel_itu|Etrip.net": {
       "modo": "noite",
       "razao": 0.97,
-      "p2": 1632,
-      "p3": 1578,
+      "p2": 1662,
+      "p3": 1608,
       "checkin": "2027-02-12",
-      "medido_em": "2026-12-17T21:24:01+00:00"
+      "medido_em": "2026-12-18T15:57:26+00:00"
     },
     "novotel_itu|Traveluro": {
       "modo": "noite",
@@ -339,10 +339,10 @@
     "novotel_itu|goseek.com": {
       "modo": "noite",
       "razao": 0.97,
-      "p2": 1630,
-      "p3": 1576,
+      "p2": 1662,
+      "p3": 1608,
       "checkin": "2027-02-12",
-      "medido_em": "2026-12-18T00:49:26+00:00"
+      "medido_em": "2026-12-18T15:57:26+00:00"
     },
     "mavsa|ZenHotels.com": {
       "modo": "noite",
@@ -355,10 +355,10 @@
     "jequitimar|trivago DEALS": {
       "modo": "noite",
       "razao": 0.88,
-      "p2": 2137,
-      "p3": 1886,
+      "p2": 2003,
+      "p3": 1766,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-15T18:38:58+00:00"
+      "medido_em": "2026-12-18T15:56:58+00:00"
     },
     "novotel_itu|KAYAK.com": {
       "modo": "noite",
@@ -395,10 +395,10 @@
     "novotel_itu|Central de Reservas": {
       "modo": "noite",
       "razao": 0.97,
-      "p2": 1848,
-      "p3": 1799,
+      "p2": 1846,
+      "p3": 1797,
       "checkin": "2027-02-12",
-      "medido_em": "2026-12-18T00:49:26+00:00"
+      "medido_em": "2026-12-18T15:57:26+00:00"
     },
     "mavsa|Agoda": {
       "modo": "noite",
@@ -434,9 +434,9 @@
     }
   },
   "hoteis": {
-    "jequitimar": "2026-12-18T00:49:01+00:00",
-    "novotel_itu": "2026-12-18T00:49:26+00:00",
-    "mavsa": "2026-12-18T00:49:53+00:00",
+    "jequitimar": "2026-12-18T15:56:58+00:00",
+    "novotel_itu": "2026-12-18T15:57:26+00:00",
+    "mavsa": "2026-12-18T15:57:52+00:00",
     "santa_monica": "2026-12-11T03:00:57+00:00"
   }
 }
