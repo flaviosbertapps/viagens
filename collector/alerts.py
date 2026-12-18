@@ -141,9 +141,11 @@ def main():
         enviar("Viagens: e-mail de teste", "Se você recebeu isto, os alertas por e-mail estão funcionando.")
         return
     saude_da_coleta()
+    if not os.environ.get("TESTE_EMAIL") and not os.environ.get("ALERTA_DIARIO"):
+        print("alertas de preço só no resumo diário (último lote do dia)"); return
     d = json.loads((ROOT / "site" / "data.json").read_text())
     nomes = {h["id"]: h["nome"] for h in d["hoteis"]}
-    corte = (datetime.now(timezone.utc) - timedelta(hours=6)).isoformat()
+    corte = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()  # resumo do dia
     itens = []
     for k, c in d["celulas"].items():
         if c.get("coletado_em", "") < corte or "preco_noite" not in c:
@@ -167,7 +169,7 @@ def main():
     if not itens:
         print("sem alertas"); return
     itens.sort(key=lambda i: (i["ci"], i["hotel"], int(i["noites"])))  # ordem cronologica
-    titulo = f"{len(itens)} queda{'s' if len(itens) > 1 else ''} de preço"
+    titulo = f"Resumo do dia: {len(itens)} queda{'s' if len(itens) > 1 else ''} de preço"
     hoteis = sorted({i["hotel"] for i in itens})
     assunto = ("[teste] " if teste else "") + f"Viagens: {itens[0]['hotel']} {brl(itens[0]['preco'])}/noite" + \
         (f" e mais {len(itens)-1}" if len(itens) > 1 else "")
