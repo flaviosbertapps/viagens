@@ -14,7 +14,7 @@
       "p2": 1904,
       "p3": 1839,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-20T15:35:33+00:00"
+      "medido_em": "2026-12-20T18:00:41+00:00"
     },
     "jequitimar|?": {
       "modo": "noite",
@@ -38,7 +38,7 @@
       "p2": 2610,
       "p3": 2580,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-19T17:56:46+00:00"
+      "medido_em": "2026-12-20T18:01:09+00:00"
     },
     "novotel_itu|Booking.com": {
       "modo": "noite",
@@ -46,7 +46,7 @@
       "p2": 2610,
       "p3": 2580,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-20T15:36:05+00:00"
+      "medido_em": "2026-12-20T18:01:09+00:00"
     },
     "novotel_itu|Agoda": {
       "modo": "noite",
@@ -70,7 +70,7 @@
       "p2": 6026,
       "p3": 3846,
       "checkin": "2027-02-26",
-      "medido_em": "2026-12-20T15:36:31+00:00"
+      "medido_em": "2026-12-20T18:01:37+00:00"
     },
     "mavsa|Booking.com": {
       "modo": "noite",
@@ -78,7 +78,7 @@
       "p2": 4156,
       "p3": 4115,
       "checkin": "2027-02-26",
-      "medido_em": "2026-12-20T15:36:31+00:00"
+      "medido_em": "2026-12-20T18:01:37+00:00"
     },
     "mavsa|Hotels.com": {
       "modo": "noite",
@@ -86,7 +86,7 @@
       "p2": 3541,
       "p3": 3542,
       "checkin": "2027-02-26",
-      "medido_em": "2026-12-20T15:36:31+00:00"
+      "medido_em": "2026-12-20T18:01:37+00:00"
     },
     "mavsa|?": {
       "modo": "noite",
@@ -110,7 +110,7 @@
       "p2": 1904,
       "p3": 1839,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-20T15:35:33+00:00"
+      "medido_em": "2026-12-20T18:00:41+00:00"
     },
     "jequitimar|Expedia.com": {
       "modo": "noite",
@@ -118,7 +118,7 @@
       "p2": 1904,
       "p3": 1839,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-20T15:35:33+00:00"
+      "medido_em": "2026-12-20T18:00:41+00:00"
     },
     "jequitimar|Agoda": {
       "modo": "noite",
@@ -174,7 +174,7 @@
       "p2": 2610,
       "p3": 2580,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-20T15:36:05+00:00"
+      "medido_em": "2026-12-20T18:01:09+00:00"
     },
     "mavsa|Expedia.com": {
       "modo": "noite",
@@ -182,7 +182,7 @@
       "p2": 3434,
       "p3": 3542,
       "checkin": "2027-02-26",
-      "medido_em": "2026-12-20T15:36:31+00:00"
+      "medido_em": "2026-12-20T18:01:37+00:00"
     },
     "jequitimar|Etrip.net": {
       "modo": "noite",
@@ -198,7 +198,7 @@
       "p2": 1770,
       "p3": 1711,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-20T15:35:33+00:00"
+      "medido_em": "2026-12-20T18:00:41+00:00"
     },
     "jequitimar|Vio.com": {
       "modo": "noite",
@@ -218,11 +218,11 @@
     },
     "jequitimar|KAYAK.com": {
       "modo": "noite",
-      "razao": 0.95,
-      "p2": 1959,
-      "p3": 1865,
+      "razao": 0.97,
+      "p2": 1905,
+      "p3": 1840,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-18T00:49:01+00:00"
+      "medido_em": "2026-12-20T18:00:41+00:00"
     },
     "jequitimar|Central de Reservas": {
       "modo": "noite",
@@ -230,7 +230,7 @@
       "p2": 1552,
       "p3": 1500,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-20T15:35:33+00:00"
+      "medido_em": "2026-12-20T18:00:41+00:00"
     },
     "novotel_itu|eDreams": {
       "modo": "noite",
@@ -251,10 +251,10 @@
     "mavsa|Stayforlong": {
       "modo": "noite",
       "razao": 0.99,
-      "p2": 3288,
+      "p2": 3304,
       "p3": 3255,
       "checkin": "2027-02-26",
-      "medido_em": "2026-12-20T15:36:31+00:00"
+      "medido_em": "2026-12-20T18:01:37+00:00"
     },
     "mavsa|Etrip.net": {
       "modo": "noite",
@@ -314,19 +314,19 @@
     },
     "novotel_itu|Vio.com": {
       "modo": "noite",
-      "razao": 0.64,
-      "p2": 2900,
-      "p3": 1842,
+      "razao": 0.9,
+      "p2": 1990,
+      "p3": 1784,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-19T17:56:46+00:00"
+      "medido_em": "2026-12-20T18:01:09+00:00"
     },
     "novotel_itu|Etrip.net": {
       "modo": "noite",
-      "razao": 1.02,
-      "p2": 1811,
-      "p3": 1842,
+      "razao": 0.9,
+      "p2": 1990,
+      "p3": 1784,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-20T00:09:40+00:00"
+      "medido_em": "2026-12-20T18:01:09+00:00"
     },
     "novotel_itu|Traveluro": {
       "modo": "noite",
@@ -354,11 +354,11 @@
     },
     "jequitimar|trivago DEALS": {
       "modo": "noite",
-      "razao": 0.97,
+      "razao": 0.94,
       "p2": 1869,
-      "p3": 1808,
+      "p3": 1758,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-20T15:35:33+00:00"
+      "medido_em": "2026-12-20T18:00:41+00:00"
     },
     "novotel_itu|KAYAK.com": {
       "modo": "noite",
@@ -378,19 +378,19 @@
     },
     "novotel_itu|dealbase.com": {
       "modo": "noite",
-      "razao": 1.0,
-      "p2": 1957,
-      "p3": 1957,
-      "checkin": "2027-12-31",
-      "medido_em": "2026-12-16T19:47:24+00:00"
+      "razao": 0.9,
+      "p2": 1990,
+      "p3": 1784,
+      "checkin": "2027-01-29",
+      "medido_em": "2026-12-20T18:01:09+00:00"
     },
     "novotel_itu|Kiwi.com": {
       "modo": "noite",
-      "razao": 0.99,
-      "p2": 1925,
-      "p3": 1898,
+      "razao": 1.01,
+      "p2": 1924,
+      "p3": 1940,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-20T15:36:05+00:00"
+      "medido_em": "2026-12-20T18:01:09+00:00"
     },
     "novotel_itu|Central de Reservas": {
       "modo": "noite",
@@ -398,7 +398,7 @@
       "p2": 2152,
       "p3": 2127,
       "checkin": "2027-01-29",
-      "medido_em": "2026-12-20T00:09:40+00:00"
+      "medido_em": "2026-12-20T18:01:09+00:00"
     },
     "mavsa|Agoda": {
       "modo": "noite",
@@ -450,9 +450,9 @@
     }
   },
   "hoteis": {
-    "jequitimar": "2026-12-20T15:35:33+00:00",
-    "novotel_itu": "2026-12-20T15:36:05+00:00",
-    "mavsa": "2026-12-20T15:36:31+00:00",
+    "jequitimar": "2026-12-20T18:00:41+00:00",
+    "novotel_itu": "2026-12-20T18:01:09+00:00",
+    "mavsa": "2026-12-20T18:01:37+00:00",
     "santa_monica": "2026-12-11T03:00:57+00:00"
   }
 }
